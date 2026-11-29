@@ -1288,12 +1288,15 @@ fields:
     period_type: duration
     tags:
     - us-gaap:PaymentsToAcquirePropertyPlantAndEquipment
+    - us-gaap:PaymentsToAcquireProductiveAssets
     unit: USD
     definition_tag: us-gaap:PaymentsToAcquirePropertyPlantAndEquipment
     definition: The cash outflow associated with the acquisition of long-lived, physical assets that are used in
       the normal conduct of business to produce goods and services and not intended for resale; includes cash outflows
       to pay for construction of self-constructed assets.
     label: Payments to Acquire Property, Plant, and Equipment
+    conditional_aliases:
+      us-gaap:PaymentsToAcquireProductiveAssets: []
   Free_Cash_Flow:
     statement: cashflow
     period_type: duration
