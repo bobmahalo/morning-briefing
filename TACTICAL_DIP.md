@@ -1,5 +1,5 @@
 # 🎯 Antigravity Tactical Dip & Pullback Radar
-**As-Of Market Date:** `2026-12-01` | **Generated:** `2026-12-01 14:45 UTC` | **Scope:** Published Public `$100K` Model Overlay (Read-Only — Zero Mutation to Engine 1 / Engine 3)
+**As-Of Market Date:** `2026-12-01` | **Generated:** `2026-12-01 14:46 UTC` | **Scope:** Published Public `$100K` Model Overlay (Read-Only — Zero Mutation to Engine 1 / Engine 3)
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -54,9 +54,9 @@
 
 ## 3. Sleeve 2 — Hard Assets / Metals (`GLDM` / `GLD` Regime-Gated 2-Step: `25% / 75%`)
 
-- **Spot Levels:** `GLD` `$332.51` (100W SMA `$360.74`) | `GLDM` `$71.90` | `GC=F` `$3,654.70` (100W SMA `$3,943.84`)
+- **Spot Levels:** `GLD` `$332.51` (100W SMA `$360.74`) | `GLDM` `$71.90` | `GC=F` `$3,654.90` (100W SMA `$3,943.84`)
 - **Macro & Dual-Ratio Confirmations (`1/3` met — requires `>= 2/3` + Weekly Close `> 100W SMA`):**
-  1. `DXY < 200W SMA`: **FAIL** (`DXY` `104.41` vs. 200W SMA `102.13`)
+  1. `DXY < 200W SMA`: **FAIL** (`DXY` `104.40` vs. 200W SMA `102.13`)
   2. `10Y TIPS Real Yield 30D Stabilizing (<= 0 bps)`: **FAIL** (`2.78%`, 30D delta `18.0 bps`)
   3. `GDX/GLD > 0.216 & GDX/SPY 20D > 0%`: **PASS** (`GDX/GLD` `0.2353`, `GDX/SPY` 20D `+1.08%`)
 - **Exit / `2013` Trap Check:** `Gold/SPY` `0.4522` vs. 100W MA `0.5364` — CLEAR: Neither 2013 Secular Rotation Trap nor $3,500 box floor break is active.
