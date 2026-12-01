@@ -1,5 +1,5 @@
 # 📈 Antigravity $100K Model Portfolio Hub
-**Generated:** `2026-12-01 14:45:33 UTC` | **Reconciliation Date:** `2026-12-01` | **Engine:** Antigravity V3 Core
+**Generated:** `2026-12-01 17:27:42 UTC` | **Reconciliation Date:** `2026-12-01` | **Engine:** Antigravity V3 Core
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -9,7 +9,7 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ ANTIGRAVITY $100K MODEL PORTFOLIO: EXECUTIVE PERFORMANCE DASHBOARD           │
-│ Generated: 2026-12-01 14:45 UTC | Reconciliation Date: 2026-12-01            │
+│ Generated: 2026-12-01 17:27 UTC | Reconciliation Date: 2026-12-01            │
 │ Total Portfolio NAV: $99,306.82 | Dry Powder: $72,503.06 (73.0%)             │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -61,7 +61,7 @@
 
 | Tactical Posture | `SPY` Spot (`vs 200D`) | `^VIX` / `VIX3M` | `HY OAS` | `SPY` (`T1 / T2 / T3`) | `Gold` (`Scout / Scale`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`DATA_UNAVAILABLE_VETO`** | `$735.39` (`+0.21%`) | `Unavailable` (`Unavailablex`) | `368 bps` | 🔴 VETOED / 🔴 VETOED / 🔴 VETOED | 🟢 READY / 🟡 LOCKED |
+| **`PATIENT_DRY_POWDER_WATCH`** | `$732.92` (`-0.09%`) | `21.96` (`0.970x`) | `368 bps` | 🟡 LOCKED / 🟡 LOCKED / 🟡 LOCKED | 🟢 READY / 🟡 LOCKED |
 
 | Cash Waterfall Layer | Dollar Allocation | Rule / Share | Role in Capital Stack |
 | :--- | ---: | :---: | :--- |
