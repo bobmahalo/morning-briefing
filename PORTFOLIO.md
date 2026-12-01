@@ -1,7 +1,7 @@
 # 📈 Antigravity $100K Model Portfolio Hub
 **Generated:** `2026-12-01 17:27:42 UTC` | **Reconciliation Date:** `2026-12-01` | **Engine:** Antigravity V3 Core
 
-[☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
+[☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
 
 > **🏛️ Capital Preservation & Systematic Execution:** This paper model portfolio operates strictly under deterministic Munger/Graham risk disciplines. Capital is deployed via 3-tranche limit ladders, scaled out at intrinsic value targets (+30% / +65%), protected by dynamic VWAP stops and a non-negotiable -25% catastrophic stop, and anchored by Tobin's Separation Theorem (minimum 10% Treasury Dry Powder).
