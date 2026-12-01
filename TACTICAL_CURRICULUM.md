@@ -32,7 +32,8 @@ The **Antigravity Tactical Dip & Pullback Radar** addresses both failure modes a
 │ • portfolio_tracker.sqlite (SQLite URI mode=ro — zero write permission)    │
 │ • Multi-Source Price Consensus Router (ingestion/market_price_router.py):  │
 │   Schwab primary + batched Yahoo + on-demand Stooq tie-break across 10     │
-│   macro/ETF series (fail-closed PRICE_CONFLICT; zero synthetic bars)       │
+│   macro/ETF series anchored to last completed official NYSE close (16:00   │
+│   ET / 13:00 ET half-day + 15m buffer; fail-closed PRICE_CONFLICT)         │
 │ • Macro Vitals (HY OAS, CCC OAS, 10Y TIPS Real Yield, Fed Dir, FINRA Debt) │
 └─────────────────────────────────────┬──────────────────────────────────────┘
                                       │
@@ -186,7 +187,7 @@ Sleeve 3 operates strictly as an **indicator and veto layer at v1**. Standalone 
 To prevent **stale-page drift** (forgetting to run a rare-regime engine separately while `Morning_Briefing` and `PORTFOLIO.html` refresh daily), the Tactical Dip & Pullback Radar is wired directly into **Option `2`** (`scripts/reconcile_portfolio.py --reconcile --publish`):
 
 1. **Exact Penny Synchronization:** Option `2` reconciles Engine 3 positions and updates `portfolio_tracker.sqlite` first, then immediately runs the read-only tactical snapshot against that freshly reconciled ledger so the cash balance, NAV, and pending `T2`/`T3` order encumbrances match `PORTFOLIO.html` and `TACTICAL_DIP.html` identically.
-2. **Fault Isolation:** The tactical refresh runs inside an isolated wrapper (`refresh_tactical_dip_for_portfolio`). OHLCV bars route through the canonical multi-source consensus router (`ingestion/market_price_router.py`: Schwab primary + chunked Yahoo + on-demand Stooq tie-break). If external feeds are unreachable, the radar falls back to verified local cache (`data_lake/tactical_dip_cache.json`) or fails closed (`PRICE_CONFLICT` / `DATA_UNAVAILABLE_VETO`) without ever blocking or corrupting Engine 3 portfolio reconciliation.
+2. **Fault Isolation & Completed-Session Anchor (`23x5` Future-Proofing):** The tactical refresh runs inside an isolated wrapper (`refresh_tactical_dip_for_portfolio`). OHLCV bars route through the canonical multi-source consensus router (`ingestion/market_price_router.py`: Schwab primary + chunked Yahoo + on-demand Stooq tie-break) with `completed_only=True`, anchoring EOD volume, SMA, weekly-close, and consensus checks strictly to the last completed official NYSE composite session (`16:00 ET` regular / `13:00 ET` half-day + `15m` settlement buffer via `models/price_consensus.py::last_completed_nyse_session`). This ensures morning runs (e.g., `9:35 AM ET`) and `23x5` extended-hours sessions never inject partial-day `< 0.60x` volume artifacts, mid-week fake weekly closes, or live-vs-delayed `^VIX` consensus conflicts. If external feeds are unreachable, the radar falls back to verified local cache (`data_lake/tactical_dip_cache.json`, also trimmed to the last completed session) or fails closed (`PRICE_CONFLICT` / `DATA_UNAVAILABLE_VETO`, surfacing exact feed diagnostics) without ever blocking or corrupting Engine 3 portfolio reconciliation.
 3. **Public vs. Local Privacy Boundary:** Any automated Option `2` publish or `--publish` run enforces `gold_held_usd = 0.0` so the public GitHub Pages site strictly reflects the paper `$100K` model portfolio. Ad-hoc local runs via **Option `8`** (`scripts/run_tactical_dip_radar.py --gold-held-usd <amt>`) remain available locally for personal sizing without touching public pages.
 
 ---
