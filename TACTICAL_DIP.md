@@ -1,5 +1,5 @@
 # 🎯 Antigravity Tactical Dip & Pullback Radar
-**As-Of Market Date:** `2026-11-30` | **Generated:** `2026-11-30 14:43 UTC` | **Scope:** Published Public `$100K` Model Overlay (Read-Only — Zero Mutation to Engine 1 / Engine 3)
+**As-Of Market Date:** `2026-12-01` | **Generated:** `2026-12-01 14:45 UTC` | **Scope:** Published Public `$100K` Model Overlay (Read-Only — Zero Mutation to Engine 1 / Engine 3)
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -10,13 +10,14 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ TACTICAL DIP POSTURE: HOLIDAY_THIN_BOOK_WAIT                                 │
-│ SPY: $731.21 | VIX: 23.60 | VIX/VIX3M: 0.991 | HY OAS: 377 bps               │
-│ Unencumbered Cash: $40,574.06 | Shopping Spree (50%): $20,287.03             │
+│ TACTICAL DIP POSTURE: DATA_UNAVAILABLE_VETO                                  │
+│ SPY: $735.39 | VIX: Unavailable | VIX/VIX3M: Unavailable | HY OAS: 368 bps   │
+│ Unencumbered Cash: $24,118.99 | Shopping Spree (50%): $12,059.50             │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
 > **⚠️ Active Formal Backstop Vetoes / Caution Flags:**  
+> - Core market data unavailable (SPY or ^VIX missing) — fail-closed VETO.  
 > - Thin volume session (SPY vol 0.06x 20D avg < 0.60x) — awaiting full liquidity.
 
 > **📅 OpEx Calendar Window (`Dec OpEx → Jan` Unpinning):** Next VIXOpEx `2026-12-16` | Monthly OpEx `2026-12-18` | Quarterly OpEx `2026-12-18`. Pre-OpEx dealer short-stock cushioning can mute near-term downside into mid-December before unpinning in January.
@@ -27,43 +28,43 @@
 
 | Capital Bucket | Dollar Allocation | % of Pool / Rule | Purpose & Protection |
 | :--- | ---: | :---: | :--- |
-| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$78,428.35** | `78.8% NAV` | Read-only snapshot (`NAV: $99,566.47`) |
+| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$72,503.06** | `73.0% NAV` | Read-only snapshot (`NAV: $99,306.82`) |
 | Less: Hard Tobin Dry-Powder Floor | -$10,000.00 | `max($10k, 10% NAV)` | Non-negotiable survival reserve |
-| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$27,854.29 | `25 PENDING BUY orders` | Guarantees single-stock GTC ladders never starve |
-| **Truly Unencumbered Deployable Pool** | **$40,574.06** | **`100.0%` Pool** | Available tactical pool without touching Engine 3 |
-| → **Shopping-Spree Dry Powder Reserve** | **$20,287.03** | **`50.0%` Pool** | Held strictly liquid for deep sales / `VIX >= 40` / `HY OAS > 500 bps` |
-| → **Sleeve 1: `SPY` Tactical Dip Budget** | **$14,200.92** | **`35.0%` Pool** | Patient Confirmation-Heavy (`20%` / `50%` / `30%`) |
-| → **Sleeve 2: `Gold (GLDM/GLD)` Budget** | **$6,086.11** | **`15.0%` Pool** | Regime-Gated 2-Step (`25%` Scout / `75%` Confirmed; held `$0.00`) |
+| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$38,384.07 | `39 PENDING BUY orders` | Guarantees single-stock GTC ladders never starve |
+| **Truly Unencumbered Deployable Pool** | **$24,118.99** | **`100.0%` Pool** | Available tactical pool without touching Engine 3 |
+| → **Shopping-Spree Dry Powder Reserve** | **$12,059.50** | **`50.0%` Pool** | Held strictly liquid for deep sales / `VIX >= 40` / `HY OAS > 500 bps` |
+| → **Sleeve 1: `SPY` Tactical Dip Budget** | **$8,441.65** | **`35.0%` Pool** | Patient Confirmation-Heavy (`20%` / `50%` / `30%`) |
+| → **Sleeve 2: `Gold (GLDM/GLD)` Budget** | **$3,617.85** | **`15.0%` Pool** | Regime-Gated 2-Step (`25%` Scout / `75%` Confirmed; held `$0.00`) |
 
 ---
 
 ## 2. Sleeve 1 — Broad Index (`SPY` Patient Confirmation-Heavy: `20% / 50% / 30%`)
 
-- **Spot:** `$731.21` | **Weekly Close:** `$731.21` | **200D SMA:** `$733.59` (`-0.32%`) | **100W SMA:** `$671.49` (`+8.89%`) | **52W Drawdown:** `-6.15%`
+- **Spot:** `$735.39` | **Weekly Close:** `$735.39` | **200D SMA:** `$733.87` (`+0.21%`) | **100W SMA:** `$671.53` (`+9.51%`) | **52W Drawdown:** `-5.61%`
 - **Volume Check:** `0.06x` 20D avg | **Fast `>5.5%` 200D Break (<=5d):** `YES (5.86% — 18–161d historical repair)`
-- **`T1` Structural Invalidation Status:** CLEAR: No tight daily stop. T1 scout invalidates ONLY on weekly close < 100W SMA ($671.49) AND HY OAS > 450 bps; core hold once > 200D SMA.
+- **`T1` Structural Invalidation Status:** CLEAR: No tight daily stop. T1 scout invalidates ONLY on weekly close < 100W SMA ($671.53) AND HY OAS > 450 bps; core hold once > 200D SMA.
 
 | Tranche | Ticker | Status | Budget | Ref Price | Est. Shares | Live Trigger / Veto Rationale |
 | :--- | :---: | :---: | ---: | ---: | ---: | :--- |
-| **T1 Scout (20%)** | `SPY` | **🔴 VETOED** | $2,840.18 | $731.21 | 3 | Holiday half-day / thin-volume session veto (wait for full-liquidity session after Monday VIX reset). |
-| **T2 Core Confirmation (50%)** | `SPY` | **🔴 VETOED** | $7,100.46 | $733.59 | 9 | Thin-volume / holiday half-day session cannot confirm 200D SMA weekly reclaim. |
-| **T3 Wave-2 / Backtest (30%)** | `SPY` | **🟡 LOCKED** | $4,260.28 | $671.49 | 6 | Held in reserve for EITHER Wave 2 / post-Dec-OpEx flush (VIX >= 35 near 100W SMA $671.49) OR backtest of reclaimed 200D SMA ($733.59). |
+| **T1 Scout (20%)** | `SPY` | **🔴 VETOED** | $1,688.33 | $735.39 | 2 | Data unavailable — fail-closed veto. |
+| **T2 Core Confirmation (50%)** | `SPY` | **🔴 VETOED** | $4,220.82 | $733.87 | 5 | SPY 200D SMA unavailable — fail-closed veto. |
+| **T3 Wave-2 / Backtest (30%)** | `SPY` | **🔴 VETOED** | $2,532.49 | $733.87 | 3 | Data unavailable — fail-closed veto. |
 
 ---
 
 ## 3. Sleeve 2 — Hard Assets / Metals (`GLDM` / `GLD` Regime-Gated 2-Step: `25% / 75%`)
 
-- **Spot Levels:** `GLD` `$331.68` (100W SMA `$360.74`) | `GLDM` `$71.61` | `GC=F` `$3,647.50` (100W SMA `$3,943.77`)
+- **Spot Levels:** `GLD` `$332.51` (100W SMA `$360.74`) | `GLDM` `$71.90` | `GC=F` `$3,654.70` (100W SMA `$3,943.84`)
 - **Macro & Dual-Ratio Confirmations (`1/3` met — requires `>= 2/3` + Weekly Close `> 100W SMA`):**
-  1. `DXY < 200W SMA`: **FAIL** (`DXY` `104.43` vs. 200W SMA `102.13`)
-  2. `10Y TIPS Real Yield 30D Stabilizing (<= 0 bps)`: **FAIL** (`2.79%`, 30D delta `12.0 bps`)
-  3. `GDX/GLD > 0.216 & GDX/SPY 20D > 0%`: **PASS** (`GDX/GLD` `0.2350`, `GDX/SPY` 20D `+4.48%`)
-- **Exit / `2013` Trap Check:** `Gold/SPY` `0.4536` vs. 100W MA `0.5364` — CLEAR: Neither 2013 Secular Rotation Trap nor $3,500 box floor break is active.
+  1. `DXY < 200W SMA`: **FAIL** (`DXY` `104.41` vs. 200W SMA `102.13`)
+  2. `10Y TIPS Real Yield 30D Stabilizing (<= 0 bps)`: **FAIL** (`2.78%`, 30D delta `18.0 bps`)
+  3. `GDX/GLD > 0.216 & GDX/SPY 20D > 0%`: **PASS** (`GDX/GLD` `0.2353`, `GDX/SPY` 20D `+1.08%`)
+- **Exit / `2013` Trap Check:** `Gold/SPY` `0.4522` vs. 100W MA `0.5364` — CLEAR: Neither 2013 Secular Rotation Trap nor $3,500 box floor break is active.
 
 | Step | Preferred Ticker | Status | Remaining Budget | Ref Price | Est. Shares | Live Regime Rationale |
 | :--- | :---: | :---: | ---: | ---: | ---: | :--- |
-| **Step 1 Scout (25% Cap)** | `GLDM` | **🟢 READY** | $1,521.53 | $71.61 | 21 | Small scout permitted below 100W SMA (capped at 25% of Gold sleeve = $1,521.53; remaining $1,521.53). Prefer GLDM (0.10% ER) in IRA/Roth to avoid 28% taxable collectibles tax. |
-| **Step 2 Confirmed Scale (75%)** | `GLDM` | **🟡 LOCKED** | $4,564.58 | $71.61 | 63 | Gold still BELOW 100W SMA with 1/3 confirmations (requires weekly close > 100W SMA AND >= 2/3 of: DXY < 200W SMA, 10Y TIPS 30D flat/falling, GDX/GLD > 0.216 & GDX/SPY positive). |
+| **Step 1 Scout (25% Cap)** | `GLDM` | **🟢 READY** | $904.46 | $71.90 | 12 | Small scout permitted below 100W SMA (capped at 25% of Gold sleeve = $904.46; remaining $904.46). Prefer GLDM (0.10% ER) in IRA/Roth to avoid 28% taxable collectibles tax. |
+| **Step 2 Confirmed Scale (75%)** | `GLDM` | **🟡 LOCKED** | $2,713.39 | $71.90 | 37 | Gold still BELOW 100W SMA with 1/3 confirmations (requires weekly close > 100W SMA AND >= 2/3 of: DXY < 200W SMA, 10Y TIPS 30D flat/falling, GDX/GLD > 0.216 & GDX/SPY positive). |
 
 ---
 
@@ -71,13 +72,15 @@
 
 | Signal / Plumbing Gauge | Live Reading | Gate / Reference | Regime Interpretation |
 | :--- | :---: | :---: | :--- |
-| **`^VIX` Spot / 60D Peak** | **`23.60` / `35.89`** | `< 30` & `-40%` off `>= 35` | Off peak: `34.2%` — De-escalation: `PENDING` |
-| **`^VIX / ^VIX3M` Term Structure** | **`0.991`** (`^VIX3M` `23.82`) | `< 1.05` veto line | State: `FLAT_STRESS` |
-| **Corporate Credit (`HY OAS` / `CCC OAS`)** | **`377 bps`** / `1,417 bps` | `< 400 bps` entry / `> 450` T1 stop | Regime: `ELEVATED_CONCAVITY` |
-| **10Y TIPS Real Yield & Fed Policy** | **`2.79%`** (`tightening`) | `> 2.00%` hurdle | 30D delta: `12.0 bps` (`13W T-Bill`: `4.16%`) |
+| **`^VIX` Spot / 60D Peak** | **`Unavailable` / `Unavailable`** | `< 30` & `-40%` off `>= 35` | Off peak: `Unavailable` — De-escalation: `PENDING` |
+| **`^VIX / ^VIX3M` Term Structure** | **`Unavailable`** (`^VIX3M` `21.55`) | `< 1.05` veto line | State: `UNAVAILABLE` |
+| **Corporate Credit (`HY OAS` / `CCC OAS`)** | **`368 bps`** / `1,409 bps` | `< 400 bps` entry / `> 450` T1 stop | Regime: `ELEVATED_CONCAVITY` |
+| **10Y TIPS Real Yield & Fed Policy** | **`2.78%`** (`tightening`) | `> 2.00%` hurdle | 30D delta: `18.0 bps` (`13W T-Bill`: `4.21%`) |
 | **FINRA Margin Leverage** | **`3.41x` Free Cash** | `>= 3.00x` amplifier | Pullback amplifier (Rule 4521(d), ~3-week lag) |
-| **Cross-Index Context (`QQQ` vs. `IWM`)** | `QQQ` `-13.72%` (`47.9%` RVol) vs. `IWM` `-10.12%` (`31.3%` RVol) | Spread: `16.55 pts` | Passive divergence monitor (mega-cap tech vs. small-cap stress) |
+| **Cross-Index Context (`QQQ` vs. `IWM`)** | `QQQ` `-12.81%` (`47.9%` RVol) vs. `IWM` `-10.04%` (`31.4%` RVol) | Spread: `16.55 pts` | Passive divergence monitor (mega-cap tech vs. small-cap stress) |
 | **Session Liquidity / Holiday Check** | `SPY` `0.06x` 20D Vol | `>= 0.60x` & regular day | Half-day: `NO` / Thin-vol: `YES` |
+
+> **Missing / Unavailable Feeds (Fail-Closed):** `^VIX`
 
 ---
 
@@ -108,6 +111,7 @@ $$\text{Unencumbered Cash} = \max\!\left(0,\; \text{Cash} - \max(\$10{,}000,\; 0
 - **`VIX / VIX3M >= 1.05` (Backwardation):** Signals active acute panic where short-dated vol exceeds 3-month vol; blocks new `SPY` `T1` entries until stress stabilizes.
 - **Holiday Calendar-Day `VIX` Decay Artifact:** Dealers pull non-trading holiday days out of `VIX` before Thanksgiving/half-days, often causing a mechanical Monday `VIX` reset higher. Half-days and `< 0.60x` average volume sessions automatically veto `T1`/`T2` unlocks.
 - **Indicator Only at v1:** Standalone volatility ETPs (`UVXY`, `VXX`, `SVIX`) are intentionally excluded from execution at v1 due to contango decay and left-tail gap risk.
+- **Multi-Source Price Consensus (`ingestion/market_price_router.py`):** Daily OHLCV series route through Schwab primary + batched Yahoo (`auto_adjust=False`) with on-demand Stooq tie-breaks (`<= 0.5%` equity/ETF, `<= 1.5%` vol index) and explicit single-venue provenance for futures/FX. Unresolved live divergences fail closed (`PRICE_CONFLICT` -> `DATA_UNAVAILABLE_VETO`).
 
 </details>
 
