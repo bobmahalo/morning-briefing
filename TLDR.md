@@ -1,5 +1,5 @@
 # ⚡ Antigravity Morning TL;DR
-**Market Date:** `2026-12-01` | **Updated:** `2026-12-01 21:49 UTC` | **Read Time:** ~45 Seconds
+**Market Date:** `2026-12-01` | **Updated:** `2026-12-02 14:40 UTC` | **Read Time:** ~45 Seconds
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -10,7 +10,7 @@
 ┌──────────────────────────────────────────────────────────────────────────────────────┐
 │ MORNING TL;DR: MARKET WEATHER & BASELINE                                             │
 │ Fear Meter (VIX): 21.96 (Bumpy, cooling off from 35.89) | Safe Cash (T-Bills): 4.21% │
-│ Next Big Dates: Non-Farm Payrolls (in 3d) | FOMC Rate Decision (in 8d)               │
+│ Next Big Dates: Non-Farm Payrolls (in 2d) | FOMC Rate Decision (in 7d)               │
 └──────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -38,11 +38,11 @@
 
 | Ticker | Price | Plain-English Summary | Deep Dive |
 | :--- | :---: | :--- | :---: |
-| **`STRT`** *(Strattec Security Corp)* | `$62.81` | Generates `15.3%` free cash flow vs. its stock price, holds `$27.12/sh` more cash than debt, shrunk share count `-3.7%` via buybacks, and insiders bought `+$286K` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/STRT.html) |
-| **`UEIC`** *(Universal Electronics In)* | `$5.25` | Generates `13.3%` free cash flow vs. its stock price, holds `$1.03/sh` more cash than debt, and shrunk share count `-3.5%` via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/UEIC.html) |
-| **`LRN`** *(Stride, Inc.)* | `$79.26` | Generates `15.1%` free cash flow vs. its stock price, holds `$2.83/sh` more cash than debt, shrunk share count `-4.1%` via buybacks, and insiders bought `+$39.6M` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
-| **`STRA`** *(Strategic Education, Inc)* | `$50.41` | Generates `14.8%` free cash flow vs. its stock price, holds `$1.08/sh` more cash than debt, shrunk share count `-6.8%` via buybacks, and insiders bought `+$269K` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/STRA.html) |
-| **`EXE`** *(Expand Energy Corp)* | `$87.79` | Generates `12.8%` free cash flow vs. its stock price, shrunk share count `-3.0%` via buybacks, and insiders bought `+$958K` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/EXE.html) |
+| **`STRT`** *(Strattec Security Corp)* | `$62.70` | Generates `15.3%` free cash flow vs. its stock price, holds `$27.12/sh` more cash than debt, shrunk share count `-3.7%` via buybacks, and insiders bought `+$286K` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/STRT.html) |
+| **`UEIC`** *(Universal Electronics In)* | `$5.09` | Generates `13.7%` free cash flow vs. its stock price, holds `$1.03/sh` more cash than debt, and shrunk share count `-3.5%` via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/UEIC.html) |
+| **`LRN`** *(Stride, Inc.)* | `$79.77` | Generates `15.0%` free cash flow vs. its stock price, holds `$2.83/sh` more cash than debt, shrunk share count `-4.1%` via buybacks, and insiders bought `+$39.6M` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
+| **`STRA`** *(Strategic Education, Inc)* | `$50.91` | Generates `14.7%` free cash flow vs. its stock price, holds `$1.08/sh` more cash than debt, shrunk share count `-6.8%` via buybacks, and insiders bought `+$269K` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/STRA.html) |
+| **`EXE`** *(Expand Energy Corp)* | `$88.38` | Generates `12.7%` free cash flow vs. its stock price, shrunk share count `-3.0%` via buybacks, and insiders bought `+$958K` with personal cash. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/EXE.html) |
 
 ---
 
