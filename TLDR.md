@@ -1,5 +1,5 @@
 # ⚡ Antigravity Morning TL;DR
-**Market Date:** `2026-12-01` | **Updated:** `2026-12-02 14:40 UTC` | **Read Time:** ~45 Seconds
+**Market Date:** `2026-12-01` | **Updated:** `2026-12-02 14:56 UTC` | **Read Time:** ~45 Seconds
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -7,11 +7,11 @@
 > **Disclaimer (NFA / DYOR):** *For educational and informational purposes only—not financial advice. All investing involves risk, including loss of principal. Want full tables, spreads, or balance-sheet math? Open the [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) or [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) and expand the dropdown guides.*
 
 ```text
-┌──────────────────────────────────────────────────────────────────────────────────────┐
-│ MORNING TL;DR: MARKET WEATHER & BASELINE                                             │
-│ Fear Meter (VIX): 21.96 (Bumpy, cooling off from 35.89) | Safe Cash (T-Bills): 4.21% │
-│ Next Big Dates: Non-Farm Payrolls (in 2d) | FOMC Rate Decision (in 7d)               │
-└──────────────────────────────────────────────────────────────────────────────────────┘
+┌─────────────────────────────────────────────────────────────────────────────────────┐
+│ MORNING TL;DR: MARKET WEATHER & BASELINE                                            │
+│ Fear Meter (VIX): 19.26 (Calm, cooling off from 35.89) | Safe Cash (T-Bills): 4.21% │
+│ Next Big Dates: Non-Farm Payrolls (in 2d) | FOMC Rate Decision (in 7d)              │
+└─────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
 ---
@@ -21,8 +21,8 @@
 
 | Ticker | Today's Call | Plain-English Summary |
 | :--- | :---: | :--- |
-| **`SPY`** *(S&P 500)* | **🟡 WAIT** | Broad stocks (`$739.05`) are `-5.14%` off highs. Waiting for the fear meter (`VIX 21.96`) to cool below `21.53` or a solid Friday close above its 200-day average (`$733.89`) before stepping in. |
-| **`GLDM`** *(Gold)* | **🟢 SMALL STARTER OK** | Gold (`GLDM $71.73`) is still below its 2-year trend (`$359.85` on `GLD`; `1/3` macro checks met)—only a small starter nibble makes sense; bigger adds stay on hold. |
+| **`SPY`** *(S&P 500)* | **🟢 STARTER NIBBLE OK** | Fear cooled enough (`VIX 19.26`) to start dipping a toe in; full trend confirmation still needs a Friday close above `$733.89`. |
+| **`GLDM`** *(Gold)* | **🟢 SMALL STARTER OK** | Gold (`GLDM $71.39`) is still below its 2-year trend (`$359.85` on `GLD`; `1/3` macro checks met)—only a small starter nibble makes sense; bigger adds stay on hold. |
 
 ---
 
