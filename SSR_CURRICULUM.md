@@ -214,6 +214,22 @@ $$\text{Discipline Score} = \text{Share Change Pts (0–4)} + \text{Insider Clus
 
 ---
 
+## 3B. Sector-Relative Peer Scorecard (`models/sector_peer_ratings.py`)
+
+Positioned directly beneath the absolute 3-Pillar Convergence Radar on Level 1, the Sector-Relative Peer Scorecard answers *"how cheap and profitable is this business relative to its own industry?"*—preventing capital-light compounders (whose asset floors score low on Graham NCAV) from being misread against deep-value cigar butts, while keeping `Formal_Backstop` absolute vetoes supreme.
+
+$$\text{Factor Percentile}_i = \text{pct\_rank}_{\text{peer}}\!\left(\frac{1}{|M_i|}\sum_{m \in M_i} \text{pct\_rank}_{\text{peer}}(x_{i,m})\right)$$
+
+| Factor / Guardrail | Inputs & Deterministic Rule | Output & Fail-Closed Behavior |
+| :--- | :--- | :--- |
+| **💎 Sector Valuation (`Val`)** | Equal-weighted peer percentile of available `FCF/P`, `EBIT/EV`, and `Sales/P` (ranked with live SSR overrides against `master_universe.sqlite`) | `A+`–`F` grade + exact rank ratio (`#k / n`) + percentile; negative yields rank honestly at the bottom; `NR` if `< 15` valid peers or no inputs. |
+| **🛡️ Profitability & Quality (`Qual`)** | Equal-weighted peer percentile of `ROIC TTM`, `ROIC 5Y Median`, `Operating Margin`, `Gross Margin`, and `Piotroski F-Score` | `A+`–`F` grade + `#k / n` + percentile; zero synthetic midpoints for unpopulated sub-metrics. |
+| **📈 5Y Revenue Growth (`Grw`)** | Peer percentile of `Revenue_5Y_CAGR_Pct` | `A+`–`F` when `>= 15` peers carry 5Y revenue history; explicit `NR` otherwise. |
+| **Peer Sample Floor (`n >= 15`)** | Hierarchical rollup: `4-Digit SIC -> 2-Digit SIC -> SEC SIC Division -> Operating Universe` (`Revenue > $0`, Fin/REIT `SIC 6000–6799` excluded as `N/A`) | Eliminates noisy `"A"` grades inside tiny 3–10 stock cliques and displays exact peer denominator `n`. |
+| **Mandatory Absolute Backstop** | `Val >= B+` with `Abs. FCF < 5.0%` -> `⚠️ Sector-Relative Only`; `Altman Z < 1.81` or Dilution Vampire -> `🚨 Solvency/Dilution Veto` | Ensures relative cheapness inside a frothy sector or distressed balance sheet never masquerades as absolute margin of safety. |
+
+---
+
 ## 4. Deterministic 3-Tranche Limit Order Ladder & Valuation Exits
 
 ### A. The 3-Tranche Accumulation Ladder (`build_3_tranche_ladder`)
@@ -640,6 +656,16 @@ Backlog Task 4 validates the full archived SEC bulk universe in an isolated stag
 * **Single-Period Core Flow Lock & Negative-CapEx Eject (`models/valuation.py`, `models/wide_net_scoreboard.py`):** `resolve_period_locked_flow_col()` and `pick_period_locked_cash_flows()` lock core income and cash-flow lines (`Revenue`, `Operating_Income`, `Net_Income`, `Operating_Cash_Flow`, `Capital_Expenditures`, `Free_Cash_Flow`, `Stock_Based_Compensation`) to one authoritative period column (`TTM` when active, else latest `FY`), excising stale-`FY` backfills (`DMC`, `SCSC`, `NGVT`, `CRMD`) and failing closed (`FCF = NR`) on negative same-period `CapEx < 0` or `FCF > OCF + 1e-6` (`SAH`, `AMS`, `ROIV`).
 * **Strict Liquid Bucket 1 Split & Stage 1 Cash-Flow Guard (`models/wide_net_scoreboard.py`, `reporting/data_lake_publisher.py`, `reporting/morning_briefing_section.py`, `scripts/build_master_spreadsheet.py`):** Restricts `Bucket_1_Net_Cash_Floor` to liquid Net Cash (`>= 50%` with `NCAV > 0`) or Graham NCAV (`>= 50%`) with `>= 24m` cash runway on both `OCF` and `FCF`, preserves the exact `68`-column schema while surfacing leveraged Tangible Book discounts (`>= 80%`) separately via `select_deep_tangible_book_df()`, and enforces positive `OCF > 0` and `FCF > 0` in Stage 1 (`VISN` divestiture guard).
 * **Invariant Promotion Gate & Live Production Promotion (`ingestion/candidate_lake.py`, `scripts/rebuild_candidate_lake.py`, `reporting/pre_pub_gate.py`):** Enforces `audit_master_universe_invariants()` (`0` `FCF > OCF` anomalies, `0` leveraged Bucket 1 leaks) prior to promotion and web publication; re-snapshotted `data_lake/candidate/` via `--resnapshot-only` (`5,344` rows × `68` cols, strict-operating `Revenue_TTM_M` `70.8%`, `Piotroski_F_Score` `68.4%`, `Altman_Z_Score` `69.9%`, `27` Stage 1 Premier survivors) and atomically promoted into `data_lake/bulk/master_universe.sqlite` (`SHA-256: 8db794ce8968`, backup in `.backups/pre_promote_20261130_174229Z`).
+
+### Sector-Relative Peer Scorecard & Mandatory Absolute Backstops — December 4, 2026
+
+* **Pure Layer-2 Sector Peer Engine (`models/sector_peer_ratings.py`):** Dynamically computes sector-relative `Valuation`, `Profitability & Quality`, and `5Y Revenue Growth` grades (`A+`–`F`, or fail-closed `NR`) with exact rank ratios (`#k / n`) across active operating filers (`Revenue > $0`, excluding `SIC 6000–6799` Financials & REITs) while keeping `master_universe.sqlite` locked at `68` columns. Enforces the `n >= 15` 3-tier SIC rollup (`4-Digit SIC -> 2-Digit SIC -> SEC SIC Division`), honest bottom placement for negative yields, and mandatory `Formal_Backstop` caveats (`RELATIVE_ONLY_LOW_FCF` when `Val >= B+` & `FCF < 5.0%`; `SOLVENCY_OR_DILUTION_VETO` on `Altman Z < 1.81` or Dilution Vampire).
+* **SSR Executive Card, Morning Briefing & Workbook Wiring (`reporting/ssr_executive.py`, `reporting/morning_briefing_section.py`, `scripts/build_master_spreadsheet.py`):** Renders the Level-1 **Sector-Relative Peer Scorecard** (re-ranked with live SSR price/ratio overrides) and its Kramdown formula/guardrail dropdown right beneath the 3-Pillar Convergence Radar, adds the compact `Sec V/Q` (`Val / Qual (n)`) column and guide row to Morning Briefing Stage 1 tables, and exports `Sec Val Grade`, `Sec Qual Grade`, `Sec Peer Group`, and `Sec Backstop` in `Logic_Engines_Master_Review.xlsx`.
+
+### Shadow Hypothesis Lab V2 & Standalone 5-Column Blueprint (`HYP-01`–`HYP-05`) — December 4, 2026
+
+* **Excess Sortino, Dual Multi-Series Permutations & `HYP-05` Forward Archive (`models/backtest_stats.py`, `strategies/backtest_lab.py`, `strategies/hypothesis_registry.py`):** Upgraded ETF permutation scoring to **Excess Annualized Sortino over daily `^IRX` T-Bill carry** (`100%` cash = `0.0`), implemented dual paired-date daily + `10D` circular block permutations preserving `SPY`/`^VIX` and `GDX`/`GLD`/`DXY` links, added the regime-aware gate (`n >= 30` standard; `>= 10y` OOS + `>= 10` transitions for slow `>= 200D` macro filters), wired `forward_n_trades` + `retire_hypothesis()`, and added the immutable `shadow_forward_observations` table preserved across non-destructive `agent_knowledge.sqlite` rebuilds.
+* **Standalone Research Workbench & First Cohort (`reporting/shadow_blueprint.py`, `scripts/run_backtest_lab.py`, `reporting/learning_retro_report.py`):** Built the `20y` (`2006–2026`) verified ETF consensus cache (`data_lake/backtest_etf_history/`), seeded & evaluated `HYP-01`–`HYP-05` (`HYP-04` auto-retired at `-27.76%` OOS / `p=0.824`; `HYP-03` confirmed `p=0.618` across `31` operating lifecycles; `HYP-05` archived its first `10` Sector `Val+Qual` picks), and generated standalone [`reports/Shadow_Hypothesis_Blueprint.md`](file:///Users/robertjenkins/.gemini/antigravity/scratch/logic-engines/reports/Shadow_Hypothesis_Blueprint.md) decoupled from `Run_Antigravity_V3.command`.
 
 
 
