@@ -1,5 +1,5 @@
 # 📈 Antigravity $100K Model Portfolio Hub
-**Generated:** `2026-12-04 15:30:12 UTC` | **Reconciliation Date:** `2026-12-04` | **Engine:** Antigravity V3 Core
+**Generated:** `2026-12-07 15:07:19 UTC` | **Reconciliation Date:** `2026-12-07` | **Engine:** Antigravity V3 Core
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -9,8 +9,8 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ ANTIGRAVITY $100K MODEL PORTFOLIO: EXECUTIVE PERFORMANCE DASHBOARD           │
-│ Generated: 2026-12-04 15:30 UTC | Reconciliation Date: 2026-12-04            │
-│ Total Portfolio NAV: $99,226.97 | Dry Powder: $72,682.92 (73.2%)             │
+│ Generated: 2026-12-07 15:07 UTC | Reconciliation Date: 2026-12-07            │
+│ Total Portfolio NAV: $98,676.60 | Dry Powder: $71,397.63 (72.4%)             │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -18,41 +18,40 @@
 
 | Total NAV | Cash / Dry Powder | Invested Equity | Cumulative Return | Realized P&L | Floating P&L | Dry Powder Floor |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$99,226.97** | **$72,682.92** | **$26,544.05** | **-0.77%** | **$-949.32** | **+$176.29** | **🟢 HEALTHY (73.2%)** |
+| **$98,676.60** | **$71,397.63** | **$27,278.97** | **-1.32%** | **$-949.32** | **$-374.08** | **🟢 HEALTHY (72.4%)** |
 
 ---
 
 ## 🛡️ Active Holdings Matrix
-> Currently tracking **22 active/partially trimmed positions** under multi-tranche execution:
+> Currently tracking **21 active/partially trimmed positions** under multi-tranche execution:
 
 | Ticker | Archetype | Age (Days) | Shares | Blended VWAP | Spot Close | Market Value | % NAV | Unrealized P&L | Target 1 (Scale 50%) | Target 2 (Cleanout) | Hard Stop | Catastrophic Stop |
 | :--- | :--- | :---: | ---: | ---: | ---: | ---: | :---: | ---: | :---: | :---: | :---: | :---: |
-| **`STRA`** | `TIER_DEEP_VALUE_CASH_COW` | **4d** | 17 | $50.80 | $52.67 | $895.39 | **0.9%** | **+$31.79 (+3.7%)** | $66.68 | $80.01 | $39.57 | `$38.10` |
-| **`TDC`** | `COMPOUNDER` | **4d** | 49 | $35.95 | $36.30 | $1,778.70 | **1.8%** | **+$17.15 (+1.0%)** | $84.85 | $104.90 | $29.74 | `$26.96` |
-| **`TBCH`** | `TIER_DEEP_VALUE_CASH_COW` | **4d** | 59 | $17.05 | $15.78 | $931.02 | **0.9%** | **$-74.93 (-7.5%)** | $19.56 | $23.48 | $11.74 | `$12.79` |
-| **`MPC`** | `TURNAROUND` | **4d** | 1 | $380.51 | $370.82 | $370.82 | **0.4%** | **$-9.69 (-2.5%)** | $467.47 | $607.71 | $243.77 | `$285.38` |
-| **`UPWK`** | `TURNAROUND` | **4d** | 56 | $7.81 | $7.75 | $434.00 | **0.4%** | **$-3.36 (-0.8%)** | $11.35 | $14.76 | $6.06 | `$5.86` |
-| **`SPB`** | `TURNAROUND` | **4d** | 10 | $77.38 | $77.67 | $776.70 | **0.8%** | **+$2.90 (+0.4%)** | $107.85 | $140.20 | $59.32 | `$58.03` |
-| **`SNDK`** | `TIER_DEEP_VALUE_CASH_COW` | **4d** | 6 | $89.56 | $99.28 | $595.68 | **0.6%** | **+$58.32 (+10.8%)** | $92.01 `(HIT 🎯)` | $110.41 | $89.56 | `$67.17` |
-| **`INTU`** | `TIER_DEEP_VALUE_CASH_COW` | **5d** | 3 | $272.87 | $285.29 | $855.87 | **0.9%** | **+$37.26 (+4.5%)** | $339.65 | $407.58 | $200.40 | `$204.65` |
-| **`CRMD`** | `TURNAROUND` | **10d** | 183 | $5.60 | $5.56 | $1,017.48 | **1.0%** | **$-7.32 (-0.7%)** | $6.86 | $8.92 | $3.38 | `$4.20` |
-| **`EXE`** | `TIER_DEEP_VALUE_CASH_COW` | **13d** | 13 | $80.87 | $85.38 | $1,109.94 | **1.1%** | **+$58.63 (+5.6%)** | $110.66 | $132.80 | $70.99 | `$60.65` |
-| **`PYPL`** | `COMPOUNDER` | **13d** | 30 | $54.19 | $58.03 | $1,740.90 | **1.8%** | **+$115.20 (+7.1%)** | $75.80 | $94.75 | $47.22 | `$40.64` |
-| **`SND`** | `TURNAROUND` | **12d** | 195 | $4.80 | $4.46 | $869.70 | **0.9%** | **$-66.30 (-7.1%)** | $5.49 | $7.14 | $3.34 | `$3.60` |
-| **`HOG`** | `TURNAROUND` | **13d** | 28 | $32.85 | $34.55 | $967.40 | **1.0%** | **+$47.60 (+5.2%)** | $44.13 | $57.37 | $24.35 | `$24.64` |
-| **`LRN`** | `COMPOUNDER` | **13d** | 24 | $74.57 | $82.62 | $1,982.88 | **2.0%** | **+$193.20 (+10.8%)** | $122.83 | $152.83 | $60.45 | `$55.93` |
-| **`DINO`** | `TURNAROUND` | **13d** | 10 | $89.00 | $89.71 | $897.10 | **0.9%** | **+$7.10 (+0.8%)** | $121.18 | $157.53 | $62.36 | `$66.75` |
-| **`ADBE`** | `COMPOUNDER` | **13d** | 8 | $220.11 | $223.80 | $1,790.40 | **1.8%** | **+$29.52 (+1.7%)** | $281.46 | $349.49 | $176.33 | `$165.08` |
-| **`STRT`** | `COMPOUNDER` | **40d** | 30 | $61.98 | $62.99 | $1,889.70 | **1.9%** | **+$30.30 (+1.6%)** | $78.61 | $99.78 | $48.70 | `$46.48` |
-| **`ZUMZ`** | `COMPOUNDER` | **39d** | 262 | $13.96 | $13.59 | $3,560.58 | **3.6%** | **$-97.15 (-2.7%)** | $18.68 | $23.71 | $11.52 | `$10.47` |
-| **`LOVE`** | `TURNAROUND` | **40d** | 193 | $14.05 | $12.77 | $2,464.61 | **2.5%** | **$-246.21 (-9.1%)** | $20.71 | $26.92 | $11.61 | `$10.54` |
+| **`STRA`** | `TIER_DEEP_VALUE_CASH_COW` | **7d** | 17 | $50.80 | $52.59 | $894.03 | **0.9%** | **+$30.43 (+3.5%)** | $66.68 | $80.01 | $39.57 | `$38.10` |
+| **`TDC`** | `COMPOUNDER` | **7d** | 49 | $35.95 | $36.35 | $1,781.15 | **1.8%** | **+$19.60 (+1.1%)** | $84.85 | $104.90 | $29.74 | `$26.96` |
+| **`TBCH`** | `TIER_DEEP_VALUE_CASH_COW` | **7d** | 59 | $17.05 | $15.49 | $913.91 | **0.9%** | **$-92.04 (-9.2%)** | $19.56 | $23.48 | $11.74 | `$12.79` |
+| **`MPC`** | `TURNAROUND` | **7d** | 1 | $380.51 | $369.83 | $369.83 | **0.4%** | **$-10.68 (-2.8%)** | $467.47 | $607.71 | $243.77 | `$285.38` |
+| **`UPWK`** | `TURNAROUND` | **7d** | 56 | $7.81 | $8.16 | $456.96 | **0.5%** | **+$19.60 (+4.5%)** | $11.35 | $14.76 | $6.06 | `$5.86` |
+| **`SPB`** | `TURNAROUND` | **7d** | 10 | $77.38 | $76.77 | $767.70 | **0.8%** | **$-6.10 (-0.8%)** | $107.85 | $140.20 | $59.32 | `$58.03` |
+| **`INTU`** | `TIER_DEEP_VALUE_CASH_COW` | **8d** | 3 | $272.87 | $283.58 | $850.74 | **0.9%** | **+$32.13 (+3.9%)** | $339.65 | $407.58 | $200.40 | `$204.65` |
+| **`CRMD`** | `TURNAROUND` | **13d** | 183 | $5.60 | $5.62 | $1,028.46 | **1.0%** | **+$3.66 (+0.4%)** | $6.86 | $8.92 | $3.38 | `$4.20` |
+| **`EXE`** | `TIER_DEEP_VALUE_CASH_COW` | **16d** | 13 | $80.87 | $83.99 | $1,091.87 | **1.1%** | **+$40.56 (+3.9%)** | $110.66 | $132.80 | $70.99 | `$60.65` |
+| **`PYPL`** | `COMPOUNDER` | **16d** | 30 | $54.19 | $58.52 | $1,755.60 | **1.8%** | **+$129.90 (+8.0%)** | $75.80 | $94.75 | $47.22 | `$40.64` |
+| **`SND`** | `TURNAROUND` | **16d** | 195 | $4.80 | $4.56 | $889.20 | **0.9%** | **$-46.80 (-5.0%)** | $5.49 | $7.14 | $3.34 | `$3.60` |
+| **`HOG`** | `TURNAROUND` | **16d** | 28 | $32.85 | $34.15 | $956.20 | **1.0%** | **+$36.40 (+4.0%)** | $44.13 | $57.37 | $24.35 | `$24.64` |
+| **`LRN`** | `COMPOUNDER` | **16d** | 24 | $74.57 | $84.26 | $2,022.24 | **2.0%** | **+$232.56 (+13.0%)** | $122.83 | $152.83 | $60.45 | `$55.93` |
+| **`DINO`** | `TURNAROUND` | **16d** | 10 | $89.00 | $90.16 | $901.60 | **0.9%** | **+$11.60 (+1.3%)** | $121.18 | $157.53 | $62.36 | `$66.75` |
+| **`ADBE`** | `COMPOUNDER` | **16d** | 8 | $220.11 | $224.26 | $1,794.08 | **1.8%** | **+$33.20 (+1.9%)** | $281.46 | $349.49 | $176.33 | `$165.08` |
+| **`STRT`** | `COMPOUNDER` | **43d** | 30 | $61.98 | $60.40 | $1,812.00 | **1.8%** | **$-47.40 (-2.5%)** | $78.61 | $99.78 | $48.70 | `$46.48` |
+| **`ZUMZ`** | `COMPOUNDER` | **43d** | 407 | $13.47 | $12.32 | $5,014.24 | **5.1%** | **$-466.14 (-8.5%)** | $18.68 | $23.71 | $11.52 | `$10.10` |
+| **`LOVE`** | `TURNAROUND` | **43d** | 193 | $14.05 | $12.12 | $2,339.16 | **2.4%** | **$-371.66 (-13.7%)** | $20.71 | $26.92 | $11.61 | `$10.54` |
 | **`CRWS`** | `TURNAROUND` | **40d** | 384 | $2.35 | $2.37 | $910.08 | **0.9%** | **+$8.64 (+1.0%)** | $3.17 | $4.12 | $1.83 | `$1.76` |
 | **`DLTH`** | `QUARANTINED` | **40d** | 83 | $4.00 | $4.08 | $338.64 | **0.3%** | **+$6.64 (+2.0%)** | $4.87 | $5.60 | $3.20 | `$3.00` |
-| **`IZEA`** | `NET_NET` | **40d** | 146 | $2.25 | $2.51 | $366.46 | **0.4%** | **+$37.00 (+11.2%)** | $2.57 `(HIT 🎯)` | $3.08 | $2.25 | `$1.69` |
-| **`CASH_USD`** | `TREASURY_MMF` | **Active** | — | $1.00 | $1.00 | **$72,682.92** | **73.2%** | **+$7.07/day** | — | — | — | `3.58% APY` |
-| **TOTAL** | `PORTFOLIO_NAV` | — | — | — | — | **$99,226.97** | **100.0%** | **$176.29 (-0.77%)** | — | — | — | `🟢 HEALTHY` |
+| **`IZEA`** | `NET_NET` | **43d** | 146 | $2.25 | $2.68 | $391.28 | **0.4%** | **+$61.82 (+18.8%)** | $2.57 `(HIT 🎯)` | $3.08 | $2.25 | `$1.69` |
+| **`CASH_USD`** | `TREASURY_MMF` | **Active** | — | $1.00 | $1.00 | **$71,397.63** | **72.4%** | **+$6.95/day** | — | — | — | `3.58% APY` |
+| **TOTAL** | `PORTFOLIO_NAV` | — | — | — | — | **$98,676.60** | **100.0%** | **$-374.08 (-1.32%)** | — | — | — | `🟢 HEALTHY` |
 
-> **💡 Money Market Fund (MMF) Accounting & Settlement Formula:** Cash sweep balance earns **3.58% APY** (brokerage core money market cash sweep posted rate as of `2026-10-27`), generating **+$7.07 / day** (+$2,582.28/yr) on settled dry powder. Under SEC $T+1$ rules, proceeds from liquidated equity positions settle for 1 business day (2 calendar days) before sweeping into interest-bearing MMF.
+> **💡 Money Market Fund (MMF) Accounting & Settlement Formula:** Cash sweep balance earns **3.58% APY** (brokerage core money market cash sweep posted rate as of `2026-10-27`), generating **+$6.95 / day** (+$2,536.80/yr) on settled dry powder. Under SEC $T+1$ rules, proceeds from liquidated equity positions settle for 1 business day (2 calendar days) before sweeping into interest-bearing MMF.
 
 ---
 
@@ -61,22 +60,22 @@
 
 | Tactical Posture | `SPY` Spot (`vs 200D`) | `^VIX` / `VIX3M` | `HY OAS` | `SPY` (`T1 / T2 / T3`) | `Gold` (`Scout / Scale`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`HOLIDAY_THIN_BOOK_WAIT`** | `$739.18` (`+0.65%`) | `18.46` (`0.909x`) | `348 bps` | 🔴 VETOED / 🔴 VETOED / 🟡 LOCKED | 🟢 READY / 🟡 LOCKED |
+| **`PATIENT_DRY_POWDER_WATCH`** | `$728.08` (`-0.89%`) | `21.67` (`0.961x`) | `348 bps` | 🟡 LOCKED / 🟡 LOCKED / 🟡 LOCKED | 🟢 READY / 🟡 LOCKED |
 
 | Cash Waterfall Layer | Dollar Allocation | Rule / Share | Role in Capital Stack |
 | :--- | ---: | :---: | :--- |
-| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$72,682.92** | `73.2% NAV` | Settled + pending MMF cash sweep |
+| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$71,397.63** | `72.4% NAV` | Settled + pending MMF cash sweep |
 | Less: Hard Tobin Survival Floor | -$10,000.00 | `max($10k, 10% NAV)` | Permanent dry-powder reserve |
-| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$38,009.72 | `38 PENDING BUY orders` | Protects single-stock GTC ladders |
-| **Truly Unencumbered Tactical Pool** | **$24,673.20** | **`100.0%` Pool** | Deployable without touching Engine 3 |
-| → Shopping-Spree Reserve (`50%`) / `SPY` (`35%`) / `Gold` (`15%`) | **$12,336.60** / **$8,635.62** / **$3,700.98** | `50 / 35 / 15` | [Open Full Tactical Dip Radar →](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) |
+| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$34,534.54 | `35 PENDING BUY orders` | Protects single-stock GTC ladders |
+| **Truly Unencumbered Tactical Pool** | **$26,863.09** | **`100.0%` Pool** | Deployable without touching Engine 3 |
+| → Shopping-Spree Reserve (`50%`) / `SPY` (`35%`) / `Gold` (`15%`) | **$13,431.55** / **$9,402.08** / **$4,029.46** | `50 / 35 / 15` | [Open Full Tactical Dip Radar →](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) |
 
 <details markdown="1">
 <summary>🔎 <b>Click to Expand Position-Level Audit Ledgers (Fills, VWAP Ratchets & Milestones)</b></summary>
 
 ### `STRA` — Strategic Education, Inc. (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `4 trading days`
-- **Capital Sized:** `$2,777.80` | **Deployed:** `$863.60` | **Current NAV Value:** `$895.39`
+- **Entry Date:** `2026-12-01` | **Holding Duration:** `7 trading days`
+- **Capital Sized:** `$2,777.80` | **Deployed:** `$863.60` | **Current NAV Value:** `$894.03`
 - **Cost Basis:** `$50.80` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$38.10`
 - **Exit Discipline:** Target 1 `$66.68` (Trim 50%) | Target 2 `$80.01` (Cleanout 100%) | Hard Stop `$39.57`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -90,8 +89,8 @@
 ---
 
 ### `TDC` — TERADATA CORP /DE/ (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `4 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,761.55` | **Current NAV Value:** `$1,778.70`
+- **Entry Date:** `2026-12-01` | **Holding Duration:** `7 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,761.55` | **Current NAV Value:** `$1,781.15`
 - **Cost Basis:** `$35.95` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$26.96`
 - **Exit Discipline:** Target 1 `$84.85` (Trim 50%) | Target 2 `$104.90` (Cleanout 100%) | Hard Stop `$29.74`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -105,8 +104,8 @@
 ---
 
 ### `TBCH` — Turtle Beach Corp (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `4 trading days`
-- **Capital Sized:** `$2,777.80` | **Deployed:** `$1,005.95` | **Current NAV Value:** `$931.02`
+- **Entry Date:** `2026-12-01` | **Holding Duration:** `7 trading days`
+- **Capital Sized:** `$2,777.80` | **Deployed:** `$1,005.95` | **Current NAV Value:** `$913.91`
 - **Cost Basis:** `$17.05` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$12.79`
 - **Exit Discipline:** Target 1 `$19.56` (Trim 50%) | Target 2 `$23.48` (Cleanout 100%) | Hard Stop `$11.74`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -120,8 +119,8 @@
 ---
 
 ### `MPC` — Marathon Petroleum Corp (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `4 trading days`
-- **Capital Sized:** `$1,428.60` | **Deployed:** `$380.51` | **Current NAV Value:** `$370.82`
+- **Entry Date:** `2026-12-01` | **Holding Duration:** `7 trading days`
+- **Capital Sized:** `$1,428.60` | **Deployed:** `$380.51` | **Current NAV Value:** `$369.83`
 - **Cost Basis:** `$380.51` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$285.38`
 - **Exit Discipline:** Target 1 `$467.47` (Trim 50%) | Target 2 `$607.71` (Cleanout 100%) | Hard Stop `$243.77`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -135,8 +134,8 @@
 ---
 
 ### `UPWK` — UPWORK, INC (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `4 trading days`
-- **Capital Sized:** `$1,428.60` | **Deployed:** `$437.36` | **Current NAV Value:** `$434.00`
+- **Entry Date:** `2026-12-01` | **Holding Duration:** `7 trading days`
+- **Capital Sized:** `$1,428.60` | **Deployed:** `$437.36` | **Current NAV Value:** `$456.96`
 - **Cost Basis:** `$7.81` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$5.86`
 - **Exit Discipline:** Target 1 `$11.35` (Trim 50%) | Target 2 `$14.76` (Cleanout 100%) | Hard Stop `$6.06`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -150,8 +149,8 @@
 ---
 
 ### `SPB` — Spectrum Brands Holdings, Inc. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `4 trading days`
-- **Capital Sized:** `$1,428.60` | **Deployed:** `$773.80` | **Current NAV Value:** `$776.70`
+- **Entry Date:** `2026-12-01` | **Holding Duration:** `7 trading days`
+- **Capital Sized:** `$1,428.60` | **Deployed:** `$773.80` | **Current NAV Value:** `$767.70`
 - **Cost Basis:** `$77.38` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$58.03`
 - **Exit Discipline:** Target 1 `$107.85` (Trim 50%) | Target 2 `$140.20` (Cleanout 100%) | Hard Stop `$59.32`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -164,25 +163,9 @@
 
 ---
 
-### `SNDK` — Sandisk Corp (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `4 trading days`
-- **Capital Sized:** `$2,777.80` | **Deployed:** `$537.36` | **Current NAV Value:** `$595.68`
-- **Cost Basis:** `$89.56` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$67.17`
-- **Exit Discipline:** Target 1 `$92.01` (Trim 50%) | Target 2 `$110.41` (Cleanout 100%) | Hard Stop `$89.56`
-- **Current Status:** `PARTIALLY_TRIMMED` | **Realized P&L:** `$14.70`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_SNDK_T1_20261201` | `T1` | BUY | MARKET | $73.61 | $89.56 | 12 | 12 | $-1,074.72 | `FILLED` | `2026-12-01` | `2026-12-01` |
-| `ORD_SNDK_T2_20261201` | `T2` | BUY | LIMIT | $76.13 | $0.00 | 11 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-| `ORD_SNDK_T3_20261201` | `T3` | BUY | LIMIT | $62.70 | $0.00 | 13 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-| `ORD_SNDK_EXIT_T1_20261202` | `EXIT_T1` | SELL | LIMIT | $92.01 | $92.01 | 6 | 6 | $552.06 | `FILLED` | `2026-12-02` | `2026-12-02` |
-
----
-
 ### `INTU` — INTUIT INC. (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-11-30` | **Holding Duration:** `5 trading days`
-- **Capital Sized:** `$2,777.80` | **Deployed:** `$818.61` | **Current NAV Value:** `$855.87`
+- **Entry Date:** `2026-11-30` | **Holding Duration:** `8 trading days`
+- **Capital Sized:** `$2,777.80` | **Deployed:** `$818.61` | **Current NAV Value:** `$850.74`
 - **Cost Basis:** `$272.87` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$204.65`
 - **Exit Discipline:** Target 1 `$339.65` (Trim 50%) | Target 2 `$407.58` (Cleanout 100%) | Hard Stop `$200.40`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -196,8 +179,8 @@
 ---
 
 ### `CRMD` — CorMedix Inc. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-25` | **Holding Duration:** `10 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$1,024.80` | **Current NAV Value:** `$1,017.48`
+- **Entry Date:** `2026-11-25` | **Holding Duration:** `13 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$1,024.80` | **Current NAV Value:** `$1,028.46`
 - **Cost Basis:** `$5.60` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$4.20`
 - **Exit Discipline:** Target 1 `$6.86` (Trim 50%) | Target 2 `$8.92` (Cleanout 100%) | Hard Stop `$3.38`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -211,8 +194,8 @@
 ---
 
 ### `EXE` — EXPAND ENERGY Corp (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `13 trading days`
-- **Capital Sized:** `$3,500.00` | **Deployed:** `$1,051.31` | **Current NAV Value:** `$1,109.94`
+- **Entry Date:** `2026-11-22` | **Holding Duration:** `16 trading days`
+- **Capital Sized:** `$3,500.00` | **Deployed:** `$1,051.31` | **Current NAV Value:** `$1,091.87`
 - **Cost Basis:** `$80.87` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$60.65`
 - **Exit Discipline:** Target 1 `$110.66` (Trim 50%) | Target 2 `$132.80` (Cleanout 100%) | Hard Stop `$70.99`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -226,8 +209,8 @@
 ---
 
 ### `PYPL` — PayPal Holdings, Inc. (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `13 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,625.70` | **Current NAV Value:** `$1,740.90`
+- **Entry Date:** `2026-11-22` | **Holding Duration:** `16 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,625.70` | **Current NAV Value:** `$1,755.60`
 - **Cost Basis:** `$54.19` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$40.64`
 - **Exit Discipline:** Target 1 `$75.80` (Trim 50%) | Target 2 `$94.75` (Cleanout 100%) | Hard Stop `$47.22`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -241,8 +224,8 @@
 ---
 
 ### `SND` — Smart Sand, Inc. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `12 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$936.00` | **Current NAV Value:** `$869.70`
+- **Entry Date:** `2026-11-22` | **Holding Duration:** `16 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$936.00` | **Current NAV Value:** `$889.20`
 - **Cost Basis:** `$4.80` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$3.60`
 - **Exit Discipline:** Target 1 `$5.49` (Trim 50%) | Target 2 `$7.14` (Cleanout 100%) | Hard Stop `$3.34`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -256,8 +239,8 @@
 ---
 
 ### `HOG` — HARLEY-DAVIDSON, INC. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `13 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$919.80` | **Current NAV Value:** `$967.40`
+- **Entry Date:** `2026-11-22` | **Holding Duration:** `16 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$919.80` | **Current NAV Value:** `$956.20`
 - **Cost Basis:** `$32.85` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$24.64`
 - **Exit Discipline:** Target 1 `$44.13` (Trim 50%) | Target 2 `$57.37` (Cleanout 100%) | Hard Stop `$24.35`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -271,8 +254,8 @@
 ---
 
 ### `LRN` — Stride, Inc. (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `13 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,789.68` | **Current NAV Value:** `$1,982.88`
+- **Entry Date:** `2026-11-22` | **Holding Duration:** `16 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,789.68` | **Current NAV Value:** `$2,022.24`
 - **Cost Basis:** `$74.57` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$55.93`
 - **Exit Discipline:** Target 1 `$122.83` (Trim 50%) | Target 2 `$152.83` (Cleanout 100%) | Hard Stop `$60.45`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -286,8 +269,8 @@
 ---
 
 ### `DINO` — HF Sinclair Corp (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `13 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$890.00` | **Current NAV Value:** `$897.10`
+- **Entry Date:** `2026-11-22` | **Holding Duration:** `16 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$890.00` | **Current NAV Value:** `$901.60`
 - **Cost Basis:** `$89.00` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$66.75`
 - **Exit Discipline:** Target 1 `$121.18` (Trim 50%) | Target 2 `$157.53` (Cleanout 100%) | Hard Stop `$62.36`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -301,8 +284,8 @@
 ---
 
 ### `ADBE` — ADOBE INC. (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `13 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,760.88` | **Current NAV Value:** `$1,790.40`
+- **Entry Date:** `2026-11-22` | **Holding Duration:** `16 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,760.88` | **Current NAV Value:** `$1,794.08`
 - **Cost Basis:** `$220.11` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$165.08`
 - **Exit Discipline:** Target 1 `$281.46` (Trim 50%) | Target 2 `$349.49` (Cleanout 100%) | Hard Stop `$176.33`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -316,8 +299,8 @@
 ---
 
 ### `STRT` — STRATTEC SECURITY CORP (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-10-26` | **Holding Duration:** `40 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,859.40` | **Current NAV Value:** `$1,889.70`
+- **Entry Date:** `2026-10-26` | **Holding Duration:** `43 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,859.40` | **Current NAV Value:** `$1,812.00`
 - **Cost Basis:** `$61.98` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$46.48`
 - **Exit Discipline:** Target 1 `$78.61` (Trim 50%) | Target 2 `$99.78` (Cleanout 100%) | Hard Stop `$48.70`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -331,9 +314,9 @@
 ---
 
 ### `ZUMZ` — Zumiez Inc (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-10-26` | **Holding Duration:** `39 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$3,657.73` | **Current NAV Value:** `$3,560.58`
-- **Cost Basis:** `$13.96` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$10.47`
+- **Entry Date:** `2026-10-26` | **Holding Duration:** `43 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$5,480.38` | **Current NAV Value:** `$5,014.24`
+- **Cost Basis:** `$13.47` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$10.10`
 - **Exit Discipline:** Target 1 `$18.68` (Trim 50%) | Target 2 `$23.71` (Cleanout 100%) | Hard Stop `$11.52`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
@@ -341,13 +324,13 @@
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
 | `ORD_ZUMZ_T1_20261026` | `T1` | BUY | MARKET | $14.37 | $14.44 | 127 | 127 | $-1,833.88 | `FILLED` | `2026-10-26` | `2026-10-26` |
 | `ORD_ZUMZ_T2_20261026` | `T2` | BUY | LIMIT | $13.51 | $13.51 | 135 | 135 | $-1,823.85 | `FILLED` | `2026-10-26` | `2026-10-27` |
-| `ORD_ZUMZ_T3_20261026` | `T3` | BUY | LIMIT | $12.57 | $0.00 | 145 | 0 | $0.00 | `PENDING` | `2026-10-26` | `-` |
+| `ORD_ZUMZ_T3_20261026` | `T3` | BUY | LIMIT | $12.57 | $12.57 | 145 | 145 | $-1,822.65 | `FILLED` | `2026-10-26` | `2026-12-07` |
 
 ---
 
 ### `LOVE` — Lovesac Co (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-10-26` | **Holding Duration:** `40 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$2,710.82` | **Current NAV Value:** `$2,464.61`
+- **Entry Date:** `2026-10-26` | **Holding Duration:** `43 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$2,710.82` | **Current NAV Value:** `$2,339.16`
 - **Cost Basis:** `$14.05` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$10.54`
 - **Exit Discipline:** Target 1 `$20.71` (Trim 50%) | Target 2 `$26.92` (Cleanout 100%) | Hard Stop `$11.61`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
@@ -391,8 +374,8 @@
 ---
 
 ### `IZEA` — IZEA Worldwide, Inc. (`TIER_2_NET_NET`)
-- **Entry Date:** `2026-10-26` | **Holding Duration:** `40 trading days`
-- **Capital Sized:** `$1,000.00` | **Deployed:** `$329.46` | **Current NAV Value:** `$366.46`
+- **Entry Date:** `2026-10-26` | **Holding Duration:** `43 trading days`
+- **Capital Sized:** `$1,000.00` | **Deployed:** `$329.46` | **Current NAV Value:** `$391.28`
 - **Cost Basis:** `$2.25` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$1.69`
 - **Exit Discipline:** Target 1 `$2.57` (Trim 50%) | Target 2 `$3.08` (Cleanout 100%) | Hard Stop `$2.25`
 - **Current Status:** `PARTIALLY_TRIMMED` | **Realized P&L:** `$46.40`
@@ -415,7 +398,6 @@
 | :--- | :---: | :---: | ---: | ---: | ---: | :---: | :--- |
 | **`STRT`** | `T2` | `LIMIT` | **$56.84** | 32 sh | $1,818.88 | `2026-10-26` | Tranche 2 Retest Limit (-6.0%) |
 | **`STRT`** | `T3` | `LIMIT` | **$52.91** | 34 sh | $1,798.94 | `2026-10-26` | Tranche 3 Flush Limit (-12.5%) |
-| **`ZUMZ`** | `T3` | `LIMIT` | **$12.57** | 145 sh | $1,822.65 | `2026-10-26` | Tranche 3 Flush Limit (-12.5%) |
 | **`IZEA`** | `T3` | `LIMIT` | **$2.06** | 161 sh | $331.66 | `2026-10-26` | Tranche 3 Flush Limit (-12.5%) |
 | **`CRWS`** | `T3` | `LIMIT` | **$2.12** | 213 sh | $451.56 | `2026-10-26` | Tranche 3 Flush Limit (-12.5%) |
 | **`DLTH`** | `T2` | `LIMIT` | **$3.73** | 89 sh | $331.97 | `2026-10-26` | Tranche 2 Retest Limit (-6.0%) |
@@ -440,8 +422,6 @@
 | **`INTU`** | `T3` | `LIMIT` | **$207.21** | 3 sh | $621.63 | `2026-11-30` | Tranche 3 Flush Limit (-12.5%) |
 | **`STRA`** | `T2` | `LIMIT` | **$44.85** | 19 sh | $852.15 | `2026-12-01` | Tranche 2 Retest Limit (-6.0%) |
 | **`STRA`** | `T3` | `LIMIT` | **$38.90** | 23 sh | $894.70 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
-| **`SNDK`** | `T2` | `LIMIT` | **$76.13** | 11 sh | $837.43 | `2026-12-01` | Tranche 2 Retest Limit (-6.0%) |
-| **`SNDK`** | `T3` | `LIMIT` | **$62.70** | 13 sh | $815.10 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
 | **`TDC`** | `T2` | `LIMIT` | **$33.80** | 54 sh | $1,825.20 | `2026-12-01` | Tranche 2 Retest Limit (-6.0%) |
 | **`TDC`** | `T3` | `LIMIT` | **$31.46** | 58 sh | $1,824.68 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
 | **`TBCH`** | `T2` | `LIMIT` | **$15.20** | 60 sh | $912.00 | `2026-12-01` | Tranche 2 Retest Limit (-6.0%) |
@@ -459,6 +439,7 @@
 
 | Ticker | Archetype | Entry Date | Closed Date | Days Held | Exit Price | Exit Reason | Realized P&L ($) |
 | :--- | :--- | :---: | :---: | :---: | ---: | :---: | ---: |
+| **`SNDK`** | `TIER_DEEP_VALUE_CASH_COW` | `2026-12-01` | `2026-12-07` | **7d** | $89.56 | `HARD_STOP` | **+$14.70** |
 | **`UEIC`** | `TIER_2_NET_NET` | `2026-10-26` | `2026-11-24` | **30d** | $5.17 | `HARD_STOP` | **+$32.96** |
 | **`NRDS`** | `TIER_1_COMPOUNDER` | `2026-10-26` | `2026-11-06` | **12d** | $7.95 | `HARD_STOP` | **$-1,043.38** |
 
@@ -471,10 +452,10 @@
 | :--- | ---: | ---: | ---: | :---: |
 | **Tier 1: COMPOUNDER** | $65,000.00 | $33,000.00 (50.8%) | $32,000.00 | 🟢 UNCONSTRAINED |
 | **Tier 3: TURNAROUND** | $20,000.00 | $19,641.00 (98.2%) | $359.00 | 🟡 TIGHT |
-| **Cash Cow / Deep Value** | $15,000.00 | $14,611.20 (97.4%) | $388.80 | 🟡 TIGHT |
+| **Cash Cow / Deep Value** | $15,000.00 | $11,833.40 (78.9%) | $3,166.60 | 🟢 UNCONSTRAINED |
 | **Tier 2: NET_NET** | $5,000.00 | $1,000.00 (20.0%) | $4,000.00 | 🟢 UNCONSTRAINED |
 | **Quarantined (Defensive Cap)** | $1,000.00 | $1,000.00 (100.0%) | $0.00 | 🔴 FULL |
-| **Treasury Dry Powder Floor** | $10,000.00 Min (10% NAV) | $72,682.92 (73.2%) | $62,682.92 | 🟢 HEALTHY (73.2%) |
+| **Treasury Dry Powder Floor** | $10,000.00 Min (10% NAV) | $71,397.63 (72.4%) | $61,397.63 | 🟢 HEALTHY (72.4%) |
 
 </details>
 
@@ -483,7 +464,7 @@
 
 ### 1. Double-Entry Accounting & SEC Rule 15c6-1 ($T+1$) Settlement
 - **Stateful SQLite Ledger:** Portfolio state is tracked in `data_lake/portfolio_tracker.sqlite` with strict double-entry ledger debit/credit balances across cash, equities, and brokerage interest.
-- **Dynamic 3.58% Cash Sweep Yield:** Settled dry powder accrues daily brokerage sweep interest at **3.58% APY** (**+$7.07/day** on **$72,131** settled reserves as of `2026-10-27`). Proceeds from trimmed or closed equity positions settle for 1 trading session under SEC $T+1$ before earning sweep interest.
+- **Dynamic 3.58% Cash Sweep Yield:** Settled dry powder accrues daily brokerage sweep interest at **3.58% APY** (**+$6.95/day** on **$70,860** settled reserves as of `2026-10-27`). Proceeds from trimmed or closed equity positions settle for 1 trading session under SEC $T+1$ before earning sweep interest.
 
 ### 2. Microstructure Execution: 3-Tranche Limit Order Ladders
 - **Tranche 1 (33.3% Market Entry):** Established immediately upon passing Stage 2 forensic triage.
