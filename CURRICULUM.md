@@ -191,11 +191,11 @@ The system tracks 7 deterministic market-moving releases within a 45-day horizon
 
 ---
 
-## 8. Metals, Miners & Dollar Cross-Asset Radar (`GDX/GLD`, `Gold × DXY`, `Gold/WTI`, OLS Betas)
-* **Data Source & Shared Seam:** Reuses the Layer-1 OHLCV feed and cache (`ingestion/tactical_dip_data.py::fetch_metals_cross_asset_frames` + atomic `benchmark_tape.py` fallback for `GC=F / CL=F` spot) and pure Layer-2 math (`models/tactical_dip_model.py::compute_metals_cross_asset_snapshot`) rendered inside the `Metals, Miners & Dollar Cross-Asset Radar` Kramdown drawer (`models/macro_regime.py::render_metals_cross_asset_drawer`). Missing feeds fail closed (`Unavailable` / `N/A`); zero synthetic candles or hardcoded prices are permitted.
+## 8. Metals, Miners & Dollar Cross-Asset Radar (`GDX/GLD`, `Gold × DXY`, `Gold/WTI`, Spot `GSR`, OLS Betas)
+* **Data Source & Shared Seam:** Reuses the Layer-1 OHLCV feed and cache (`ingestion/tactical_dip_data.py::fetch_metals_cross_asset_frames` for `GLD`, `GDX`, `GC=F`, `SI=F`, `CL=F`, `DX-Y.NYB`, `SPY`, plus `ingestion/macro_vitals.py` `DFII10` `200D` SMA and atomic `benchmark_tape.py` fallback for `GC=F / CL=F` spot) and pure Layer-2 math (`models/tactical_dip_model.py::compute_metals_cross_asset_snapshot`) rendered inside the `Metals, Miners & Dollar Cross-Asset Radar` Kramdown drawer (`models/macro_regime.py::render_metals_cross_asset_drawer`). Missing feeds fail closed (`Unavailable` / `N/A`); zero synthetic candles, hardcoded prices, or fee-decayed ETF fallbacks (`GLD / SLV`) are permitted.
 * **Formulas & Institutional Rationale:**
   $$\text{Miner Relative Strength} = \frac{\text{GDX}}{\text{GLD}} \quad (\text{Support Shelf: } 0.216) \qquad \text{Equity-Beta Filter} = \Delta_{20\text{d}}\!\left(\frac{\text{GDX}}{\text{SPY}}\right)$$
-  $$\text{FX-Adjusted Non-USD Gold Demand} = \frac{\text{GLD} \times \text{DXY}}{100} \qquad \text{Miner Energy-Cost Margin} = \frac{\text{GC=F}}{\text{CL=F}}$$
+  $$\text{FX-Adjusted Non-USD Gold Demand} = \frac{\text{GLD} \times \text{DXY}}{100} \qquad \text{Miner Energy-Cost Margin} = \frac{\text{GC=F}}{\text{CL=F}} \qquad \text{Spot GSR} = \frac{\text{GC=F}}{\text{SI=F}}$$
   $$\beta_{252\text{d}}(Y, X) = \frac{\text{Cov}(r_Y, r_X)}{\text{Var}(r_X)} \quad (\text{requires } \ge 120 \text{ aligned daily return sessions})$$
 * **Why `Gold × DXY` Instead of Raw `GLD / DXY` or `GDX / DXY`:**
   Gold is quoted in $\text{USD}/\text{oz}$ while `DXY` measures USD strength in $\text{FX}/\text{USD}$. Dividing `GLD / DXY` yields squared-dollar units ($\text{USD}^2 / (\text{oz}\cdot\text{FX})$) that double-count dollar translation moves and *mute* simultaneous `Gold ↑ + DXY ↑` rallies. Multiplying `GLD × DXY / 100` cancels `USD` to isolate non-USD global gold demand (`FX/oz`) cleanly.
@@ -203,6 +203,7 @@ The system tracks 7 deterministic market-moving releases within a 45-day horizon
   * **5-Session Control Test (`Headwind Absorption` vs. `Tailwind Rejection`):** Aligned 5-trading-day moves flag `Headwind Absorption` when `GLD >= +0.50%` alongside `DXY >= +0.15%`, and `Tailwind Rejection` when `GLD <= -0.50%` despite `DXY <= -0.15%`.
   * **Policy-Regime Fork (`2008` Easing vs. `2015` Tightening):** Active Fed tightening alongside `DXY >= 200W SMA` defaults to `2015` caution until policy pauses or `DXY` drops beneath its `200W` SMA; Fed easing + `DXY < 200W SMA` aligns with `2008` tailwinds. Always pair sharp post-flush miner rebounds with the `7/7` `GDX` 6-month undercut base rate and discount thin holiday half-day closes until verified on full-liquidity weekly closes.
   * **Dual-Edged Energy Margin Caveat:** Falling WTI crude lowers mine diesel/power `AISC` costs right as bullion rebounds, expanding producer margins—unless an acute crude slide (`20D <= -15%`) reflects recessionary contraction where mining equities trade like stocks first and gold second.
+  * **Spot Gold / Silver Ratio (`GC=F / SI=F`) Real-Yield Conditioning:** Always computed from spot futures (never fee-decayed `GLD / SLV`, where `SLV` carries `0.50%` ER vs. `GLD` `0.40%`). Because the spot GSR shifted structurally higher (`20Y` median `71.1` vs. `2018–2026` median `82.3`), `GSR >= 80` while `10Y` TIPS real yields rise (`DFII10 > 200D SMA`) has historically produced `+0.0%` median 12M `SLV − GLD` (`50%` win rate). GSR operates strictly as a cross-asset diagnostic barometer (`< 55` Silver Froth Warning; `80–90` conditioned on `DFII10 <= 200D SMA`; `>= 90` Extreme Capitulation Watch), never a standalone buy trigger.
 
 ---
 

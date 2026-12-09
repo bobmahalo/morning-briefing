@@ -1,5 +1,5 @@
 # ☕ Antigravity Morning Briefing: Executive Overview (V1.1)
-**Generated:** 2026-12-08 14:44:26 UTC | **Engine:** Antigravity V3 Core (Dual-Engine System)
+**Generated:** 2026-12-09 15:49:26 UTC | **Engine:** Antigravity V3 Core (Dual-Engine System)
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -11,13 +11,13 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ ANTIGRAVITY MORNING BRIEFING: 60-SECOND EXECUTIVE DASHBOARD                  │
-│ Generated: 2026-12-08 14:44 UTC | Macro Regime: REFLATION REGIME             │
-│ VIX: 22.15 | Treasury Floor: 4.25% | Core Compounder Posture: 65%            │
+│ Generated: 2026-12-09 15:49 UTC | Macro Regime: REFLATION REGIME             │
+│ VIX: Conflict | Treasury Floor: 4.25% | Core Compounder Posture: 65%         │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
-- **🎯 Top Yield Stacker Watchlist Pick (0 Tier 1 Liquid CSPs):** `NTRS` ($150.00 Strike, 38 DTE, 10.0% Stacked Yield — Tier 2 Caveats)
-- **🛡️ Top Deep-Value Finalist:** `LRN` (Stride — $82.39, 13.9% Owner FCF Yield, $133.62 ZG Owner IV, Piotroski 7/9)
+- **🎯 Top Yield Stacker Watchlist Pick (0 Tier 1 Liquid CSPs):** `PYPL` ($51.00 Strike, 30 DTE, 10.7% Stacked Yield — Tier 2 Caveats)
+- **🛡️ Top Deep-Value Finalist:** `LRN` (Stride — $83.62, 13.7% Owner FCF Yield, $133.62 ZG Owner IV, Piotroski 7/9)
 
 <details markdown="1">
 <summary>💡 <b>How to Trade the 2 Independent Strategy Engines in 60 Seconds (Click to Expand Guide)</b></summary>
@@ -31,20 +31,20 @@
 
 ---
 
-> **⚡ VOLATILITY REGIME STATUS: 🟢 NORMAL_VOLATILITY (VIX 22.1)**  
-> Market volatility sits within typical historical distributions. Standard 3-tranche limit ladder execution is appropriate across qualified archetype candidates.
+> **⚡ VOLATILITY REGIME STATUS: ⚪ VOLATILITY_DATA_UNAVAILABLE**  
+> Live VIX data offline; default execution rules apply.
 
 <!-- START_MACRO_PULSE_STRIP -->
 ### 🌐 Global Benchmark Strip (Daily Cross-Asset Pulse)
-> 📸 **SNAPSHOT:** Previous Close / Pre-Market as of 2026-12-08 14:44 UTC (Live)
+> ⚠️ **STALE SNAPSHOT:** Cached Close as of 2026-12-09 15:49 UTC (~0h old) (Cache Stale)
 
 | **S&P 500**<br>`^GSPC` | **NASDAQ Comp**<br>`^IXIC` | **Russell 2000**<br>`^RUT` | **US 10Y Yield**<br>`^TNX` | **WTI Crude**<br>`CL=F` | **Gold**<br>`GC=F` | **Bitcoin**<br>`BTC-USD` | **VIX**<br>`^VIX` |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **7,254.6** | **24,008.4** | **2,712.6** | **5.00%** | **$81.63** | **$3,811.40** | **$47,125** | **22.15** |
-| `+0.44% 🟢` | `+0.77% 🟢` | `-0.47% 🔴` | `-1 bps 🟢` | `+0.05% 🔴` | `+0.70% 🟢` | `-0.59% 🔴` | `-1.11 🟢` |
+| **7,270.1** | **24,123.6** | **2,737.7** | **4.98%** | **$82.52** | **$3,814.90** | **$50,592** | **Conflict** |
+| `+0.18% 🟢` | `+0.41% 🟢` | `+0.78% 🟢` | `-2 bps 🟢` | `+0.28% 🔴` | `+0.47% 🟢` | `+6.97% 🟢` | `N/A` |
 
 ### 🧭 Macro Regime & Economic Vitals
-> 📅 **Macro Vitals Baseline:** As of `2026-12-08` (Current)
+> 📅 **Macro Vitals Baseline:** As of `2026-12-09` (Current)
 
 ```text
 ┌───────────────────────────────────────────────────────────────────────────────┐
@@ -52,8 +52,8 @@
 ├───────────────────────────────────────────────────────────────────────────────┤
 │ • Macro Weather Phase: REFLATION (Growth Accelerating | Inflation Rising)     │
 │ • Fed Net Liquidity:   $5.77T ($-16B 30-Day Trend [Contracting])              │
-│ • Yield Curve (10Y-2Y): +22 bps (Bear Flattening - Front-End Policy Pressure) │
-│ • Credit Risk (HY OAS): 355 bps (-13 bps [Tightening]) - Elevated Concavity   │
+│ • Yield Curve (10Y-2Y): +18 bps (Bear Flattening - Front-End Policy Pressure) │
+│ • Credit Risk (HY OAS): 360 bps (+9 bps [Widening]) - Elevated Concavity      │
 │ • Margin Debt (FINRA): $1.48T (3.41x Free Cash | +1.8% MoM [Elevated Tinder]) │
 │ • Allocation Posture:  65% Compounders | 15% Turnarounds | 20% Cash/T-Bill    │
 └───────────────────────────────────────────────────────────────────────────────┘
@@ -65,11 +65,11 @@
 | **Core CPI Inflation** | **2.6%** | 2.5% | 📈 Accelerating | Ex-Food & Energy YoY (FRED CPILFESL) (latest index 339.90 in Oct 2026; prior-year shutdown gap skipped) |
 | **Core PCE Inflation** | **3.3%** | 3.1% | 📈 Accelerating | Federal Reserve primary Core PCE inflation YoY (FRED PCEPILFE) |
 | **Fed Funds Rate** | **3.75%–4.00%** | 3.50%–3.75% | 📈 Tightening | Federal Reserve policy target range & EFFR (FRED DFEDTARL/U, DFF) |
-| **10Y - 2Y Spread** | **+22 bps** | 35 bps | 📉 Bear Flattening | 10Y (5.01%) minus 2Y (4.79%) vs. 30d prior (4.86% / 4.51%) |
-| **10Y Real Yield (TIPS)** | **+2.89%** | +2.63% | 📈 Restrictive Hurdle | 10Y TIPS Real Yield (Nominal 10Y minus Breakeven Inflation); institutional real discount-rate hurdle (>2.0% compresses high-multiple growth). |
+| **10Y - 2Y Spread** | **+18 bps** | 35 bps | 📉 Bear Flattening | 10Y (5.01%) minus 2Y (4.83%) vs. 30d prior (4.86% / 4.51%) |
+| **10Y Real Yield (TIPS)** | **+2.88%** | +2.63% | 📈 Restrictive Hurdle | 10Y TIPS Real Yield (Nominal 10Y minus Breakeven Inflation); institutional real discount-rate hurdle (>2.0% compresses high-multiple growth). |
 | **30Y Mortgage Spread** | **+220 bps (7.21%)** | +238 bps | 📉 Spread Compressing | 30Y Fixed Mortgage (7.21%) minus 10Y Treasury (+220 bps vs. ~170 bps norm); gauges MBS negative convexity and rate-volatility tax. |
 | **Fed Net Liquidity** | **$5.77T** | $5.79T | 📉 -$16B 30D Trend | Net Liquidity Proxy (WALCL - TGA - ON RRP) tracking commercial bank reserve plumbing |
-| **Credit Risk (HY OAS)** | **355 bps** | 368 bps | 📉 Tightening | ICE BofA US High Yield Index Option-Adjusted Spread (FRED BAMLH0A0HYM2); leading indicator for corporate default risk and market liquidity. |
+| **Credit Risk (HY OAS)** | **360 bps** | 351 bps | 📈 Widening | ICE BofA US High Yield Index Option-Adjusted Spread (FRED BAMLH0A0HYM2); leading indicator for corporate default risk and market liquidity. |
 | **FINRA Margin Debt** | **$1.48T (3.41x Cash)** | $1.45T (3.42x) | 📈 +1.8% MoM (Elevated Tinder) | FINRA Rule 4521(d) Margin Debt ($1.48T) vs. Free Credit Cash ($433.9B); structural dry-tinder leverage gauge (monthly, ~3-week lag). |
 
 <details markdown="1">
@@ -159,63 +159,65 @@
 </details>
 
 <details markdown="1">
-<summary>🏛️ <b>U.S. Treasury Yield Curve &amp; ICE BofA Corporate Credit Ladder (10Y `5.01%` | BBB Yield `6.17%` | HY OAS `355 bps` — Click to Expand)</b></summary>
+<summary>🏛️ <b>U.S. Treasury Yield Curve &amp; ICE BofA Corporate Credit Ladder (10Y `5.01%` | BBB Yield `6.19%` | HY OAS `360 bps` — Click to Expand)</b></summary>
 
-> **Treasury Yield Curve (US Treasury, as of `2026-12-07`):** `10Y–3M`: `+64 bps` | `10Y–2Y`: `+22 bps` | `30Y–5Y`: `+53 bps`
+> **Treasury Yield Curve (US Treasury, as of `2026-12-08`):** `10Y–3M`: `+64 bps` | `10Y–2Y`: `+18 bps` | `30Y–5Y`: `+53 bps`
 
 | Tenor | Nominal Yield | 30D Prior | 30D $\Delta$ | TIPS Real Yield | Implied Breakeven |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1M** | **`4.28%`** | `4.02%` | `+26 bps` | `—` | `—` |
+| **1M** | **`4.29%`** | `4.02%` | `+27 bps` | `—` | `—` |
 | **3M** | **`4.37%`** | `4.19%` | `+18 bps` | `—` | `—` |
 | **6M** | **`4.54%`** | `4.23%` | `+31 bps` | `—` | `—` |
-| **1Y** | **`4.68%`** | `4.33%` | `+35 bps` | `—` | `—` |
-| **2Y** | **`4.79%`** | `4.51%` | `+28 bps` | `—` | `—` |
-| **3Y** | **`4.78%`** | `4.59%` | `+19 bps` | `—` | `—` |
-| **5Y** | **`4.84%`** | `4.64%` | `+20 bps` | `+2.73%` | `2.11%` |
-| **7Y** | **`4.91%`** | `4.74%` | `+17 bps` | `+2.80%` | `2.11%` |
-| **10Y** | **`5.01%`** | `4.86%` | `+15 bps` | `+2.89%` | `2.12%` |
-| **20Y** | **`5.41%`** | `5.29%` | `+12 bps` | `+3.12%` | `2.29%` |
-| **30Y** | **`5.37%`** | `5.26%` | `+11 bps` | `+3.24%` | `2.13%` |
+| **1Y** | **`4.71%`** | `4.33%` | `+38 bps` | `—` | `—` |
+| **2Y** | **`4.83%`** | `4.51%` | `+32 bps` | `—` | `—` |
+| **3Y** | **`4.81%`** | `4.59%` | `+22 bps` | `—` | `—` |
+| **5Y** | **`4.85%`** | `4.64%` | `+21 bps` | `+2.72%` | `2.13%` |
+| **7Y** | **`4.92%`** | `4.74%` | `+18 bps` | `+2.79%` | `2.13%` |
+| **10Y** | **`5.01%`** | `4.86%` | `+15 bps` | `+2.88%` | `2.13%` |
+| **20Y** | **`5.42%`** | `5.29%` | `+13 bps` | `+3.11%` | `2.31%` |
+| **30Y** | **`5.38%`** | `5.26%` | `+12 bps` | `+3.24%` | `2.14%` |
 
-> **ICE BofA Corporate Credit Curves (FRED, as of `2026-12-04`):** Broad market benchmark curves across credit tiers (distinct from issuer-specific secondary TRACE trades). `BBB–AAA Quality Spread`: `+70 bps` | `CCC–BB HY Dispersion`: `+1,148 bps`
+> **ICE BofA Corporate Credit Curves (FRED, as of `2026-12-08`):** Broad market benchmark curves across credit tiers (distinct from issuer-specific secondary TRACE trades). `BBB–AAA Quality Spread`: `+72 bps` | `CCC–BB HY Dispersion`: `+1,145 bps`
 
 | Credit Tier (ICE BofA) | OAS (bps) | 7D OAS $\Delta$ | Effective Yield (%) |
 | :--- | :---: | :---: | :---: |
-| **AAA Investment Grade** | **`48 bps`** | `+0 bps` | **`5.63%`** |
-| **AA Investment Grade** | **`68 bps`** | `-2 bps` | **`5.72%`** |
-| **Single-A Investment Grade** | **`78 bps`** | `-2 bps` | **`5.76%`** |
-| **BBB Investment Grade (IG Floor)** | **`118 bps`** | `-4 bps` | **`6.17%`** |
-| **Broad IG Corporate Master** | **`94 bps`** | `-3 bps` | **`5.93%`** |
-| **BB High Yield (Cross-Over)** | **`210 bps`** | `-9 bps` | **`6.96%`** |
-| **Single-B High Yield** | **`388 bps`** | `-16 bps` | **`8.75%`** |
-| **CCC & Lower (Distressed Tail)** | **`1,358 bps`** | `-51 bps` | **`18.34%`** |
-| **Broad High Yield Master** | **`355 bps`** | `-13 bps` | **`8.40%`** |
+| **AAA Investment Grade** | **`48 bps`** | `+1 bps` | **`5.64%`** |
+| **AA Investment Grade** | **`67 bps`** | `-1 bps` | **`5.72%`** |
+| **Single-A Investment Grade** | **`78 bps`** | `-1 bps` | **`5.78%`** |
+| **BBB Investment Grade (IG Floor)** | **`120 bps`** | `+0 bps` | **`6.19%`** |
+| **Broad IG Corporate Master** | **`95 bps`** | `+0 bps` | **`5.95%`** |
+| **BB High Yield (Cross-Over)** | **`214 bps`** | `+8 bps` | **`7.02%`** |
+| **Single-B High Yield** | **`397 bps`** | `+11 bps` | **`8.84%`** |
+| **CCC & Lower (Distressed Tail)** | **`1,359 bps`** | `+6 bps` | **`18.37%`** |
+| **Broad High Yield Master** | **`360 bps`** | `+9 bps` | **`8.47%`** |
 
 </details>
 
 <details markdown="1">
-<summary>🪙 <b>Metals, Miners &amp; Dollar Cross-Asset Radar (GDX/GLD `0.2373` | DXY `104.64` | Gold/WTI `46.4x` — Click to Expand)</b></summary>
+<summary>🪙 <b>Metals, Miners &amp; Dollar Cross-Asset Radar (GDX/GLD `0.2365` | DXY `104.74` | Gold/WTI `46.1x` | GSR `84.5x` — Click to Expand)</b></summary>
 
-> **Daily Cross-Asset Metals Pulse (As of `2026-12-07`):** Policy Fork: 🟡 Tightening / Strong-USD Caution (`2015` Policy Archetype) | 5D Control: 🟢 Headwind Absorption (Gold ↑ while DXY ↑)
+> **Daily Cross-Asset Metals Pulse (As of `2026-12-08`):** Policy Fork: 🟡 Tightening / Strong-USD Caution (`2015` Policy Archetype) | 5D Control: 🟡 Neutral / Noise Band (Small 5D move)
 
 | Cross-Asset Metric | Live Reading | Regime &amp; Institutional Context |
 | :--- | :---: | :--- |
-| **`GDX / GLD` (Miners vs. Bullion)** | **`0.2373`** | 🟢 Above `0.216` Shelf (`GDX $82.20` / `GLD $346.38`); 5D ratio change `+1.07%`. |
-| **`GDX / SPY` (`20D` Equity-Beta Filter)** | **`-4.32%`** | 🟡 Equity-Beta UNCONFIRMED — requires `GDX/GLD > 0.216` AND positive `20D` `GDX/SPY` so stock bounces do not spoof metal demand. |
-| **`DXY` vs. `200W` SMA &amp; Control** | **`104.64`** | 🔴 Above `200W` (Headwind) vs. `200W SMA 102.13` (`+2.46%`); 5D `DXY` `+0.24%` vs. `GLD` `+4.28%` → 🟢 Headwind Absorption (Gold ↑ while DXY ↑). |
-| **`Gold × DXY` (FX-Adjusted Demand)** | **`362.45`** | Non-USD gold demand (`GLD × DXY / 100`, units `FX/oz`): 5D `+4.53%`, 20D `-4.89%`. |
-| **Rolling `252D` OLS Betas (`GDX`)** | vs GLD `+1.53x` (`r=+0.87`); vs DXY `-4.80x` (`r=-0.48`) | Trailing `252D` OLS daily-return betas; 5D realized miner-to-gold torque: `+1.26x`. |
-| **`Gold / WTI` (`GC=F / CL=F` Energy Margin)** | **`46.4x`** | Miner fuel-margin proxy (`GC=F $3,784.80` / `CL=F $81.59`); 20D ratio `+3.40%`. |
+| **`GDX / GLD` (Miners vs. Bullion)** | **`0.2365`** | 🟢 Above `0.216` Shelf (`GDX $81.49` / `GLD $344.61`); 5D ratio change `+0.05%`. |
+| **`GDX / SPY` (`20D` Equity-Beta Filter)** | **`-7.42%`** | 🟡 Equity-Beta UNCONFIRMED — requires `GDX/GLD > 0.216` AND positive `20D` `GDX/SPY` so stock bounces do not spoof metal demand. |
+| **`DXY` vs. `200W` SMA &amp; Control** | **`104.74`** | 🔴 Above `200W` (Headwind) vs. `200W SMA 102.13` (`+2.56%`); 5D `DXY` `+0.02%` vs. `GLD` `+4.23%` → 🟡 Neutral / Noise Band (Small 5D move). |
+| **`Gold × DXY` (FX-Adjusted Demand)** | **`360.94`** | Non-USD gold demand (`GLD × DXY / 100`, units `FX/oz`): 5D `+4.25%`, 20D `-6.44%`. |
+| **Rolling `252D` OLS Betas (`GDX`)** | vs GLD `+1.53x` (`r=+0.87`); vs DXY `-4.80x` (`r=-0.48`) | Trailing `252D` OLS daily-return betas; 5D realized miner-to-gold torque: `+1.01x`. |
+| **`Gold / WTI` (`GC=F / CL=F` Energy Margin)** | **`46.1x`** | Miner fuel-margin proxy (`GC=F $3,797.10` / `CL=F $82.29`); 20D ratio `-2.60%`. |
+| **`Gold / Silver Ratio` (`GC=F / SI=F`)** | **`84.5x`** | 🟡 Elevated, Unconfirmed (DFII10 > 200D) — `2018–2026` median `82.3`; historically `+0.0%` median / `50%` win (`GC=F $3,797.10` / `SI=F $44.92`); `DFII10 +2.88%` vs. `200D +2.32%`; 20D ratio `+7.98%`. |
 
 | Formula / Guardrail | Why This Metric (Not Raw `GLD / DXY` or `GDX / DXY`) |
 | :--- | :--- |
 | **Dimensional FX Hygiene (`Gold × DXY`)** | Gold is quoted in `USD/oz` while `DXY` is `FX/USD`. Dividing `GLD / DXY` produces squared-dollar units (`USD² / (oz·FX)`) that double-count dollar moves and mute simultaneous `Gold ↑ + DXY ↑` strength. Multiplying `GLD × DXY / 100` cancels `USD` to isolate non-USD global demand. |
 | **Policy Fork (`2008` vs. `2015`) &amp; `7/7` Rule** | Sharp post-flush miner bounces split sharply by Fed + `DXY` regime (`2008` easing tailwind vs. `2015` tightening headwind). Pair with our `7/7` `GDX` 6-month undercut base rate and discount thin holiday half-day closes until confirmed on full-liquidity weekly closes. |
 | **Energy Margin (`GC=F / CL=F`) Caveat** | Falling crude lowers mine diesel/power `AISC` costs alongside gold rebounds—expanding producer FCF from both ends—unless plunging oil signals recessionary contraction where miners trade as equities first and gold second. |
+| **Spot GSR (`GC=F / SI=F`) Discipline** | Computed strictly from spot futures (`GC=F / SI=F`, never fee-decayed `GLD / SLV`). Because the `2018–2026` median shifted to `82.3`, `GSR >= 80` while `DFII10 > 200D` has historically delivered `+0.0%` median 12M `SLV − GLD` (`50%` win); treat GSR strictly as a cross-asset regime barometer (`< 55` froth warning vs. `DFII10 <= 200D` / `>= 90` stress watch), never a standalone buy trigger. |
 
 </details>
 
-🚨 **MACRO CATALYST COUNTDOWN:** 🚨 TOMORROW: **FOMC Rate Decision & Press Conference** (2026-12-09) | 🚨 in 2 Days: **Core CPI Inflation Data** (2026-12-10)
+🚨 **MACRO CATALYST COUNTDOWN:** 🚨 TODAY: **FOMC Rate Decision & Press Conference** (2026-12-09) | 🚨 TOMORROW: **Core CPI Inflation Data** (2026-12-10)
 
 <details markdown="1">
 <summary>📅 <b>Macro Event Radar: 45-Day IV Catalyst Breakdown (Click to Expand Table)</b></summary>
@@ -226,14 +228,14 @@
 
 | Date | Catalyst Event | Countdown | Impact Tier | Options IV Reaction (Transmission Mechanism) |
 | :--- | :--- | :---: | :---: | :--- |
-| **2026-12-09** | FOMC Rate Decision & Press Conference | 🚨 in 1 Day | 🔥 Critical | Policy statement at 2:00 PM ET resets discount rate; post-decision press conference (2:30 PM ET) drives rapid IV crush. |
-| **2026-12-10** | Core CPI Inflation Data | 🚨 in 2 Days | 🔥 Critical | Primary Fed inflation anchor; upside surprise drives yield spike & equity multiple compression. |
-| **2026-12-11** | PPI Wholesale Inflation | 🚨 in 3 Days | ⚡ High | Upstream wholesale pricing; leading indicator for corporate gross margin compression. |
-| **2026-12-18** | Quarterly OPEX (Triple Witching) | ⚠️ in 10 Days | 🔥 Critical | Simultaneous expiry of index futures, index options & stock options; massive institutional volume roll. |
-| **2027-01-01** | Non-Farm Payrolls (NFP) & Unemployment | 📅 in 24 Days | ⚡ High | Labor market health gauge; sets recession vs soft-landing trajectory and front-end rate curve. |
-| **2027-01-13** | Core CPI Inflation Data | 📅 in 36 Days | 🔥 Critical | Primary Fed inflation anchor; upside surprise drives yield spike & equity multiple compression. |
-| **2027-01-14** | PPI Wholesale Inflation | 📅 in 37 Days | ⚡ High | Upstream wholesale pricing; leading indicator for corporate gross margin compression. |
-| **2027-01-15** | Monthly OPEX | 📅 in 38 Days | 🔥 Critical | Dealer gamma expiry; unpinning of major strike magnets & synthetic delta hedge rebalancing. |
+| **2026-12-09** | FOMC Rate Decision & Press Conference | 🚨 TODAY | 🔥 Critical | Policy statement at 2:00 PM ET resets discount rate; post-decision press conference (2:30 PM ET) drives rapid IV crush. |
+| **2026-12-10** | Core CPI Inflation Data | 🚨 in 1 Day | 🔥 Critical | Primary Fed inflation anchor; upside surprise drives yield spike & equity multiple compression. |
+| **2026-12-11** | PPI Wholesale Inflation | 🚨 in 2 Days | ⚡ High | Upstream wholesale pricing; leading indicator for corporate gross margin compression. |
+| **2026-12-18** | Quarterly OPEX (Triple Witching) | ⚠️ in 9 Days | 🔥 Critical | Simultaneous expiry of index futures, index options & stock options; massive institutional volume roll. |
+| **2027-01-01** | Non-Farm Payrolls (NFP) & Unemployment | 📅 in 23 Days | ⚡ High | Labor market health gauge; sets recession vs soft-landing trajectory and front-end rate curve. |
+| **2027-01-13** | Core CPI Inflation Data | 📅 in 35 Days | 🔥 Critical | Primary Fed inflation anchor; upside surprise drives yield spike & equity multiple compression. |
+| **2027-01-14** | PPI Wholesale Inflation | 📅 in 36 Days | ⚡ High | Upstream wholesale pricing; leading indicator for corporate gross margin compression. |
+| **2027-01-15** | Monthly OPEX | 📅 in 37 Days | 🔥 Critical | Dealer gamma expiry; unpinning of major strike magnets & synthetic delta hedge rebalancing. |
 
 </details>
 <!-- END_MACRO_PULSE_STRIP -->
@@ -279,28 +281,30 @@
 
 | Ticker | Spot Price | Strike | DTE | Delta | Absolute IV | Bid Premium | Spread % | Stacked Annual | Open Int | Earnings | Fib Zone | Structure / Caveat |
 | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| **`NTRS`** | $166.04 | $150.00 | 38 | -0.15 | 32.6% | $0.90 | $0.95 (106%) | **10.01%** | 93 | 🟡 ~60d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.95 / 106%) |
-| **`CBOE`** | $378.40 | $330.00 | 31 | -0.10 | 38.6% | $0.90 | $2.40 (267%) | **7.46%** | 5 | 🟡 ~60d (Est. Clear) | Premium (High) | ⚠️ Thin OI (5) / 📐 Wide Spread ($2.40 / 267%) |
-| **`OKE`** | $92.37 | $80.00 | 38 | -0.09 | 34.0% | $0.25 | $0.35 (140%) | **7.25%** | 393 | 🟡 ~60d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.35 / 140%) |
-| **`STT`** | $160.22 | $130.00 | 38 | -0.07 | 46.4% | $0.35 | $0.85 (243%) | **6.84%** | 113 | 🟡 ~60d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.85 / 243%) |
-| **`DVA`** | $158.66 | $130.00 | 38 | -0.08 | 47.2% | $0.30 | $1.30 (433%) | **6.47%** | 65 | 🟡 ~60d (Est. Clear) | Discount Zone | 📐 Wide Spread ($1.30 / 433%) |
+| **`PYPL`** | $57.61 | $51.00 | 30 | -0.11 | 35.1% | $0.27 | $0.09 (33%) | **10.69%** | 27 | 🟡 ~59d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.09 / 33%) |
+| **`TFC`** | $44.99 | $40.00 | 37 | -0.13 | 34.5% | $0.25 | $0.20 (80%) | **10.42%** | 1494 | 🟡 ~59d (Est. Clear) | Deep Discount | 📐 Wide Spread ($0.20 / 80%) |
+| **`DVA`** | $160.92 | $135.00 | 37 | -0.09 | 42.6% | $0.40 | $1.20 (300%) | **7.17%** | 10 | 🟡 ~59d (Est. Clear) | Discount Zone | ⚠️ Thin OI (10) / 📐 Wide Spread ($1.20 / 300%) |
+| **`NTRS`** | $166.10 | $145.00 | 37 | -0.10 | 35.7% | $0.35 | $1.15 (329%) | **6.63%** | 7 | 🟡 ~59d (Est. Clear) | Premium (High) | ⚠️ Thin OI (7) / 📐 Wide Spread ($1.15 / 329%) |
+| **`JBL`** | $240.40 | $180.00 | 30 | -0.08 | 76.2% | $0.35 | $3.45 (986%) | **6.62%** | 1 | 🚨 ~29d (Est. In-DTE) | Deep Discount | ⚠️ Thin OI (1) / 🚨 Earnings in ~29d / 📐 Wide Spread ($3.45 / 986%) |
 
 <details markdown="1">
-<summary>⚠️ <b>Click to Expand Tier 2 Watchlist: Thin-OI, Wide-Spread &amp; Earnings-Window Plays (9 Candidates)</b></summary>
+<summary>⚠️ <b>Click to Expand Tier 2 Watchlist: Thin-OI, Wide-Spread &amp; Earnings-Window Plays (11 Candidates)</b></summary>
 
 > **Why Tier 2 Plays Are Separated:** Fundamentals and IV passed the primary screen, but option microstructure triggered one or more execution caveats (`OI < 25`, `Spread > 25%`, or **Earnings within the DTE window**). Work limit orders patiently.
 
 | Ticker | Spot Price | Strike | DTE | Delta | Absolute IV | Bid Premium | Spread % | Stacked Annual | Open Int | Earnings | Fib Zone | Structure / Caveat |
 | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| **`NTRS`** | $166.04 | $150.00 | 38 | -0.15 | 32.6% | $0.90 | $0.95 (106%) | **10.01%** | 93 | 🟡 ~60d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.95 / 106%) |
-| **`CBOE`** | $378.40 | $330.00 | 31 | -0.10 | 38.6% | $0.90 | $2.40 (267%) | **7.46%** | 5 | 🟡 ~60d (Est. Clear) | Premium (High) | ⚠️ Thin OI (5) / 📐 Wide Spread ($2.40 / 267%) |
-| **`OKE`** | $92.37 | $80.00 | 38 | -0.09 | 34.0% | $0.25 | $0.35 (140%) | **7.25%** | 393 | 🟡 ~60d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.35 / 140%) |
-| **`STT`** | $160.22 | $130.00 | 38 | -0.07 | 46.4% | $0.35 | $0.85 (243%) | **6.84%** | 113 | 🟡 ~60d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.85 / 243%) |
-| **`DVA`** | $158.66 | $130.00 | 38 | -0.08 | 47.2% | $0.30 | $1.30 (433%) | **6.47%** | 65 | 🟡 ~60d (Est. Clear) | Discount Zone | 📐 Wide Spread ($1.30 / 433%) |
-| **`RJF`** | $158.92 | $140.00 | 38 | -0.10 | 33.1% | $0.30 | $1.05 (350%) | **6.31%** | 106 | 🟡 ~59d (Est. Clear) | Discount Zone | 📐 Wide Spread ($1.05 / 350%) |
-| **`FDS`** | $332.27 | $260.00 | 38 | -0.06 | 51.9% | $0.55 | $2.10 (382%) | **6.28%** | 1 | 🚨 ~30d (Est. In-DTE) | Premium (High) | ⚠️ Thin OI (1) / 🚨 Earnings in ~30d / 📐 Wide Spread ($2.10 / 382%) |
-| **`JBL`** | $236.96 | $180.00 | 31 | -0.06 | 64.4% | $0.25 | $1.90 (760%) | **5.89%** | 1 | 🚨 ~30d (Est. In-DTE) | Deep Discount | ⚠️ Thin OI (1) / 🚨 Earnings in ~30d / 📐 Wide Spread ($1.90 / 760%) |
-| **`COR`** | $357.13 | $300.00 | 38 | -0.07 | 38.0% | $0.30 | $2.30 (767%) | **5.21%** | 50 | 🟡 ~59d (Est. Clear) | Premium (High) | 📐 Wide Spread ($2.30 / 767%) |
+| **`PYPL`** | $57.61 | $51.00 | 30 | -0.11 | 35.1% | $0.27 | $0.09 (33%) | **10.69%** | 27 | 🟡 ~59d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.09 / 33%) |
+| **`TFC`** | $44.99 | $40.00 | 37 | -0.13 | 34.5% | $0.25 | $0.20 (80%) | **10.42%** | 1494 | 🟡 ~59d (Est. Clear) | Deep Discount | 📐 Wide Spread ($0.20 / 80%) |
+| **`DVA`** | $160.92 | $135.00 | 37 | -0.09 | 42.6% | $0.40 | $1.20 (300%) | **7.17%** | 10 | 🟡 ~59d (Est. Clear) | Discount Zone | ⚠️ Thin OI (10) / 📐 Wide Spread ($1.20 / 300%) |
+| **`NTRS`** | $166.10 | $145.00 | 37 | -0.10 | 35.7% | $0.35 | $1.15 (329%) | **6.63%** | 7 | 🟡 ~59d (Est. Clear) | Premium (High) | ⚠️ Thin OI (7) / 📐 Wide Spread ($1.15 / 329%) |
+| **`JBL`** | $240.40 | $180.00 | 30 | -0.08 | 76.2% | $0.35 | $3.45 (986%) | **6.62%** | 1 | 🚨 ~29d (Est. In-DTE) | Deep Discount | ⚠️ Thin OI (1) / 🚨 Earnings in ~29d / 📐 Wide Spread ($3.45 / 986%) |
+| **`RJF`** | $161.07 | $140.00 | 37 | -0.09 | 32.0% | $0.30 | $0.75 (250%) | **6.36%** | 107 | 🟡 ~58d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.75 / 250%) |
+| **`STT`** | $163.31 | $130.00 | 37 | -0.06 | 47.1% | $0.25 | $0.85 (340%) | **6.15%** | 113 | 🟡 ~59d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.85 / 340%) |
+| **`DD`** | $157.47 | $135.00 | 37 | -0.12 | 42.0% | $0.25 | $2.00 (800%) | **6.08%** | 8 | 🟡 ~59d (Est. Clear) | Premium (High) | ⚠️ Thin OI (8) / 📐 Wide Spread ($2.00 / 800%) |
+| **`CBOE`** | $389.39 | $335.00 | 30 | -0.09 | 39.6% | $0.45 | $2.75 (611%) | **5.88%** | 4 | 🟡 ~59d (Est. Clear) | Premium (High) | ⚠️ Thin OI (4) / 📐 Wide Spread ($2.75 / 611%) |
+| **`MRSH`** | $215.31 | $185.00 | 37 | -0.06 | 30.6% | $0.25 | $0.55 (220%) | **5.58%** | 56 | 🟡 ~59d (Est. Clear) | Premium (High) | 📐 Wide Spread ($0.55 / 220%) |
+| **`FDS`** | $334.87 | $260.00 | 37 | -0.05 | 53.4% | $0.25 | $2.25 (900%) | **5.20%** | 1 | 🚨 ~29d (Est. In-DTE) | Premium (High) | ⚠️ Thin OI (1) / 🚨 Earnings in ~29d / 📐 Wide Spread ($2.25 / 900%) |
 
 </details>
 
@@ -323,10 +327,10 @@
 
 # 🏛️ Section 2: Deep-Value & Multi-Bucket Convergence Radar
 > **Methodology (Rule 15 Modular 3-Lane Architecture):** Reads factual columns `1–60` of `master_universe.sqlite` (`5,345` SEC EDGAR filers, Financials/REITs `SIC 6000–6799` & preferred share classes excluded) + verified `5Y` annual cash-flow history (`historical_lake.sqlite`). Buybacks and Form 4 Insiders act strictly as Gate-4 alignment rankers—never valuation bypasses.
-> - **Engine 3A (`Core Durable Compounders` → `Tier 1`):** `9` nationwide survivors (showing Top `6` Focus Names) clearing `5Y` ROIC & FCF persistence (`>= 4/5` positive FY years, `TTM/5Y <= 2.0×`) and `Spot <= Zero-Growth Owner IV` (`FCF - SBC`).
+> - **Engine 3A (`Core Durable Compounders` → `Tier 1`):** `8` nationwide survivors (showing Top `6` Focus Names) clearing `5Y` ROIC & FCF persistence (`>= 4/5` positive FY years, `TTM/5Y <= 2.0×`) and `Spot <= Zero-Growth Owner IV` (`FCF - SBC`).
 > - **Engine 3B (`Cash-Flow-Confirmed Net-Cash Value` → `Tier 3`):** `4` cash-generating unlevered net-cash/NCAV survivors (showing Top `4`).
 > - **Engine 3C (`High-Risk RK Turnaround Radar` → `Tier 2` Cap):** `6` catalyst-backed speculative net-cash turnarounds (showing Top `5`, walled off with mandatory manual credit/10-K review).
-> - **Funnel Attrition:** Compresses `5,345` filers down to **`13` actionable `3A + 3B` survivors** (`99.8%` selectivity rate).
+> - **Funnel Attrition:** Compresses `5,345` filers down to **`12` actionable `3A + 3B` survivors** (`99.8%` selectivity rate).
 
 <details markdown="1">
 <summary>💡 <b>What is Multi-Bucket Convergence? (Modular 3-Lane Sequenced Engines: 3A / 3B / 3C)</b></summary>
@@ -370,54 +374,54 @@
 
 </details>
 
-## 🏆 Engine 3A: Core Durable Compounders (`Tier 1` Focus — Top `6` of `9`)
-> Sequenced Gates (`Survival → 5Y ROIC & FCF Durability → Zero-Growth Owner-FCF Margin of Safety → Composite Conviction Rank`) across all `5,345` SEC filers (`MCap ≥ $250M`). *(Full `9`-stock list exported in `Logic_Engines_Master_Review.xlsx` → `Engine 3A Compounders` tab.)*
+## 🏆 Engine 3A: Core Durable Compounders (`Tier 1` Focus — Top `6` of `8`)
+> Sequenced Gates (`Survival → 5Y ROIC & FCF Durability → Zero-Growth Owner-FCF Margin of Safety → Composite Conviction Rank`) across all `5,345` SEC filers (`MCap ≥ $250M`). *(Full `8`-stock list exported in `Logic_Engines_Master_Review.xlsx` → `Engine 3A Compounders` tab.)*
 
 | Ticker | Company | Price | ZG Owner IV | 5Y Floor | Owner FCF Yld | EBIT/EV | 5Y ROIC | TTM/5Y FCF | Sec V/Q | Piotroski | Alignment | SSR Dossier |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :--- |
-| **`LRN`** | Stride, Inc. | $82.39 | **$133.62** | $69.35 | **13.91%** | 13.93% | 16.52% | 1.82x | `NR / A (21)` | **`7/9`** | `BUYBACK` `INSIDER` | [LRN Card](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
-| **`SIG`** | Signet Jewelers Ltd | $103.07 | **$129.55** | $129.55 | **13.00%** | 10.45% | 28.99% | 1.00x | `A / A+ (57)` | **`8/9`** | `5Y_FLOOR` `BUYBACK` | [SIG Card](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) |
-| **`M`** | Macy'S, Inc. | $19.51 | **$42.51** | $14.19 | **26.60%** | 12.04% | 10.62% | 1.85x | `A+ / B+ (164)` | **`7/9`** | `BUYBACK` | [M Card](https://bobmahalo.github.io/Single-Stock-Scan/M.html) |
-| **`DECK`** | Deckers Outdoor Corp | $76.29 | **$91.09** | $82.54 | **9.88%** | 13.83% | 84.00% | 1.12x | `A+ / A+ (17)` | **`6/9`** | `5Y_FLOOR` `BUYBACK` | [DECK Card](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) |
-| **`ADBE`** | Adobe Inc. | $219.50 | **$246.99** | $171.78 | **9.97%** | 10.71% | 58.20% | 1.43x | `A / A+ (159)` | **`7/9`** | `BUYBACK` | [ADBE Card](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) |
-| **`PYPL`** | Paypal Holdings, Inc. | $57.96 | **$68.36** | $48.08 | **11.05%** | 11.19% | 20.89% | 1.23x | `A / A (77)` | **`8/9`** | `BUYBACK` | [PYPL Card](https://bobmahalo.github.io/Single-Stock-Scan/PYPL.html) |
+| **`LRN`** | Stride, Inc. | $83.62 | **$133.62** | $69.35 | **13.70%** | 13.72% | 16.52% | 1.82x | `NR / A (21)` | **`7/9`** | `BUYBACK` `INSIDER` | [LRN Card](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
+| **`M`** | Macy'S, Inc. | $19.36 | **$42.51** | $14.19 | **26.81%** | 12.09% | 10.62% | 1.85x | `A+ / B+ (164)` | **`7/9`** | `BUYBACK` | [M Card](https://bobmahalo.github.io/Single-Stock-Scan/M.html) |
+| **`SIG`** | Signet Jewelers Ltd | $105.87 | **$129.55** | $129.55 | **12.66%** | 10.23% | 28.99% | 1.00x | `A / A+ (57)` | **`8/9`** | `5Y_FLOOR` `BUYBACK` | [SIG Card](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) |
+| **`DECK`** | Deckers Outdoor Corp | $77.49 | **$91.09** | $82.54 | **9.73%** | 13.60% | 84.00% | 1.12x | `A+ / A+ (17)` | **`6/9`** | `5Y_FLOOR` `BUYBACK` | [DECK Card](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) |
+| **`ADBE`** | Adobe Inc. | $212.28 | **$246.99** | $171.78 | **10.31%** | 11.07% | 58.20% | 1.43x | `A / A+ (159)` | **`7/9`** | `BUYBACK` | [ADBE Card](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) |
+| **`PYPL`** | Paypal Holdings, Inc. | $57.63 | **$68.36** | $48.08 | **11.12%** | 11.24% | 20.89% | 1.23x | `A / A (77)` | **`8/9`** | `BUYBACK` | [PYPL Card](https://bobmahalo.github.io/Single-Stock-Scan/PYPL.html) |
 
 ## 🛡️ Engine 3B: Cash-Flow-Confirmed Net-Cash Value (`Tier 3` Sleeve — Top `4` of `4`)
 > Unlevered liquid Net-Cash (`≥ 50%`, `NCAV > $0`) or zero-net-debt Graham NCAV (`≥ 50%`) operators already generating positive `OCF` & `FCF` (`Piotroski ≥ 6`, `SBC ≤ 30%`, preferred share classes excluded). Unproven 1-year cycle spikes are explicitly flagged and ranked below clean multi-year net-nets:
 
 | Ticker | Company | Price | Market Cap | Net Cash % | Graham NCAV % | FCF Yield | Sec V/Q | Piotroski | 1Y Shares | Cycle Flag | 12M Insider Buys / Sales | SSR Dossier |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| **`STRT`** | Strattec Security Corp | $58.84 | $237.1M | **46.09%** | **74.42%** | **16.35%** | `A+ / C+ (24)` | **`9/9`** | -3.72% | `CLEAN` | +$286K / $0 | [STRT Card](https://bobmahalo.github.io/Single-Stock-Scan/STRT.html) |
-| **`UEIC`** | Universal Electronics In | $5.11 | $65.9M | **20.16%** | **118.20%** | **13.66%** | `A+ / B- (169)` | **`8/9`** | -3.45% | `CLEAN` | $0 / -$5.48M | [UEIC Card](https://bobmahalo.github.io/Single-Stock-Scan/UEIC.html) |
+| **`STRT`** | Strattec Security Corp | $59.97 | $241.7M | **45.22%** | **73.02%** | **16.04%** | `A+ / C+ (24)` | **`9/9`** | -3.72% | `CLEAN` | +$286K / $0 | [STRT Card](https://bobmahalo.github.io/Single-Stock-Scan/STRT.html) |
+| **`UEIC`** | Universal Electronics In | $4.84 | $62.5M | **21.28%** | **124.79%** | **14.43%** | `A+ / B- (169)` | **`8/9`** | -3.45% | `CLEAN` | $0 / -$5.48M | [UEIC Card](https://bobmahalo.github.io/Single-Stock-Scan/UEIC.html) |
 | **`CODA`** | Coda Octopus Group, Inc. | $8.30 | $93.7M | **33.49%** | **51.81%** | **5.98%** | `A / A (221)` | **`7/9`** | +0.30% | `CLEAN` | $0 / -$1.32M | [CODA Card](https://bobmahalo.github.io/Single-Stock-Scan/CODA.html) |
-| **`SNDK`** | Sandisk Corp | $90.68 | $12.9B | **38.24%** | **59.63%** | **134.58%** | `A+ / A (133)` | **`7/9`** | -2.91% | `⚠️ UNPROVEN_CYCLE_SPIKE` | $0 / -$5.09M | [SNDK Card](https://bobmahalo.github.io/Single-Stock-Scan/SNDK.html) |
+| **`SNDK`** | Sandisk Corp | $94.07 | $13.4B | **36.87%** | **57.48%** | **129.73%** | `A+ / A (133)` | **`7/9`** | -2.91% | `⚠️ UNPROVEN_CYCLE_SPIKE` | $0 / -$5.09M | [SNDK Card](https://bobmahalo.github.io/Single-Stock-Scan/SNDK.html) |
 
 ## ⚠️ Engine 3C: High-Risk Asymmetric Turnaround Radar (`RK Speculative Sleeve` — Top `5` of `6`)
 > **⚠️ HIGH-RISK SPECULATIVE SLEEVE (`Tier 2` Strict Cap: `≤ 1.0%–1.5%` per name, `5.0%` sleeve max):** Disjoint from Engines `3A` and `3B`. Surfaces pre-profit or low-Piotroski turnarounds backed by unlevered liquid cash floors (`Net Cash ≥ 50%` or zero-net-debt `NCAV ≥ 65%`), `Revenue ≥ $10M`, **verified `≥ 24m` burn runway** (fail-closed on `FCF = NR`), and an active **Buyback or Form 4 Cluster Insider catalyst**. Historical base-rate failure is high—**requires manual bond/debt-wall & 10-K footnote verification (`deep-value-scorecard`) before any position.** Excluded from `TL;DR` and Stage 3 core sizing.
 
 | Ticker | Company | Price | Market Cap | Net Cash % | Graham NCAV % | Runway | TTM FCF ($M) | Catalyst | 12M Insider Buys / Sales | SSR Dossier |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :-: | :--- |
-| **`LAB`** | Standard Biotools Inc. | $20.31 | $229.1M | **104.92%** | **182.32%** | `49m` | $-65.7M | `Form 4 Insider` | +$4.63M / $0 | [LAB Card](https://bobmahalo.github.io/Single-Stock-Scan/LAB.html) |
-| **`VISN`** | Vistance Networks, Inc. | $4.00 | $814.3M | **79.50%** | **102.50%** | `78m` | $-105.8M | `Form 4 Insider` | +$1.35M / -$1.34M | [VISN Card](https://bobmahalo.github.io/Single-Stock-Scan/VISN.html) |
-| **`CVV`** | Cvd Equipment Corp | $4.49 | $31.2M | **74.61%** | **78.62%** | `331m` | $-0.8M | `Form 4 Insider` | +$496K / $0 | [CVV Card](https://bobmahalo.github.io/Single-Stock-Scan/CVV.html) |
-| **`MXCT`** | Maxcyte, Inc. | $1.32 | $136.3M | **62.12%** | **68.18%** | `57m` | $-21.4M | `Form 4 Insider` | +$141K / -$8K | [MXCT Card](https://bobmahalo.github.io/Single-Stock-Scan/MXCT.html) |
-| **`KROS`** | Keros Therapeutics, Inc. | $13.05 | $256.1M | **95.41%** | **101.27%** | `64m` | $-48.3M | `Buybacks` | +$76K / -$535K | [KROS Card](https://bobmahalo.github.io/Single-Stock-Scan/KROS.html) |
+| **`LAB`** | Standard Biotools Inc. | $21.71 | $244.9M | **98.16%** | **170.57%** | `49m` | $-65.7M | `Form 4 Insider` | +$4.63M / $0 | [LAB Card](https://bobmahalo.github.io/Single-Stock-Scan/LAB.html) |
+| **`VISN`** | Vistance Networks, Inc. | $4.08 | $830.6M | **77.94%** | **100.49%** | `78m` | $-105.8M | `Form 4 Insider` | +$1.35M / -$1.34M | [VISN Card](https://bobmahalo.github.io/Single-Stock-Scan/VISN.html) |
+| **`CVV`** | Cvd Equipment Corp | $4.59 | $31.9M | **72.98%** | **76.91%** | `331m` | $-0.8M | `Form 4 Insider` | +$496K / $0 | [CVV Card](https://bobmahalo.github.io/Single-Stock-Scan/CVV.html) |
+| **`MXCT`** | Maxcyte, Inc. | $1.33 | $137.3M | **61.65%** | **67.67%** | `57m` | $-21.4M | `Form 4 Insider` | +$141K / -$8K | [MXCT Card](https://bobmahalo.github.io/Single-Stock-Scan/MXCT.html) |
+| **`KROS`** | Keros Therapeutics, Inc. | $13.37 | $262.4M | **93.12%** | **98.88%** | `64m` | $-48.3M | `Buybacks` | +$76K / -$535K | [KROS Card](https://bobmahalo.github.io/Single-Stock-Scan/KROS.html) |
 
 ## 🩻 Stage 2: 15-Metric Balance-Sheet & Cash-Flow X-Ray Scorecard
 > **Solvency & Plumbing Caveat (`Altman Z ≥ 1.81` Grey Zone & Net-Cash Exceptions):** Passing Stage 1 automated multi-bucket screening does **not** replace balance-sheet inspection. Any survivor in the **Altman Grey Zone (`1.81 – 2.99`)** or admitted via a **Net-Cash Floor Exception (`Z < 1.81` with `≥ 50%` Net Cash/MCap and `NCAV > $0`)** requires checking raw dollar debt, operating income (`EBIT`), and `10-K`/`10-Q` footnote covenants before committing sleeve capital:
 
 | Ticker | Price | Market Cap | Total Cash | Total Debt | Net Cash / (Debt) | Total Liab | TTM Revenue | TTM EBIT | TTM OCF | TTM FCF | FCF / Sh | Debt Payback | Curr Ratio / Liab% | ROIC (TTM / 5Y) | Solvency & Risk Caveat |
 | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
-| **`LRN`** | $82.39 | $3.5B | $547.8M | **$428.9M** | +$118.8M | $859.2M | $2.54B | **+$466.1M** | +$504.8M | **+$504.5M** | $12.00 | 0.0Y (Net Cash) | 2.56x / 34% | 23.7% / 16.5% | ✅ Safe Z (5.22) + Net Cash |
-| **`SIG`** | $103.07 | $3.8B | $341.4M | **$1.21B** | -$869.9M | $3.86B | $6.77B | **+$490.9M** | +$694.3M | **+$525.3M** | $14.15 | 1.7Y | 1.56x / 69% | 15.0% / 29.0% | $1.21B Debt (1.7Y FCF) \| Liab/Assets 69% |
-| **`M`** | $19.51 | $5.1B | $1.22B | **$5.56B** | -$4.34B | $12.68B | $22.79B | **+$1.13B** | +$1.77B | **+$1.41B** | $5.43 | 3.1Y | 1.37x / 72% | 14.2% / 10.6% | ⚠️ Grey Z (2.63) \| $5.56B Debt (3.1Y FCF) \| Liab/Assets 72% |
-| **`DECK`** | $76.29 | $10.2B | $1.21B | **$539.5M** | +$670.2M | $1.63B | $5.58B | **+$1.32B** | +$1.13B | **+$1.05B** | $7.89 | 0.0Y (Net Cash) | 2.72x / 41% | 63.0% / 84.0% | ✅ Safe Z (7.55) + Net Cash |
-| **`ADBE`** | $219.50 | $85.4B | $5.64B | **$6.76B** | -$1.12B | $18.22B | $25.97B | **+$9.27B** | +$10.81B | **+$10.59B** | $27.21 | 0.1Y | 0.77x / 61% | 56.5% / 58.2% | $6.76B Debt (0.1Y FCF) \| Curr Ratio 0.77x |
-| **`PYPL`** | $57.96 | $48.1B | $10.28B | **$14.24B** | -$3.96B | $62.14B | $34.30B | **+$5.83B** | +$7.09B | **+$6.30B** | $7.58 | 0.6Y | 1.26x / 76% | 19.6% / 20.9% | ⚠️ Grey Z (1.91) \| $14.24B Debt (0.6Y FCF) \| Liab/Assets 76% |
-| **`STRT`** | $58.84 | $237.1M | $111.8M | **$2.5M** | +$109.3M | $116.5M | $574.2M | **+$22.5M** | +$45.7M | **+$38.8M** | $9.62 | 0.0Y (Net Cash) | 3.02x / 31% | NR / 7.5% | ✅ Safe Z (4.62) + Net Cash |
-| **`UEIC`** | $5.11 | $65.9M | $41.4M | **$28.0M** | +$13.4M | $132.1M | $329.4M | **+$4.6M** | +$12.4M | **+$9.0M** | $0.70 | 0.0Y (Net Cash) | 1.70x / 49% | 2.9% / -3.4% | ⚠️ Grey Z (2.87) |
+| **`LRN`** | $83.62 | $3.5B | $547.8M | **$428.9M** | +$118.8M | $859.2M | $2.54B | **+$466.1M** | +$504.8M | **+$504.5M** | $12.00 | 0.0Y (Net Cash) | 2.56x / 34% | 23.7% / 16.5% | ✅ Safe Z (5.26) + Net Cash |
+| **`M`** | $19.36 | $5.0B | $1.22B | **$5.56B** | -$4.34B | $12.68B | $22.79B | **+$1.13B** | +$1.77B | **+$1.41B** | $5.43 | 3.1Y | 1.37x / 72% | 14.2% / 10.6% | ⚠️ Grey Z (2.63) \| $5.56B Debt (3.1Y FCF) \| Liab/Assets 72% |
+| **`SIG`** | $105.87 | $3.9B | $341.4M | **$1.21B** | -$869.9M | $3.86B | $6.77B | **+$490.9M** | +$694.3M | **+$525.3M** | $14.15 | 1.7Y | 1.56x / 69% | 15.0% / 29.0% | $1.21B Debt (1.7Y FCF) \| Liab/Assets 69% |
+| **`DECK`** | $77.49 | $10.3B | $1.21B | **$539.5M** | +$670.2M | $1.63B | $5.58B | **+$1.32B** | +$1.13B | **+$1.05B** | $7.89 | 0.0Y (Net Cash) | 2.72x / 41% | 63.0% / 84.0% | ✅ Safe Z (7.61) + Net Cash |
+| **`ADBE`** | $212.28 | $82.6B | $5.64B | **$6.76B** | -$1.12B | $18.22B | $25.97B | **+$9.27B** | +$10.81B | **+$10.59B** | $27.21 | 0.1Y | 0.77x / 61% | 56.5% / 58.2% | $6.76B Debt (0.1Y FCF) \| Curr Ratio 0.77x |
+| **`PYPL`** | $57.63 | $47.9B | $10.28B | **$14.24B** | -$3.96B | $62.14B | $34.30B | **+$5.83B** | +$7.09B | **+$6.30B** | $7.58 | 0.6Y | 1.26x / 76% | 19.6% / 20.9% | ⚠️ Grey Z (1.91) \| $14.24B Debt (0.6Y FCF) \| Liab/Assets 76% |
+| **`STRT`** | $59.97 | $241.7M | $111.8M | **$2.5M** | +$109.3M | $116.5M | $574.2M | **+$22.5M** | +$45.7M | **+$38.8M** | $9.62 | 0.0Y (Net Cash) | 3.02x / 31% | NR / 7.5% | ✅ Safe Z (4.64) + Net Cash |
+| **`UEIC`** | $4.84 | $62.5M | $41.4M | **$28.0M** | +$13.4M | $132.1M | $329.4M | **+$4.6M** | +$12.4M | **+$9.0M** | $0.70 | 0.0Y (Net Cash) | 1.70x / 49% | 2.9% / -3.4% | ⚠️ Grey Z (2.86) |
 | **`CODA`** | $8.30 | $93.7M | $31.7M | **$0.4M** | +$31.3M | $6.1M | $28.6M | **+$5.7M** | +$6.3M | **+$5.6M** | $0.50 | 0.0Y (Net Cash) | 10.06x / 9% | 13.4% / 10.3% | ✅ Safe Z (10.74) + Net Cash |
-| **`SNDK`** | $90.68 | $12.9B | $5.14B | **$201.0M** | +$4.94B | $7.66B | $28.97B | **+$20.99B** | +$17.55B | **+$17.37B** | $122.04 | 0.0Y (Net Cash) | 2.58x / 30% | 139.1% / -3.4% | ✅ Safe Z (6.22) + Net Cash |
+| **`SNDK`** | $94.07 | $13.4B | $5.14B | **$201.0M** | +$4.94B | $7.66B | $28.97B | **+$20.99B** | +$17.55B | **+$17.37B** | $122.04 | 0.0Y (Net Cash) | 2.58x / 30% | 139.1% / -3.4% | ✅ Safe Z (6.26) + Net Cash |
 
 <details markdown="1">
 <summary>🛡️ <b>Forensic Gate Audit: Why `80` Legacy Multi-Bucket / Trap Names Were Rejected (Click to Expand)</b></summary>
@@ -425,8 +429,8 @@
 | Ticker | Price | Legacy Tags | Gate Failed | Dynamic Forensic Reason |
 | :--- | :-: | :--- | :--- | :--- |
 | **`EXE`** | $85.42 | `2_FCF` \| `3_BUYBACK` \| `4_INSIDER` | `Gate 5 (Cyclical FCF Spike)` | TTM FCF is 4.70x 5Y median ($551.0M) > 2.0x cap |
-| **`DINO`** | $89.62 | `2_FCF` \| `3_BUYBACK` \| `4_INSIDER` | `Gate 2 (Durability)` | 5Y Median ROIC 7.1% < 10% |
-| **`COO`** | $61.23 | `3_BUYBACK` \| `4_INSIDER` | `Gate 2 (Durability)` | 5Y Median ROIC 4.1% < 10% |
+| **`DINO`** | $89.51 | `2_FCF` \| `3_BUYBACK` \| `4_INSIDER` | `Gate 2 (Durability)` | 5Y Median ROIC 7.1% < 10% |
+| **`COO`** | $60.88 | `3_BUYBACK` \| `4_INSIDER` | `Gate 2 (Durability)` | 5Y Median ROIC 4.1% < 10% |
 | **`CROX`** | $164.62 | `3_BUYBACK` \| `4_INSIDER` | `Gate 2 (Quality)` | Piotroski F-Score 5/9 < 6/9 |
 | **`HOG`** | $34.57 | `3_BUYBACK` \| `4_INSIDER` | `Gate 2 (Operations)` | Operating Income (EBIT) $-224.2M <= $0 |
 | **`HUBS`** | $191.27 | `3_BUYBACK` \| `4_INSIDER` | `Gate 1 (SBC)` | SBC 55.5% of OCF > 30% |
@@ -454,16 +458,16 @@
 
 | Ticker | Company Name | Basket Tier | Price | 30d ADDV | ADDV 2% Cap | Sized Allocation | Port Weight | Target Shares | Liquidity Status |
 | :--- | :--- | :--- | ---: | ---: | ---: | ---: | ---: | ---: | :---: |
-| **`LRN`** | Stride, Inc. | Tier 1 | $82.39 | $72,805,159 | $1,456,103 | **$5,500** | **5.5%** | 70 | `PASS` |
-| **`SIG`** | SIGNET JEWELERS LTD | Tier 1 | $103.07 | $74,943,743 | $1,498,875 | **$5,500** | **5.5%** | 58 | `PASS` |
-| **`M`** | Macy's, Inc. | Cash Cow / Deep Value | $19.51 | $107,177,697 | $2,143,554 | **$3,500** | **3.5%** | 199 | `PASS` |
-| **`DECK`** | DECKERS OUTDOOR CORP | Tier 3 | $76.29 | $249,687,252 | $4,993,745 | **$2,800** | **2.8%** | 39 | `PASS` |
-| **`ADBE`** | ADOBE INC. | Tier 1 | $219.50 | $939,105,508 | $18,782,110 | **$5,500** | **5.5%** | 27 | `PASS` |
-| **`PYPL`** | PayPal Holdings, Inc. | Tier 1 | $57.96 | $628,017,755 | $12,560,355 | **$5,500** | **5.5%** | 99 | `PASS` |
-| **`STRT`** | STRATTEC SECURITY CORP | Cash Cow / Deep Value | $58.84 | $3,391,832 | $67,837 | **$3,500** | **3.5%** | 63 | `PASS` |
-| **`UEIC`** | UNIVERSAL ELECTRONICS INC | Cash Cow / Deep Value | $5.11 | $649,404 | $12,988 | **$3,500** | **3.5%** | 820 | `PASS` |
+| **`LRN`** | Stride, Inc. | Tier 1 | $83.62 | $73,892,067 | $1,477,841 | **$5,500** | **5.5%** | 69 | `PASS` |
+| **`M`** | Macy's, Inc. | Cash Cow / Deep Value | $19.36 | $106,353,676 | $2,127,074 | **$3,500** | **3.5%** | 201 | `PASS` |
+| **`SIG`** | SIGNET JEWELERS LTD | Tier 1 | $105.87 | $76,979,665 | $1,539,593 | **$5,500** | **5.5%** | 57 | `PASS` |
+| **`DECK`** | DECKERS OUTDOOR CORP | Tier 3 | $77.49 | $253,614,696 | $5,072,294 | **$2,800** | **2.8%** | 39 | `PASS` |
+| **`ADBE`** | ADOBE INC. | Tier 1 | $212.28 | $908,215,568 | $18,164,311 | **$5,500** | **5.5%** | 27 | `PASS` |
+| **`PYPL`** | PayPal Holdings, Inc. | Tier 1 | $57.63 | $624,442,085 | $12,488,842 | **$5,500** | **5.5%** | 99 | `PASS` |
+| **`STRT`** | STRATTEC SECURITY CORP | Cash Cow / Deep Value | $59.97 | $3,456,971 | $69,139 | **$3,500** | **3.5%** | 61 | `PASS` |
+| **`UEIC`** | UNIVERSAL ELECTRONICS INC | Cash Cow / Deep Value | $4.84 | $615,091 | $12,302 | **$3,500** | **3.5%** | 868 | `PASS` |
 | **`CODA`** | Coda Octopus Group, Inc. | Cash Cow / Deep Value | $8.30 | $736,384 | $14,728 | **$3,500** | **3.5%** | 475 | `PASS` |
-| **`SNDK`** | Sandisk Corp | Cash Cow / Deep Value | $90.68 | $10,637,330,478 | $212,746,610 | **$3,500** | **3.5%** | 45 | `PASS` |
+| **`SNDK`** | Sandisk Corp | Cash Cow / Deep Value | $94.07 | $11,034,998,655 | $220,699,973 | **$3,500** | **3.5%** | 43 | `PASS` |
 
 ### 2. Actionable 3-Tranche Ladder Entry Orders
 > **Execution Rule:** Tranche 1 is established immediately at market upon passing Stage 2 forensic triage.
@@ -471,31 +475,31 @@
 
 | Ticker | Current Price | Total Sized | Tranche 1 (Market 33.3%) | Tranche 2 (-6.0% Retest Limit) | Tranche 3 (-12.5% Flush Limit) | Total Shares |
 | :--- | ---: | ---: | :--- | :--- | :--- | ---: |
-| **`LRN`** | $82.39 | $5,500.00 | **$82.39** (22 sh) | **$77.13** (23 sh) | **$71.86** (25 sh) | **70** |
-| **`SIG`** | $103.07 | $5,500.00 | **$103.07** (17 sh) | **$92.80** (19 sh) | **$82.53** (22 sh) | **58** |
-| **`M`** | $19.51 | $3,500.00 | **$19.51** (59 sh) | **$17.57** (66 sh) | **$15.62** (74 sh) | **199** |
-| **`DECK`** | $76.29 | $2,800.00 | **$76.29** (12 sh) | **$69.80** (13 sh) | **$63.31** (14 sh) | **39** |
-| **`ADBE`** | $219.50 | $5,500.00 | **$219.50** (8 sh) | **$198.10** (9 sh) | **$176.70** (10 sh) | **27** |
-| **`PYPL`** | $57.96 | $5,500.00 | **$57.96** (31 sh) | **$54.63** (33 sh) | **$51.31** (35 sh) | **99** |
-| **`STRT`** | $58.84 | $3,500.00 | **$58.84** (19 sh) | **$54.64** (21 sh) | **$50.43** (23 sh) | **63** |
-| **`UEIC`** | $5.11 | $3,500.00 | **$5.11** (228 sh) | **$4.35** (268 sh) | **$3.60** (324 sh) | **820** |
+| **`LRN`** | $83.62 | $5,500.00 | **$83.62** (21 sh) | **$78.35** (23 sh) | **$73.09** (25 sh) | **69** |
+| **`M`** | $19.36 | $3,500.00 | **$19.36** (60 sh) | **$17.42** (66 sh) | **$15.47** (75 sh) | **201** |
+| **`SIG`** | $105.87 | $5,500.00 | **$105.87** (17 sh) | **$95.94** (19 sh) | **$86.01** (21 sh) | **57** |
+| **`DECK`** | $77.49 | $2,800.00 | **$77.49** (12 sh) | **$71.00** (13 sh) | **$64.50** (14 sh) | **39** |
+| **`ADBE`** | $212.28 | $5,500.00 | **$212.28** (8 sh) | **$190.88** (9 sh) | **$169.48** (10 sh) | **27** |
+| **`PYPL`** | $57.63 | $5,500.00 | **$57.63** (31 sh) | **$54.30** (33 sh) | **$50.98** (35 sh) | **99** |
+| **`STRT`** | $59.97 | $3,500.00 | **$59.97** (19 sh) | **$55.77** (20 sh) | **$51.56** (22 sh) | **61** |
+| **`UEIC`** | $4.84 | $3,500.00 | **$4.84** (241 sh) | **$4.11** (283 sh) | **$3.39** (344 sh) | **868** |
 | **`CODA`** | $8.30 | $3,500.00 | **$8.30** (140 sh) | **$7.41** (157 sh) | **$6.52** (178 sh) | **475** |
-| **`SNDK`** | $90.68 | $3,500.00 | **$90.68** (12 sh) | **$77.08** (15 sh) | **$63.48** (18 sh) | **45** |
+| **`SNDK`** | $94.07 | $3,500.00 | **$94.07** (12 sh) | **$79.96** (14 sh) | **$65.85** (17 sh) | **43** |
 
 ### 3. Deterministic Valuation Exits & Stop Disciplines
 
 | Ticker | Strategy Model | Target 1 (Scale 1) | Upside 1 | Target 2 (Scale 2) | Upside 2 | Hard Stop | Stop Condition |
 | :--- | :--- | :--- | ---: | :--- | ---: | :--- | :--- |
-| **`LRN`** | `COMPOUNDER_FCF_TRAIL` | **$122.83** (10% FCF Yield Valuation Anchor) | `+49.1%` | **$152.83** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+85.5%` | **$65.37** | Structural Degradation Stop (-15.0% from VWAP $76.90) |
-| **`SIG`** | `COMPOUNDER_FCF_TRAIL` | **$141.50** (10% FCF Yield Valuation Anchor) | `+37.3%` | **$176.88** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+71.6%` | **$78.12** | Structural Degradation Stop (-15.0% from VWAP $91.91) |
-| **`M`** | `DEEP_VALUE_MEAN_REVERSION` | **$24.39** (Cash Multiple Re-Rating Target) | `+25.0%` | **$29.27** (Full Historical Valuation Exit) | `+50.0%` | **$14.81** | Structural Degradation Stop (-15.0% from VWAP $17.42) |
-| **`DECK`** | `TURNAROUND_CATALYST_EXIT` | **$102.99** (Tangible Asset / C-Suite Turnaround Target) | `+35.0%` | **$133.89** (Catalyst Exuberance Target) | `+75.5%` | **$55.58** | Turnaround Failure Stop (-20.0% from VWAP $69.47) |
-| **`ADBE`** | `COMPOUNDER_FCF_TRAIL` | **$272.10** (10% FCF Yield Valuation Anchor) | `+24.0%` | **$340.12** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+55.0%` | **$167.03** | Structural Degradation Stop (-15.0% from VWAP $196.51) |
-| **`PYPL`** | `COMPOUNDER_FCF_TRAIL` | **$75.80** (10% FCF Yield Valuation Anchor) | `+30.8%` | **$94.75** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+63.5%` | **$46.32** | Structural Degradation Stop (-15.0% from VWAP $54.50) |
-| **`STRT`** | `DEEP_VALUE_MEAN_REVERSION` | **$73.55** (Cash Multiple Re-Rating Target) | `+25.0%` | **$88.26** (Full Historical Valuation Exit) | `+50.0%` | **$46.21** | Structural Degradation Stop (-15.0% from VWAP $54.37) |
-| **`UEIC`** | `DEEP_VALUE_MEAN_REVERSION` | **$6.39** (Cash Multiple Re-Rating Target) | `+25.0%` | **$7.67** (Full Historical Valuation Exit) | `+50.0%` | **$3.62** | Structural Degradation Stop (-15.0% from VWAP $4.26) |
+| **`LRN`** | `COMPOUNDER_FCF_TRAIL` | **$122.83** (10% FCF Yield Valuation Anchor) | `+46.9%` | **$152.83** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+82.8%` | **$66.34** | Structural Degradation Stop (-15.0% from VWAP $78.05) |
+| **`M`** | `DEEP_VALUE_MEAN_REVERSION` | **$24.20** (Cash Multiple Re-Rating Target) | `+25.0%` | **$29.04** (Full Historical Valuation Exit) | `+50.0%` | **$14.68** | Structural Degradation Stop (-15.0% from VWAP $17.27) |
+| **`SIG`** | `COMPOUNDER_FCF_TRAIL` | **$141.50** (10% FCF Yield Valuation Anchor) | `+33.7%` | **$176.88** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+67.1%` | **$80.95** | Structural Degradation Stop (-15.0% from VWAP $95.24) |
+| **`DECK`** | `TURNAROUND_CATALYST_EXIT` | **$104.61** (Tangible Asset / C-Suite Turnaround Target) | `+35.0%` | **$135.99** (Catalyst Exuberance Target) | `+75.5%` | **$56.53** | Turnaround Failure Stop (-20.0% from VWAP $70.66) |
+| **`ADBE`** | `COMPOUNDER_FCF_TRAIL` | **$272.10** (10% FCF Yield Valuation Anchor) | `+28.2%` | **$340.12** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+60.2%` | **$160.90** | Structural Degradation Stop (-15.0% from VWAP $189.29) |
+| **`PYPL`** | `COMPOUNDER_FCF_TRAIL` | **$75.80** (10% FCF Yield Valuation Anchor) | `+31.5%` | **$94.75** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+64.4%` | **$46.04** | Structural Degradation Stop (-15.0% from VWAP $54.17) |
+| **`STRT`** | `DEEP_VALUE_MEAN_REVERSION` | **$74.96** (Cash Multiple Re-Rating Target) | `+25.0%` | **$89.95** (Full Historical Valuation Exit) | `+50.0%` | **$47.23** | Structural Degradation Stop (-15.0% from VWAP $55.56) |
+| **`UEIC`** | `DEEP_VALUE_MEAN_REVERSION` | **$6.05** (Cash Multiple Re-Rating Target) | `+25.0%` | **$7.26** (Full Historical Valuation Exit) | `+50.0%` | **$3.43** | Structural Degradation Stop (-15.0% from VWAP $4.03) |
 | **`CODA`** | `DEEP_VALUE_MEAN_REVERSION` | **$10.38** (Cash Multiple Re-Rating Target) | `+25.0%` | **$12.45** (Full Historical Valuation Exit) | `+50.0%` | **$6.24** | Structural Degradation Stop (-15.0% from VWAP $7.34) |
-| **`SNDK`** | `DEEP_VALUE_MEAN_REVERSION` | **$113.35** (Cash Multiple Re-Rating Target) | `+25.0%` | **$136.02** (Full Historical Valuation Exit) | `+50.0%` | **$63.98** | Structural Degradation Stop (-15.0% from VWAP $75.27) |
+| **`SNDK`** | `DEEP_VALUE_MEAN_REVERSION` | **$117.59** (Cash Multiple Re-Rating Target) | `+25.0%` | **$141.10** (Full Historical Valuation Exit) | `+50.0%` | **$66.57** | Structural Degradation Stop (-15.0% from VWAP $78.32) |
 
 #### Specialized Exit Disciplines by Hunting Bucket
 - **Graham Net-Nets (None active):** Scale out 50% at 100% Graham NCAV; scale out remaining 50% at Tangible Book Value (TBV). Hard stop if operational burn erodes > 20% of net current assets.
