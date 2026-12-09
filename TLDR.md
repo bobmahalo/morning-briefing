@@ -1,5 +1,5 @@
 # ⚡ Antigravity Morning TL;DR
-**Market Date:** `2026-12-08` | **Updated:** `2026-12-09 15:50 UTC` | **Read Time:** ~45 Seconds
+**Market Date:** `2026-12-08` | **Updated:** `2026-12-09 16:46 UTC` | **Read Time:** ~45 Seconds
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -22,7 +22,7 @@
 | Ticker | Today's Call | Plain-English Summary |
 | :--- | :---: | :--- |
 | **`SPY`** *(S&P 500)* | **🟡 WAIT** | Trading volume was unusually light on the last session—waiting for a normal full-volume day. |
-| **`GLDM`** *(Gold)* | **🟢 SMALL STARTER OK** | Gold (`GLDM $74.41`) is still below its 2-year trend (`$360.89` on `GLD`; `0/3` macro checks met)—only a small starter nibble makes sense; bigger adds stay on hold. |
+| **`GLDM`** *(Gold)* | **🚨 PAUSE / CAUTION** | Gold (`GLDM $74.41`) is below both its 2-year trend and its 2-year trend vs. stocks (`2013`-style rotation signal)—hold off on new adds until trend repairs. |
 
 ---
 

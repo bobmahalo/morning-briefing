@@ -42,8 +42,8 @@ The **Antigravity Tactical Dip & Pullback Radar** addresses both failure modes a
 │ LAYER 2: PURE QUANT MODELS (models/tactical_dip_model.py)                  │
 │ • Unencumbered Cash Waterfall (Cash - Tobin Floor - Pending Engine 3 Buys) │
 │ • Daily/Weekly Technicals (200D SMA, 100W SMA, 200W SMA, Fast 200D Break)  │
-│ • Vol/Credit/OpEx Calendar (VIX/VIX3M, Holiday Half-Days, Dec→Jan Unpin)   │
-│ • Gold Microstructure (100W SMA, DXY/TIPS/GDX Dual-Ratio, 2013 Trap Check) │
+│ • Vol/Credit/OpEx Calendar (VIX/VIX3M, HY OAS, Passive BAA10Y, Dec→Jan)    │
+│ • Gold Microstructure (100W SMA + Pure 2-Leg HYP-16 2013 Trap Check)       │
 └─────────────────────────────────────┬──────────────────────────────────────┘
                                       │
                                       ▼
@@ -52,7 +52,7 @@ The **Antigravity Tactical Dip & Pullback Radar** addresses both failure modes a
 │ • Formal Backstop Vetoes: Missing Data, Holiday/Thin Book, HY >= 400 bps,  │
 │   VIX/VIX3M >= 1.05 Backwardation                                          │
 │ • Sleeve 1: SPY Patient Confirmation-Heavy (20% T1 / 50% T2 / 30% T3)      │
-│ • Sleeve 2: Gold Regime-Gated 2-Step (25% Scout / 75% Confirmed Scale)     │
+│ • Sleeve 2: Gold Clean 2-State Trend (25% Scout / 75% Full Scale, HYP-16)  │
 │ • Sleeve 3: Volatility, Credit & Cross-Index Regime Monitor (Indicator)    │
 └─────────────────────────────────────┬──────────────────────────────────────┘
                                       │
@@ -91,7 +91,7 @@ Once truly unencumbered cash is isolated, it is partitioned into three non-overl
 | :--- | :---: | :--- | :--- |
 | **Shopping-Spree Dry Powder Reserve** | **`50.0%`** | Held strictly liquid in Treasury / MMF sweep | Optionality reserve for severe single-stock dislocations or systemic washouts (`^VIX >= 40` / `HY OAS > 500 bps`) |
 | **Sleeve 1: Broad Index (`SPY`)** | **`35.0%`** | `20%` `T1` Scout / `50%` `T2` Core Confirmation / `30%` `T3` Reserve | Captures broad equity drawdowns while weighting core capital toward confirmed trend repair |
-| **Sleeve 2: Hard Assets (`GLDM` / `GLD`)** | **`15.0%`** | `25%` Scout Cap below `100W SMA` / `75%` Confirmed Scale above `100W SMA` | Hedge against real-yield compression, sovereign fiscal stress, or dollar trend breaks |
+| **Sleeve 2: Hard Assets (`GLDM` / `GLD`)** | **`15.0%`** | `25%` Scout Cap below `100W SMA` / `75%` Full Scale on weekly close `> 100W SMA` (paused on pure 2-leg `HYP-16` `2013` Trap) | Monetary/sovereign-collateral sleeve using clean 2-state trend + `2013` rotation shield |
 
 Keeping `50%` of even the *unencumbered* excess pool untouched ensures that an investor maintains meaningful buying power if an orderly `-7%` pullback evolves into a deeper credit-cycle liquidation.
 
@@ -99,13 +99,13 @@ Keeping `50%` of even the *unencumbered* excess pool untouched ensures that an i
 
 # MODULE 2: Sleeve 1 — Broad Index (`SPY`) Patient Confirmation-Heavy (`20% / 50% / 30%`)
 
-## 1. Historical Base Rates Behind Confirmation-Heavy Scaling
+## 1. Verified 20-Year Base Rates Behind Confirmation-Heavy Scaling (`2006–2026`)
 
-Buying aggressively on the first day volatility spikes has a historically skewed risk profile:
+Buying aggressively on the first day volatility spikes has a historically skewed risk profile, and standalone volatility filters carry their own regime blind spot:
 
-- **First `^VIX > 35` Closes (`n = 15` episodes since `1990`):** Immediate entry carried a median subsequent drawdown of roughly `-8.0%`, with severe left-tail regimes extending much further (`-24.9%` in `2020`; `-41.5%` in `2008`). Waiting for volatility de-escalation (`^VIX < 30` and at least `-40%` off its trailing 60-day spike peak) materially reduced drawdown severity at an approximate `7.7%–9.0%` opportunity cost during sharp V-shaped rebounds.
-- **Fast `> 5.5%` Breaks Below the `200D SMA` (`<= 5` Trading Sessions):** When broad indexes slice more than `5.5%` below their `200`-day simple moving average within five sessions (e.g., `1987`, `1998`, `2011`), historical repair back above the `200D SMA` required `18` to `161` trading days. The model flags this condition (`fast_200d_break_flagged`) as a patience reminder against assuming instant recovery.
-- **Confirmation Drag vs. Wave 2 Survival:** Requiring a full-liquidity weekly close back above the `200D SMA` for the bulk `50%` core tranche introduces an estimated `~2%` entry lag on broad indexes, in exchange for filtering out counter-trend bear-market rallies that fail at moving-average resistance.
+- **Fresh `^VIX > 35` First-Spike vs. De-Escalation (`2006–2026`, `n = 11` Independent Episodes):** Waiting for volatility de-escalation (`^VIX < 30` and at least `-40%` off its trailing 60-day peak) avoided the major follow-on crash legs (`2008`: `-3.5%` vs. `-41.6%` subsequent 1Y drawdown; `2020`: `-3.7%` vs. `-25.1%`) and lifted 1-year win rate from `80%` to `90%` at a `+3.3%` median entry price gap. **Critical `2022` slow-grind caveat:** `^VIX >= 35` does not catch low-volatility grinding bear markets — after March `2022` de-escalation, `SPY` fell another `-20.9%` while `^VIX` lingered in `20–30` (causing standalone `HYP-17` to be retired in our Shadow Lab). That blind spot is precisely why `T1` stays capped at `20%` while the bulk `50%` `T2` waits for a full-liquidity weekly close above the `200D SMA` alongside credit checks.
+- **Fast `> 5.5%` Breaks Below the `200D SMA` (`<= 5` Trading Sessions — Passive Context Only):** In our verified 20-year `SPY` audit (`2006–2026`), only **`n = 2`** full-sample episodes occurred (`2011`: `60` trading days to reclaim; `2026-11-20`: reclaimed in `8` trading days). Because sample size is tiny and it missed `2008`, `2020`, and `2022`, it was retired as a standalone timing switch (`HYP-32`) and is displayed strictly as a passive context note (`fast_200d_break_flagged`).
+- **Confirmation Drag vs. Wave 2 Survival:** Requiring a full-liquidity weekly close back above the `200D SMA` for the bulk `50%` core tranche introduces modest entry lag on sharp V-bottoms in exchange for filtering out counter-trend bear-market rallies that fail at moving-average resistance.
 
 ## 2. Tranche Unlock Rules (`T1 / T2 / T3`)
 
@@ -125,33 +125,35 @@ Once `SPY` reclaims its `200D SMA` on a weekly basis, the sleeve transitions to 
 
 ---
 
-# MODULE 3: Sleeve 2 — Hard Assets & Gold (`GLDM` / `GLD`) Regime-Gated 2-Step (`25% / 75%`)
+# MODULE 3: Sleeve 2 — Hard Assets & Gold (`GLDM` / `GLD`) Clean 2-State Trend + Pure 2-Leg `HYP-16` (`25% / 75%`)
 
-## 1. The `100`-Week SMA Institutional Cost Basis
+## 1. The `100`-Week SMA Institutional Cost Basis & Clean 2-State Unlock
 
-Gold frequently experiences multi-month or multi-year digestion cycles after strong parabolic advances. The **`100`-week simple moving average** (~2 years of weekly closes) approximates the rolling medium-term institutional cost basis:
+Gold frequently experiences multi-month or multi-year digestion cycles after strong parabolic advances. The **`100`-week simple moving average** (~2 years of completed weekly closes) approximates the rolling medium-term institutional cost basis:
 
-- **Step 1 Scout (`25%` Cap below `100W SMA`):** Permits a disciplined starter allocation beneath the `100W SMA`, netting out any locally supplied existing scout value (`--gold-held-usd` in local Option `8` runs; strictly `$0.00` on public `$100K` web publishes).
-- **Step 2 Confirmed Scale (`75%` Remainder):** Remains `LOCKED` until **both** conditions are satisfied simultaneously:
-  1. Weekly close strictly above the `100W SMA` (`GLD` primary, `GC=F` fallback), **AND**
-  2. At least **`2` of `3`** independent macro and miner-leadership confirmations pass.
+- **Step 1 Scout (`25%` Cap below `100W SMA`):** Permits a disciplined starter allocation beneath the `100W SMA` **only when `Gold/SPY` holds at or above its `100W` average** (i.e., the pure 2-leg `2013` Secular Trap is inactive), netting out any locally supplied existing scout value (`--gold-held-usd` in local Option `8` runs; strictly `$0.00` on public `$100K` web publishes).
+- **Step 2 Full Scale (`75%` Remainder):** Unlocks (`READY`) purely on a **completed weekly close strictly above the `100W SMA`** (`GLD` primary, `GC=F` fallback) with the `2013` Trap inactive — zero falsified `DXY` or miner-ratio hard locks blocking participation.
 
-## 2. The `2-of-3` Macro & Dual-Ratio Confirmation Gate
+## 2. Why Legacy `DXY < 200W`, `GDX/GLD > 0.216`, and Hardcoded Chart Floors Were Retired
 
-| Confirmation Check | Quantitative Threshold | Economic Rationale |
-| :--- | :---: | :--- |
-| **1. Dollar Headwind Easing** | `DXY < 200W SMA` | Broad USD weakness below its rolling ~4-year mean removes the primary FX translation headwind on bullion. |
-| **2. Real Yield Stabilization** | `10Y TIPS` 30D delta `<= 0 bps` | Gold carries zero nominal coupon; falling or stabilizing real Treasury yields reduce the opportunity cost of holding physical metal. |
-| **3. Dual Miner Leadership** | `GDX / GLD > 0.216` **AND** `GDX / SPY` 20D change `> 0%` | Gold mining equities are high-beta operating claims on bullion margins. Requiring miners to hold structural support against bullion **and** outperform broad equities over 20 sessions filters out fragile metal-only bounces. Shared Layer-2 math (`compute_metals_cross_asset_snapshot`) also surfaces daily `Gold × DXY` (FX-adjusted non-USD demand), `Gold / WTI` miner fuel margins, spot `Gold / Silver Ratio` (`GC=F / SI=F` conditioned on `DFII10` vs. `200D` SMA as a cross-asset diagnostic barometer), `2008` vs. `2015` policy-fork context, and `252D` rolling OLS betas inside the Morning Briefing macro drawer. |
+In our isolated Shadow Workbench V4 (`49` global cumulative trials, `2006–2026` causal `T+1_OPEN` testing, `0/49` promoted), our empirical audits exposed two broken locks in the original `2-of-3` Gold confirmation gate:
 
-## 3. The `2013` Secular Rotation Trap & Structural Box Floor (`TRIM_ALERT`)
+| Retired Gate / Context Gauge | 20-Year Empirical Finding | Current Role in Radar |
+| :--- | :--- | :--- |
+| **`DXY < 200W SMA` (`HYP-35`, Retired)** | Returned **`+108.7%` vs. `+511.9%` `GLD`** (`5.88%/yr` CAGR drag, almost zero drawdown cut: `-44.2%` vs. `-45.3%`, `p = 0.775`). Gold actually compounded faster during Strong-USD weeks (`+10.26%/yr` over `621` wks) than Weak-USD weeks (`+6.41%/yr` over `418` wks), rallying alongside a strong dollar in `28.5%` of 13W windows (e.g., `2022–2026`: `DXY +8.4%`, `GLD +96.9%`). | **Passive USD Context Only** (neutral `Strong-USD` / `Weak-USD` label; never locks Gold out) |
+| **`GDX / GLD > 0.216` & Rolling Miner Ratios (`HYP-04` / `HYP-06`, Retired)** | Static `0.216` returned `-27.8%` vs. `+113.6%` `GDX` (`p = 0.806`) and rolling `200D` returned `+6.6%` (`p = 0.699`). Mining equities carry stock-market beta, cost inflation, and share dilution drag. | **Passive Cross-Asset Context Only** (`GDX/GLD` vs. `200D` avg & `GDX/SPY` 20D return; never locks Gold out) |
+| **`10Y TIPS Real Yield` (`DFII10`)** | Useful valuation/opportunity-cost context alongside sovereign bullion flows, though sovereign buyers can still bid Gold during high real rates (`2024–2026`). | **Passive Discount-Rate Context Only** (spot level, `200D` SMA, and 30D delta) |
+| **Hardcoded Chart Floors (Excised)** | Static calendar-vintage price constants (e.g., `$3,500` `GC=F` / `$322` `GLD`) decay across multi-year monetary regimes and violate formula-first design. | **Excised completely** from Layer 2 / Layer 3 logic |
 
-In `2013`, after gold broke below its `100W SMA`, bullion staged a `+20.7%` counter-trend rally while U.S. equities pushed to new highs — trapping investors who scaled aggressively beneath long-term trend resistance before a multi-year drawdown resumed.
+## 3. Pure 2-Leg `HYP-16` (`2013` Secular Rotation Trap — `TRIM_ALERT`)
 
-The engine continuously monitors two defensive exit flags that shift both gold steps to **`🚨 TRIM ALERT`**:
+In `2013`, after gold broke below its `100W SMA`, bullion staged a `+20.7%` counter-trend rally while equities outperformed — trapping investors who averaged down during a multi-year rotation out of zero-coupon metal.
 
-1. **`2013` Secular Rotation Trap:** Triggered when `Gold < 100W SMA` **AND** the `Gold / SPY` relative-strength ratio is below its `100W` moving average **AND** `SPY` sits within `-5.0%` of its 52-week high (indicating capital rotating out of defensive bullion back into strong equities).
-2. **Structural Box Floor Break:** Triggered on a weekly close below `$3,500/oz` on `GC=F` (or `~$322` equivalent on `GLD` if futures are unavailable).
+The engine enforces the exact **pure 2-leg `HYP-16` condition** on completed weekly closes, shifting both Gold steps to **`🚨 TRIM ALERT`**:
+
+$$\text{2013 Secular Trap Active} \iff \left(\text{Gold Weekly Close} \le \text{100W SMA}\right) \;\land\; \left(\frac{\text{GLD}}{\text{SPY}} \text{ Weekly Close} < \text{100W MA}\right)$$
+
+- **Empirical Profile & Honesty Caveat:** Over `19.5` years OOS, `HYP-16` delivered **`+607.1%` vs. `+511.9%` `GLD`** (`+543.3%` vs. `+113.5%` `HYP-35` on the common `2007+` window), reduced max drawdown from `-45.3%` to `-30.3%`, and passed `4/4` macro regimes (dodging the `2011–2015` bear: `+13.5%` vs. `-25.6%`). Because its conservative permutation `p = 0.33` / global BH-FDR `q = 0.68` does not clear statistical promotion (`0/49` promoted in Shadow Lab), adopting `HYP-16` is framed strictly as **harm-reduction simplification** replacing a falsified `5.88%/yr`-drag lock — not as proven alpha.
 
 ## 4. Vehicle Selection & IRS Collectibles Tax Friction (`GLDM` vs. `GLD`)
 
@@ -174,8 +176,9 @@ Sleeve 3 operates strictly as an **indicator and veto layer at v1**. Standalone 
 | **US High-Yield OAS (`HY OAS`)** | `>= 400 bps` entry veto; `> 450 bps` `T1` invalidation; `>= 500 bps` washout watch | **VETOES `SPY` `T1` & `T2`** | Corporate credit sits senior to equity in the capital structure. Widening high-yield spreads (`>= 400 bps`) signal tightening refinancing conditions where equity dip-buying faces elevated default and earnings-revision risk. |
 | **Holiday Half-Days & Thin Volume** | NYSE half-day (`Black Friday`, `Jul 3`, `Dec 24`) **OR** `SPY` vol `< 0.60x` 20D avg | **VETOES `SPY` `T1` & `T2`** | Options market makers strip non-trading calendar days out of short-dated option implied volatility ahead of holidays, creating a mechanical `VIX` compression artifact that often resets higher on Monday's full-liquidity open. Thin books also invalidate moving-average reclaim signals. |
 
-## 2. Contextual Regime Modifiers
+## 2. Contextual Regime Modifiers (Read-Only Diagnostics)
 
+- **Moody's Baa Corporate Spread (`FRED BAA10Y` vs. `200D` SMA — Passive Shadow `HYP-11` Context):** Displayed strictly read-only in Sleeve 3 alongside the live `HY OAS` veto. In our isolated Shadow Lab, weekly `BAA10Y < 200D SMA` was our leading duration-immune credit tail-insurance diagnostic (`-17.6%` vs. `-56.7%` `SPY` max drawdown, `0.70%/yr` drag, `p_cons = 0.065`), but remains in forward observation (`0/49` promoted) and **never vetoes `SPY` tranches**.
 - **OpEx Calendar Window (`Dec OpEx → Jan` Unpinning):** Between mid-November and mid-January, the radar highlights the next `VIXOpEx` (Wednesday 30 days prior to the following month's 3rd Friday), Monthly OpEx (3rd Friday), and Quarterly OpEx. Large year-end institutional collar and short-put dealer inventories can mechanically cushion downside into December OpEx before expiring and unpinning price discovery in January.
 - **FINRA Margin Leverage (`Rule 4521(d)`):** Ratios `>= 3.00x` free credit balances indicate elevated retail and institutional margin leverage — not a timing trigger by itself (due to the ~3-week reporting lag), but an amplifier that can accelerate forced liquidation cascades once trend breaks begin.
 - **Cross-Index Dispersion (`QQQ` vs. `IWM`):** Compares 52-week drawdown and 20-day annualized realized volatility between mega-cap growth (`QQQ`) and domestic small caps (`IWM`) to distinguish narrow index-concentration air-pockets from broad domestic credit stress.

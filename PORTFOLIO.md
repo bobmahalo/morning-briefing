@@ -1,5 +1,5 @@
 # 📈 Antigravity $100K Model Portfolio Hub
-**Generated:** `2026-12-09 15:50:09 UTC` | **Reconciliation Date:** `2026-12-09` | **Engine:** Antigravity V3 Core
+**Generated:** `2026-12-09 16:46:50 UTC` | **Reconciliation Date:** `2026-12-09` | **Engine:** Antigravity V3 Core
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -9,7 +9,7 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ ANTIGRAVITY $100K MODEL PORTFOLIO: EXECUTIVE PERFORMANCE DASHBOARD           │
-│ Generated: 2026-12-09 15:50 UTC | Reconciliation Date: 2026-12-09            │
+│ Generated: 2026-12-09 16:46 UTC | Reconciliation Date: 2026-12-09            │
 │ Total Portfolio NAV: $97,997.03 | Dry Powder: $74,736.74 (76.3%)             │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -60,7 +60,7 @@
 
 | Tactical Posture | `SPY` Spot (`vs 200D`) | `^VIX` / `VIX3M` | `HY OAS` | `SPY` (`T1 / T2 / T3`) | `Gold` (`Scout / Scale`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`HOLIDAY_THIN_BOOK_WAIT`** | `$724.36` (`-1.45%`) | `21.83` (`0.957x`) | `360 bps` | 🔴 VETOED / 🔴 VETOED / 🟡 LOCKED | 🟢 READY / 🟡 LOCKED |
+| **`HOLIDAY_THIN_BOOK_WAIT`** | `$724.36` (`-1.45%`) | `21.83` (`0.957x`) | `360 bps` | 🔴 VETOED / 🔴 VETOED / 🟡 LOCKED | 🚨 TRIM ALERT / 🚨 TRIM ALERT |
 
 | Cash Waterfall Layer | Dollar Allocation | Rule / Share | Role in Capital Stack |
 | :--- | ---: | :---: | :--- |
