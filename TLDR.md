@@ -1,5 +1,5 @@
 # ⚡ Antigravity Morning TL;DR
-**Market Date:** `2026-12-08` | **Updated:** `2026-12-09 16:46 UTC` | **Read Time:** ~45 Seconds
+**Market Date:** `2026-12-09` | **Updated:** `2026-12-10 14:44 UTC` | **Read Time:** ~45 Seconds
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -9,8 +9,8 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────────────┐
 │ MORNING TL;DR: MARKET WEATHER & BASELINE                                             │
-│ Fear Meter (VIX): 21.83 (Bumpy, cooling off from 35.89) | Safe Cash (T-Bills): 4.25% │
-│ Next Big Dates: FOMC Rate Decision (today) | Core CPI Inflation (tomorrow)           │
+│ Fear Meter (VIX): 20.73 (Bumpy, cooling off from 35.89) | Safe Cash (T-Bills): 4.25% │
+│ Next Big Dates: Core CPI Inflation (today) | PPI Wholesale Inflation (tomorrow)      │
 └──────────────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -21,8 +21,8 @@
 
 | Ticker | Today's Call | Plain-English Summary |
 | :--- | :---: | :--- |
-| **`SPY`** *(S&P 500)* | **🟡 WAIT** | Trading volume was unusually light on the last session—waiting for a normal full-volume day. |
-| **`GLDM`** *(Gold)* | **🚨 PAUSE / CAUTION** | Gold (`GLDM $74.41`) is below both its 2-year trend and its 2-year trend vs. stocks (`2013`-style rotation signal)—hold off on new adds until trend repairs. |
+| **`SPY`** *(S&P 500)* | **🟢 STARTER NIBBLE OK** | Fear cooled enough (`VIX 20.73`) to start dipping a toe in; full trend confirmation still needs a Friday close above `$735.21`. |
+| **`GLDM`** *(Gold)* | **🚨 PAUSE / CAUTION** | Gold (`GLDM $76.13`) is below both its 2-year trend and its 2-year trend vs. stocks (`2013`-style rotation signal)—hold off on new adds until trend repairs. |
 
 ---
 
@@ -38,11 +38,11 @@
 
 | Ticker | Price | Plain-English Summary | Deep Dive |
 | :--- | :---: | :--- | :---: |
-| **`LRN`** *(Stride, Inc.)* | `$83.62` | Generates `13.7%` free cash flow vs. its stock price, trades below its `$133.62` zero-growth owner-cash floor, averaged `16.5%` 5-year return on capital, actively shrinks share count via buybacks, and shows recent C-suite open-market insider buying. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
-| **`M`** *(Macy'S, Inc.)* | `$19.36` | Generates `26.8%` free cash flow vs. its stock price, trades below its `$42.51` zero-growth owner-cash floor, averaged `10.6%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/M.html) |
-| **`SIG`** *(Signet Jewelers Ltd)* | `$105.87` | Generates `12.7%` free cash flow vs. its stock price, trades below its `$129.55` zero-growth owner-cash floor, averaged `29.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) |
-| **`DECK`** *(Deckers Outdoor Corp)* | `$77.49` | Generates `9.7%` free cash flow vs. its stock price, trades below its `$91.09` zero-growth owner-cash floor, averaged `84.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) |
-| **`ADBE`** *(Adobe Inc.)* | `$212.28` | Generates `10.3%` free cash flow vs. its stock price, trades below its `$246.99` zero-growth owner-cash floor, averaged `58.2%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) |
+| **`LRN`** *(Stride, Inc.)* | `$81.92` | Generates `14.0%` free cash flow vs. its stock price, trades below its `$133.62` zero-growth owner-cash floor, averaged `16.5%` 5-year return on capital, actively shrinks share count via buybacks, and shows recent C-suite open-market insider buying. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
+| **`SIG`** *(Signet Jewelers Ltd)* | `$103.64` | Generates `12.9%` free cash flow vs. its stock price, trades below its `$129.55` zero-growth owner-cash floor, averaged `29.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) |
+| **`M`** *(Macy'S, Inc.)* | `$19.35` | Generates `26.8%` free cash flow vs. its stock price, trades below its `$42.51` zero-growth owner-cash floor, averaged `10.6%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/M.html) |
+| **`DECK`** *(Deckers Outdoor Corp)* | `$75.58` | Generates `10.0%` free cash flow vs. its stock price, trades below its `$91.09` zero-growth owner-cash floor, averaged `84.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) |
+| **`ADBE`** *(Adobe Inc.)* | `$203.47` | Generates `10.8%` free cash flow vs. its stock price, trades below its `$246.99` zero-growth owner-cash floor, averaged `58.2%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) |
 
 ---
 

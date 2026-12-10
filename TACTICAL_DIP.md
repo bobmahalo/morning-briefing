@@ -1,5 +1,5 @@
 # 🎯 Antigravity Tactical Dip & Pullback Radar
-**As-Of Market Date:** `2026-12-08` | **Generated:** `2026-12-09 16:46 UTC` | **Scope:** Published Public `$100K` Model Overlay (Read-Only — Zero Mutation to Engine 1 / Engine 3)
+**As-Of Market Date:** `2026-12-09` | **Generated:** `2026-12-10 14:43 UTC` | **Scope:** Published Public `$100K` Model Overlay (Read-Only — Zero Mutation to Engine 1 / Engine 3)
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -10,17 +10,14 @@
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
-│ TACTICAL DIP POSTURE: HOLIDAY_THIN_BOOK_WAIT                                 │
-│ SPY: $724.36 | VIX: 21.83 | VIX/VIX3M: 0.957 | HY OAS: 360 bps               │
-│ Sleeves: SPY (VETOED / VETOED / LOCKED) | Gold (TRIM_ALERT / TRIM_ALERT)     │
-│ Unencumbered Cash: $27,727.67 | Shopping Spree (50%): $13,863.83             │
+│ TACTICAL DIP POSTURE: SCOUT_TOE_DIP_READY                                    │
+│ SPY: $724.75 | VIX: 20.73 | VIX/VIX3M: 0.939 | HY OAS: 360 bps               │
+│ Sleeves: SPY (READY / LOCKED / LOCKED) | Gold (TRIM_ALERT / TRIM_ALERT)      │
+│ Unencumbered Cash: $27,801.19 | Shopping Spree (50%): $13,900.59             │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
-> **🕒 Completed-Session Anchor (`2026-12-08`):** EOD volume, SMA, weekly-close, and multi-source consensus gates use the last settled NYSE composite close (`16:00 ET` / `13:00 ET` half-days); in-progress intraday or extended-hours bars are excluded.
-
-> **⚠️ Active Formal Backstop Vetoes / Caution Flags:**  
-> - Thin volume session (SPY vol 0.58x 20D avg < 0.60x) — awaiting full liquidity.
+> **🕒 Completed-Session Anchor (`2026-12-09`):** EOD volume, SMA, weekly-close, and multi-source consensus gates use the last settled NYSE composite close (`16:00 ET` / `13:00 ET` half-days); in-progress intraday or extended-hours bars are excluded.
 
 > **📅 OpEx Calendar Window (`Dec OpEx → Jan` Unpinning):** Next VIXOpEx `2026-12-16` | Monthly OpEx `2026-12-18` | Quarterly OpEx `2026-12-18`. Pre-OpEx dealer short-stock cushioning can mute near-term downside into mid-December before unpinning in January.
 
@@ -30,44 +27,44 @@
 
 | Capital Bucket | Dollar Allocation | % of Pool / Rule | Purpose & Protection |
 | :--- | ---: | :---: | :--- |
-| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$74,736.74** | `76.3% NAV` | Read-only snapshot (`NAV: $97,997.03`) |
+| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$72,243.06** | `73.9% NAV` | Read-only snapshot (`NAV: $97,729.19`) |
 | Less: Hard Tobin Dry-Powder Floor | -$10,000.00 | `max($10k, 10% NAV)` | Non-negotiable survival reserve |
-| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$37,009.07 | `37 PENDING BUY orders` | Guarantees single-stock GTC ladders never starve |
-| **Truly Unencumbered Deployable Pool** | **$27,727.67** | **`100.0%` Pool** | Available tactical pool without touching Engine 3 |
-| → **Shopping-Spree Dry Powder Reserve** | **$13,863.83** | **`50.0%` Pool** | Held strictly liquid for deep sales / `VIX >= 40` / `HY OAS > 500 bps` |
-| → **Sleeve 1: `SPY` Tactical Dip Budget** | **$9,704.68** | **`35.0%` Pool** | Patient Confirmation-Heavy (`20%` / `50%` / `30%`) |
-| → **Sleeve 2: `Gold (GLDM/GLD)` Budget** | **$4,159.15** | **`15.0%` Pool** | Clean 2-State Trend (`25%` Scout / `75%` Full Scale; held `$0.00`) |
+| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$34,441.87 | `35 PENDING BUY orders` | Guarantees single-stock GTC ladders never starve |
+| **Truly Unencumbered Deployable Pool** | **$27,801.19** | **`100.0%` Pool** | Available tactical pool without touching Engine 3 |
+| → **Shopping-Spree Dry Powder Reserve** | **$13,900.59** | **`50.0%` Pool** | Held strictly liquid for deep sales / `VIX >= 40` / `HY OAS > 500 bps` |
+| → **Sleeve 1: `SPY` Tactical Dip Budget** | **$9,730.42** | **`35.0%` Pool** | Patient Confirmation-Heavy (`20%` / `50%` / `30%`) |
+| → **Sleeve 2: `Gold (GLDM/GLD)` Budget** | **$4,170.18** | **`15.0%` Pool** | Clean 2-State Trend (`25%` Scout / `75%` Full Scale; held `$0.00`) |
 
 ---
 
 ## 2. Sleeve 1 — Broad Index (`SPY` Patient Confirmation-Heavy: `20% / 50% / 30%`)
 
-- **Last Close (2026-12-08):** `$724.36` | **Last Weekly Close (2026-12-04):** `$728.08` | **200D SMA:** `$735.02` (`-1.45%`) | **100W SMA:** `$671.46` (`+7.88%`) | **52W Drawdown:** `-7.02%`
-- **Volume Check:** `0.58x` 20D avg | **Fast `>5.5%` 200D Break (<=5d):** `YES (-5.86% on 2026-11-20 — sparse n = 2 in 20y audit; passive context only)`
+- **Last Close (2026-12-09):** `$724.75` | **Last Weekly Close (2026-12-04):** `$728.08` | **200D SMA:** `$735.21` (`-1.42%`) | **100W SMA:** `$671.46` (`+7.94%`) | **52W Drawdown:** `-6.97%`
+- **Volume Check:** `0.81x` 20D avg | **Fast `>5.5%` 200D Break (<=5d):** `YES (-5.86% on 2026-11-20 — sparse n = 2 in 20y audit; passive context only)`
 - **`T1` Structural Invalidation Status:** CLEAR: No tight daily stop. T1 scout invalidates ONLY on weekly close < 100W SMA ($671.46) AND HY OAS > 450 bps; core hold once > 200D SMA.
 
 | Tranche | Ticker | Status | Budget | Ref Price | Est. Shares | Live Trigger / Veto Rationale |
 | :--- | :---: | :---: | ---: | ---: | ---: | :--- |
-| **T1 Scout (20%)** | `SPY` | **🔴 VETOED** | $1,940.94 | $724.36 | 2 | Holiday half-day / thin-volume session veto (wait for full-liquidity session after Monday VIX reset). |
-| **T2 Core Confirmation (50%)** | `SPY` | **🔴 VETOED** | $4,852.34 | $735.02 | 6 | Thin-volume / holiday half-day session cannot confirm 200D SMA weekly reclaim. |
-| **T3 Wave-2 / Backtest (30%)** | `SPY` | **🟡 LOCKED** | $2,911.40 | $671.46 | 4 | Held in reserve for EITHER Wave 2 / post-Dec-OpEx flush (VIX >= 35 near 100W SMA $671.46) OR backtest of reclaimed 200D SMA ($735.02). |
+| **T1 Scout (20%)** | `SPY` | **🟢 READY** | $1,946.08 | $724.75 | 2 | Full-liquidity VIX de-escalation confirmed (VIX 20.73 < 30, -42.2% off 35.89 peak; HY OAS 360 bps). |
+| **T2 Core Confirmation (50%)** | `SPY` | **🟡 LOCKED** | $4,865.21 | $735.21 | 6 | Waiting for full-liquidity Friday weekly close > 200D SMA $735.21 (-1.42%). |
+| **T3 Wave-2 / Backtest (30%)** | `SPY` | **🟡 LOCKED** | $2,919.13 | $671.46 | 4 | Held in reserve for EITHER Wave 2 / post-Dec-OpEx flush (VIX >= 35 near 100W SMA $671.46) OR backtest of reclaimed 200D SMA ($735.21). |
 
 ---
 
 ## 3. Sleeve 2 — Hard Assets / Metals (`GLDM` / `GLD` Clean 2-State Trend: `25% / 75%`)
 
-- **Spot Levels:** `GLD` `$344.61` (100W SMA `$360.89`, `-4.51%`) | `GLDM` `$74.41` | `GC=F` `$3,797.10` (100W SMA `$3,945.12`, `-3.75%`)
+- **Spot Levels:** `GLD` `$352.71` (100W SMA `$360.89`, `-2.27%`) | `GLDM` `$76.13` | `GC=F` `$3,801.80` (100W SMA `$3,945.12`, `-3.63%`)
 - **Active Gate (`100W` Trend + Pure 2-Leg `HYP-16`):** Step 2 (`75%`) unlocks purely on completed weekly close `> 100W SMA`; pure 2-leg `2013` Trap (`Gold < 100W` AND `Gold/SPY < 100W`) triggers `TRIM_ALERT` across both steps.
 - **Exit / `2013` Trap Check (`HYP-16` 2-Leg):** `Gold/SPY` `0.4765` vs. 100W MA `0.5366` — TRIM ALERT: Pure 2-leg 2013 Secular Rotation Trap active (weekly Gold < 100W SMA AND Gold/SPY < 100W MA; HYP-16 harm-reduction guard replacing retired DXY < 200W lock).
 - **Passive Cross-Asset Context (Read-Only — Retired as Hard Locks):**
-  1. `DXY vs. 200W SMA`: `104.74` vs. 200W SMA `102.13` (Strong-USD Regime (Above 200W); `HYP-35` `DXY < 200W` lock retired after `5.88%/yr` 20Y drag)
-  2. `10Y TIPS Real Yield (DFII10)`: `2.88%` vs. 200D SMA `2.32%` (30D delta `+25.0 bps` — passive discount-rate context)
-  3. `Miners Relative Context`: `GDX/GLD` `0.2365` vs. 200D `0.2198`, `GDX/SPY` 20D `-7.42%` (passive equity-beta context; `HYP-04`/`HYP-06` miner locks retired)
+  1. `DXY vs. 200W SMA`: `104.65` vs. 200W SMA `102.13` (Strong-USD Regime (Above 200W); `HYP-35` `DXY < 200W` lock retired after `5.88%/yr` 20Y drag)
+  2. `10Y TIPS Real Yield (DFII10)`: `2.81%` vs. 200D SMA `2.33%` (30D delta `+15.0 bps` — passive discount-rate context)
+  3. `Miners Relative Context`: `GDX/GLD` `0.2389` vs. 200D `0.2198`, `GDX/SPY` 20D `+0.82%` (passive equity-beta context; `HYP-04`/`HYP-06` miner locks retired)
 
 | Step | Preferred Ticker | Status | Remaining Budget | Ref Price | Est. Shares | Live Regime Rationale |
 | :--- | :---: | :---: | ---: | ---: | ---: | :--- |
-| **Step 1 Scout (25% Cap)** | `GLDM` | **🚨 TRIM ALERT** | $1,039.79 | $74.41 | 13 | Pure 2-leg 2013 Secular Rotation Trap active (weekly Gold < 100W SMA AND Gold/SPY < 100W MA) — pause scout additions and review trim. |
-| **Step 2 Full Scale (75%)** | `GLDM` | **🚨 TRIM ALERT** | $3,119.36 | $74.41 | 41 | Pure 2-leg 2013 Secular Rotation Trap active (weekly Gold < 100W SMA AND Gold/SPY < 100W MA) — full scaling blocked. |
+| **Step 1 Scout (25% Cap)** | `GLDM` | **🚨 TRIM ALERT** | $1,042.55 | $76.13 | 13 | Pure 2-leg 2013 Secular Rotation Trap active (weekly Gold < 100W SMA AND Gold/SPY < 100W MA) — pause scout additions and review trim. |
+| **Step 2 Full Scale (75%)** | `GLDM` | **🚨 TRIM ALERT** | $3,127.64 | $76.13 | 41 | Pure 2-leg 2013 Secular Rotation Trap active (weekly Gold < 100W SMA AND Gold/SPY < 100W MA) — full scaling blocked. |
 
 ---
 
@@ -75,14 +72,14 @@
 
 | Signal / Plumbing Gauge | Live Reading | Gate / Reference | Regime Interpretation |
 | :--- | :---: | :---: | :--- |
-| **`^VIX` Spot / 60D Peak** | **`21.83` / `35.89`** | `<= 21.53` (`-40%` off `35.89` peak) | Off peak: `39.2%` — De-escalation: `PENDING` |
-| **`^VIX / ^VIX3M` Term Structure** | **`0.957`** (`^VIX3M` `22.82`) | `< 1.05` veto line | State: `CONTANGO_NORMAL` |
+| **`^VIX` Spot / 60D Peak** | **`20.73` / `35.89`** | `<= 21.53` (`-40%` off `35.89` peak) | Off peak: `42.2%` — De-escalation: `CONFIRMED` |
+| **`^VIX / ^VIX3M` Term Structure** | **`0.939`** (`^VIX3M` `22.08`) | `< 1.05` veto line | State: `CONTANGO_NORMAL` |
 | **Corporate Credit (`HY OAS` / `CCC OAS`)** | **`360 bps`** / `1,359 bps` | `< 400 bps` entry / `> 450` T1 stop | Regime: `ELEVATED_CONCAVITY` |
-| **Moody's Baa Spread (`FRED BAA10Y`, Passive)** | **`156.0 bps`** vs. `200D` `160.0 bps` (2026-12-07) | `< 200D` (`HYP-11` shadow) | Below `200D` (Calm Spread Trend) — Passive Shadow `HYP-11` diagnostic (`0/49` promoted; never vetoes `SPY`) |
-| **10Y TIPS Real Yield & Fed Policy** | **`2.88%`** (`tightening`) | `> 2.00%` hurdle | 30D delta: `+25.0 bps` (`13W T-Bill`: `4.25%`) |
+| **Moody's Baa Spread (`FRED BAA10Y`, Passive)** | **`155.0 bps`** vs. `200D` `159.9 bps` (2026-12-08) | `< 200D` (`HYP-11` shadow) | Below `200D` (Calm Spread Trend) — Passive Shadow `HYP-11` diagnostic (`0/49` promoted; never vetoes `SPY`) |
+| **10Y TIPS Real Yield & Fed Policy** | **`2.81%`** (`tightening`) | `> 2.00%` hurdle | 30D delta: `+15.0 bps` (`13W T-Bill`: `4.25%`) |
 | **FINRA Margin Leverage** | **`3.41x` Free Cash** | `>= 3.00x` amplifier | Pullback amplifier (Sep 2026, Rule 4521(d), ~3-week lag) |
-| **Cross-Index Context (`QQQ` vs. `IWM`)** | `QQQ` `-14.47%` (`41.0%` RVol) vs. `IWM` `-11.34%` (`23.4%` RVol) | RVol Spread: `+17.53 pts` | Passive divergence monitor (mega-cap tech vs. small-cap stress) |
-| **Session Liquidity / Holiday Check** | `SPY` `0.58x` 20D Vol (`2026-12-08`) | `>= 0.60x` & regular day | Half-day: `NO` / Thin-vol: `YES` |
+| **Cross-Index Context (`QQQ` vs. `IWM`)** | `QQQ` `-13.95%` (`41.0%` RVol) vs. `IWM` `-10.70%` (`23.6%` RVol) | RVol Spread: `+17.43 pts` | Passive divergence monitor (mega-cap tech vs. small-cap stress) |
+| **Session Liquidity / Holiday Check** | `SPY` `0.81x` 20D Vol (`2026-12-09`) | `>= 0.60x` & regular day | Half-day: `NO` / Thin-vol: `NO` |
 
 ---
 
