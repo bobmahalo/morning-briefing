@@ -1,5 +1,5 @@
 # ⚡ Antigravity Morning TL;DR
-**Market Date:** `2026-12-09` | **Updated:** `2026-12-10 14:44 UTC` | **Read Time:** ~45 Seconds
+**Market Date:** `2026-12-09` | **Updated:** `2026-12-10 17:53 UTC` | **Read Time:** ~45 Seconds
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -38,11 +38,11 @@
 
 | Ticker | Price | Plain-English Summary | Deep Dive |
 | :--- | :---: | :--- | :---: |
-| **`LRN`** *(Stride, Inc.)* | `$81.92` | Generates `14.0%` free cash flow vs. its stock price, trades below its `$133.62` zero-growth owner-cash floor, averaged `16.5%` 5-year return on capital, actively shrinks share count via buybacks, and shows recent C-suite open-market insider buying. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
-| **`SIG`** *(Signet Jewelers Ltd)* | `$103.64` | Generates `12.9%` free cash flow vs. its stock price, trades below its `$129.55` zero-growth owner-cash floor, averaged `29.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) |
-| **`M`** *(Macy'S, Inc.)* | `$19.35` | Generates `26.8%` free cash flow vs. its stock price, trades below its `$42.51` zero-growth owner-cash floor, averaged `10.6%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/M.html) |
-| **`DECK`** *(Deckers Outdoor Corp)* | `$75.58` | Generates `10.0%` free cash flow vs. its stock price, trades below its `$91.09` zero-growth owner-cash floor, averaged `84.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) |
-| **`ADBE`** *(Adobe Inc.)* | `$203.47` | Generates `10.8%` free cash flow vs. its stock price, trades below its `$246.99` zero-growth owner-cash floor, averaged `58.2%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) |
+| **`LRN`** *(Stride, Inc.)* | `$81.12` | Generates `14.1%` free cash flow vs. its stock price, trades below its `$133.62` zero-growth owner-cash floor, averaged `16.5%` 5-year return on capital, actively shrinks share count via buybacks, and shows recent C-suite open-market insider buying. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) |
+| **`SIG`** *(Signet Jewelers Ltd)* | `$101.93` | Generates `13.2%` free cash flow vs. its stock price, trades below its `$129.55` zero-growth owner-cash floor, averaged `29.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) |
+| **`M`** *(Macy'S, Inc.)* | `$18.96` | Generates `27.4%` free cash flow vs. its stock price, trades below its `$42.51` zero-growth owner-cash floor, averaged `10.6%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/M.html) |
+| **`DECK`** *(Deckers Outdoor Corp)* | `$74.44` | Generates `10.1%` free cash flow vs. its stock price, trades below its `$91.09` zero-growth owner-cash floor, averaged `84.0%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) |
+| **`ADBE`** *(Adobe Inc.)* | `$200.41` | Generates `10.9%` free cash flow vs. its stock price, trades below its `$246.99` zero-growth owner-cash floor, averaged `58.2%` 5-year return on capital, and actively shrinks share count via buybacks. | [Card →](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) |
 
 ---
 
