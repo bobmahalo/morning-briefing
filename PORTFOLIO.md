@@ -1,5 +1,5 @@
 # 📈 Antigravity $100K Model Portfolio Hub
-**Generated:** `2026-12-11 21:01:58 UTC` | **Reconciliation Date:** `2026-12-11` | **Engine:** Antigravity V3 Core
+**Generated:** `2026-12-13 23:31:22 UTC` | **Reconciliation Date:** `2026-12-13` | **Engine:** Antigravity V3 Core
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -9,8 +9,8 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ ANTIGRAVITY $100K MODEL PORTFOLIO: EXECUTIVE PERFORMANCE DASHBOARD           │
-│ Generated: 2026-12-11 21:01 UTC | Reconciliation Date: 2026-12-11            │
-│ Total Portfolio NAV: $96,211.51 | Dry Powder: $69,163.14 (71.9%)             │
+│ Generated: 2026-12-13 23:31 UTC | Reconciliation Date: 2026-12-13            │
+│ Total Portfolio NAV: $100,000.00 | Dry Powder: $100,000.00 (100.0%)          │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -18,40 +18,31 @@
 
 | Total NAV | Cash / Dry Powder | Invested Equity | Cumulative Return | Realized P&L | Floating P&L | Dry Powder Floor |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$96,211.51** | **$69,163.14** | **$27,048.37** | **-3.79%** | **$-3,062.58** | **$-725.91** | **🟢 HEALTHY (71.9%)** |
+| **$100,000.00** | **$100,000.00** | **$0.00** | **+0.00%** | **+$0.00** | **+$0.00** | **🟢 HEALTHY (100.0%)** |
 
 ---
 
 ## 🛡️ Active Holdings Matrix
-> Currently tracking **21 active/partially trimmed positions** under multi-tranche execution:
+> Currently tracking **12 active/partially trimmed positions** under multi-tranche execution:
 
 | Ticker | Archetype | Age (Days) | Shares | Blended VWAP | Spot Close | Market Value | % NAV | Unrealized P&L | Target 1 (Scale 50%) | Target 2 (Cleanout) | Hard Stop | Catastrophic Stop |
 | :--- | :--- | :---: | ---: | ---: | ---: | ---: | :---: | ---: | :---: | :---: | :---: | :---: |
-| **`CRTO`** | `TIER_DEEP_VALUE_CASH_COW` | **1d** | 34 | $22.60 | $24.59 | $836.06 | **0.9%** | **+$67.66 (+8.8%)** | $25.23 | $30.27 | $19.21 | `$16.95` |
-| **`PATK`** | `TURNAROUND` | **1d** | 5 | $85.18 | $83.36 | $416.80 | **0.4%** | **$-9.10 (-2.1%)** | $114.78 | $149.21 | $68.14 | `$63.89` |
-| **`SIG`** | `COMPOUNDER` | **3d** | 13 | $103.81 | $102.90 | $1,337.70 | **1.4%** | **$-11.83 (-0.9%)** | $141.50 | $176.88 | $88.24 | `$77.86` |
-| **`STRA`** | `TIER_DEEP_VALUE_CASH_COW` | **11d** | 17 | $50.80 | $49.12 | $835.04 | **0.9%** | **$-28.56 (-3.3%)** | $66.68 | $80.01 | $43.18 | `$38.10` |
-| **`TDC`** | `COMPOUNDER` | **11d** | 103 | $34.47 | $32.16 | $3,312.48 | **3.4%** | **$-237.55 (-6.7%)** | $84.85 | $104.90 | $29.30 | `$25.85` |
-| **`TBCH`** | `TIER_DEEP_VALUE_CASH_COW` | **11d** | 119 | $16.12 | $14.64 | $1,742.16 | **1.8%** | **$-175.79 (-9.2%)** | $19.56 | $23.48 | $13.70 | `$12.09` |
-| **`MPC`** | `TURNAROUND` | **11d** | 1 | $380.51 | $347.71 | $347.71 | **0.4%** | **$-32.80 (-8.6%)** | $467.47 | $607.71 | $304.41 | `$285.38` |
-| **`UPWK`** | `TURNAROUND` | **11d** | 56 | $7.81 | $7.54 | $422.24 | **0.4%** | **$-15.12 (-3.5%)** | $11.35 | $14.76 | $6.25 | `$5.86` |
-| **`SPB`** | `TURNAROUND` | **11d** | 10 | $77.38 | $74.49 | $744.90 | **0.8%** | **$-28.90 (-3.7%)** | $107.85 | $140.20 | $61.90 | `$58.03` |
-| **`INTU`** | `TIER_DEEP_VALUE_CASH_COW` | **12d** | 3 | $272.87 | $277.49 | $832.47 | **0.9%** | **+$13.86 (+1.7%)** | $339.65 | $407.58 | $231.94 | `$204.65` |
-| **`CRMD`** | `TURNAROUND` | **17d** | 183 | $5.60 | $5.31 | $971.73 | **1.0%** | **$-53.07 (-5.2%)** | $6.86 | $8.92 | $4.48 | `$4.20` |
-| **`EXE`** | `TIER_DEEP_VALUE_CASH_COW` | **20d** | 13 | $80.87 | $81.61 | $1,060.93 | **1.1%** | **+$9.62 (+0.9%)** | $110.66 | $132.80 | $68.74 | `$60.65` |
-| **`PYPL`** | `COMPOUNDER` | **20d** | 30 | $54.19 | $55.49 | $1,664.70 | **1.7%** | **+$39.00 (+2.4%)** | $75.80 | $94.75 | $46.06 | `$40.64` |
-| **`SND`** | `TURNAROUND` | **20d** | 414 | $4.51 | $4.17 | $1,726.38 | **1.8%** | **$-140.37 (-7.5%)** | $5.49 | $7.14 | $3.61 | `$3.38` |
-| **`HOG`** | `TURNAROUND` | **20d** | 57 | $31.71 | $29.75 | $1,695.75 | **1.8%** | **$-111.74 (-6.2%)** | $44.13 | $57.37 | $25.37 | `$23.78` |
-| **`LRN`** | `COMPOUNDER` | **20d** | 24 | $74.57 | $80.45 | $1,930.80 | **2.0%** | **+$141.12 (+7.9%)** | $122.83 | $152.83 | $63.38 | `$55.93` |
-| **`DINO`** | `TURNAROUND` | **20d** | 10 | $89.00 | $82.00 | $820.00 | **0.9%** | **$-70.00 (-7.9%)** | $121.18 | $157.53 | $71.20 | `$66.75` |
-| **`ADBE`** | `COMPOUNDER` | **20d** | 16 | $208.91 | $207.89 | $3,326.24 | **3.5%** | **$-16.32 (-0.5%)** | $281.46 | $349.49 | $177.57 | `$156.68` |
-| **`STRT`** | `COMPOUNDER` | **47d** | 30 | $61.98 | $59.21 | $1,776.30 | **1.8%** | **$-83.10 (-4.5%)** | $78.61 | $99.78 | $52.68 | `$46.48` |
-| **`CRWS`** | `TURNAROUND` | **47d** | 384 | $2.35 | $2.25 | $864.00 | **0.9%** | **$-37.44 (-4.2%)** | $3.17 | $4.12 | $1.88 | `$1.76` |
-| **`IZEA`** | `NET_NET` | **47d** | 146 | $2.25 | $2.63 | $383.98 | **0.4%** | **+$54.52 (+16.6%)** | $2.57 `(HIT 🎯)` | $3.08 | $2.25 | `$1.69` |
-| **`CASH_USD`** | `TREASURY_MMF` | **Active** | — | $1.00 | $1.00 | **$69,163.14** | **71.9%** | **+$6.61/day** | — | — | — | `3.58% APY` |
-| **TOTAL** | `PORTFOLIO_NAV` | — | — | — | — | **$96,211.51** | **100.0%** | **$-725.91 (-3.79%)** | — | — | — | `🟢 HEALTHY` |
+| **`LRN`** | `COMPOUNDER` | **0d** | 0 | $80.45 | $80.45 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $122.83 | $152.83 | $68.38 | `$60.34` |
+| **`SIG`** | `COMPOUNDER` | **0d** | 0 | $102.90 | $102.90 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $141.50 | $176.88 | $87.47 | `$77.18` |
+| **`M`** | `TIER_DEEP_VALUE_CASH_COW` | **0d** | 0 | $18.41 | $18.41 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $23.01 | $27.62 | $15.65 | `$13.81` |
+| **`DECK`** | `TURNAROUND` | **0d** | 0 | $74.64 | $74.64 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $100.76 | $130.99 | $59.71 | `$55.98` |
+| **`ADBE`** | `COMPOUNDER` | **0d** | 0 | $207.03 | $207.03 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $272.10 | $340.12 | $175.98 | `$155.27` |
+| **`PYPL`** | `COMPOUNDER` | **0d** | 0 | $55.33 | $55.33 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $75.80 | $94.75 | $47.03 | `$41.50` |
+| **`INTU`** | `TIER_DEEP_VALUE_CASH_COW` | **0d** | 0 | $277.73 | $277.73 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $347.16 | $416.60 | $236.07 | `$208.30` |
+| **`DFIN`** | `TURNAROUND` | **0d** | 0 | $61.51 | $61.51 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $83.04 | $107.95 | $49.21 | `$46.13` |
+| **`CRUS`** | `TURNAROUND` | **0d** | 0 | $106.61 | $106.61 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $143.92 | $187.10 | $85.29 | `$79.96` |
+| **`STRT`** | `TIER_DEEP_VALUE_CASH_COW` | **0d** | 0 | $58.87 | $58.87 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $73.59 | $88.30 | $50.04 | `$44.15` |
+| **`UEIC`** | `TIER_DEEP_VALUE_CASH_COW` | **0d** | 0 | $4.54 | $4.54 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $5.67 | $6.81 | $3.86 | `$3.41` |
+| **`EGAN`** | `TURNAROUND` | **0d** | 0 | $4.94 | $4.94 | $0.00 | **0.0%** | **+$0.00 (+0.0%)** | $6.67 | $8.67 | $3.95 | `$3.71` |
+| **`CASH_USD`** | `TREASURY_MMF` | **Active** | — | $1.00 | $1.00 | **$100,000.00** | **100.0%** | **+$9.81/day** | — | — | — | `3.58% APY` |
+| **TOTAL** | `PORTFOLIO_NAV` | — | — | — | — | **$100,000.00** | **100.0%** | **+$0.00 (+0.00%)** | — | — | — | `🟢 HEALTHY` |
 
-> **💡 Money Market Fund (MMF) Accounting & Settlement Formula:** Cash sweep balance earns **3.58% APY** (brokerage core money market cash sweep posted rate as of `2026-10-27`), generating **+$6.61 / day** (+$2,414.42/yr) on settled dry powder. Under SEC $T+1$ rules, proceeds from liquidated equity positions settle for 1 business day (2 calendar days) before sweeping into interest-bearing MMF.
+> **💡 Money Market Fund (MMF) Accounting & Settlement Formula:** Cash sweep balance earns **3.58% APY** (brokerage core money market cash sweep posted rate as of `2026-10-27`), generating **+$9.81 / day** (+$3,580.00/yr) on settled dry powder. Under SEC $T+1$ rules, proceeds from liquidated equity positions settle for 1 business day (2 calendar days) before sweeping into interest-bearing MMF.
 
 ---
 
@@ -60,332 +51,196 @@
 
 | Tactical Posture | `SPY` Spot (`vs 200D`) | `^VIX` / `VIX3M` | `HY OAS` | `SPY` (`T1 / T2 / T3`) | `Gold` (`Scout / Scale`) |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **`PATIENT_DRY_POWDER_WATCH`** | `$703.50` (`-4.32%`) | `26.23` (`1.015x`) | `376 bps` | 🟡 LOCKED / 🟡 LOCKED / 🟡 LOCKED | 🚨 TRIM ALERT / 🚨 TRIM ALERT |
+| **`PATIENT_DRY_POWDER_WATCH`** | `$705.29` (`-4.09%`) | `23.25` (`0.960x`) | `376 bps` | 🟡 LOCKED / 🟡 LOCKED / 🟡 LOCKED | 🚨 TRIM ALERT / 🚨 TRIM ALERT |
 
 | Cash Waterfall Layer | Dollar Allocation | Rule / Share | Role in Capital Stack |
 | :--- | ---: | :---: | :--- |
-| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$69,163.14** | `71.9% NAV` | Settled + pending MMF cash sweep |
+| **Live Cash Balance (`portfolio_tracker.sqlite`)** | **$100,000.00** | `100.0% NAV` | Settled + pending MMF cash sweep |
 | Less: Hard Tobin Survival Floor | -$10,000.00 | `max($10k, 10% NAV)` | Permanent dry-powder reserve |
-| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$32,965.40 | `34 PENDING BUY orders` | Protects single-stock GTC ladders |
-| **Truly Unencumbered Tactical Pool** | **$26,197.74** | **`100.0%` Pool** | Deployable without touching Engine 3 |
-| → Shopping-Spree Reserve (`50%`) / `SPY` (`35%`) / `Gold` (`15%`) | **$13,098.87** / **$9,169.21** / **$3,929.66** | `50 / 35 / 15` | [Open Full Tactical Dip Radar →](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) |
+| Less: Ring-Fenced Engine 3 Pending `T2`/`T3` Buys | -$45,753.67 | `36 PENDING BUY orders` | Protects single-stock GTC ladders |
+| **Truly Unencumbered Tactical Pool** | **$44,246.33** | **`100.0%` Pool** | Deployable without touching Engine 3 |
+| → Shopping-Spree Reserve (`50%`) / `SPY` (`35%`) / `Gold` (`15%`) | **$22,123.17** / **$15,486.22** / **$6,636.95** | `50 / 35 / 15` | [Open Full Tactical Dip Radar →](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) |
 
 <details markdown="1">
 <summary>🔎 <b>Click to Expand Position-Level Audit Ledgers (Fills, VWAP Ratchets & Milestones)</b></summary>
 
-### `CRTO` — Criteo S.A. (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-12-11` | **Holding Duration:** `1 trading days`
-- **Capital Sized:** `$2,091.65` | **Deployed:** `$768.40` | **Current NAV Value:** `$836.06`
-- **Cost Basis:** `$22.60` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$16.95`
-- **Exit Discipline:** Target 1 `$25.23` (Trim 50%) | Target 2 `$30.27` (Cleanout 100%) | Hard Stop `$19.21`
+### `LRN` — Stride, Inc. (`TIER_1_COMPOUNDER`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$80.45` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$60.34`
+- **Exit Discipline:** Target 1 `$122.83` (Trim 50%) | Target 2 `$152.83` (Cleanout 100%) | Hard Stop `$68.38`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_CRTO_T1_20261211` | `T1` | BUY | MARKET | $20.18 | $22.60 | 34 | 34 | $-768.40 | `FILLED` | `2026-12-11` | `2026-12-11` |
-| `ORD_CRTO_T2_20261211` | `T2` | BUY | LIMIT | $20.73 | $0.00 | 33 | 0 | $0.00 | `PENDING` | `2026-12-11` | `-` |
-| `ORD_CRTO_T3_20261211` | `T3` | BUY | LIMIT | $18.86 | $0.00 | 36 | 0 | $0.00 | `PENDING` | `2026-12-11` | `-` |
-
----
-
-### `PATK` — PATRICK INDUSTRIES INC (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-12-11` | **Holding Duration:** `1 trading days`
-- **Capital Sized:** `$1,369.09` | **Deployed:** `$425.90` | **Current NAV Value:** `$416.80`
-- **Cost Basis:** `$85.18` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$63.89`
-- **Exit Discipline:** Target 1 `$114.78` (Trim 50%) | Target 2 `$149.21` (Cleanout 100%) | Hard Stop `$68.14`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_PATK_T1_20261211` | `T1` | BUY | MARKET | $85.02 | $85.18 | 5 | 5 | $-425.90 | `FILLED` | `2026-12-11` | `2026-12-11` |
-| `ORD_PATK_T2_20261211` | `T2` | BUY | LIMIT | $80.07 | $0.00 | 5 | 0 | $0.00 | `PENDING` | `2026-12-11` | `-` |
-| `ORD_PATK_T3_20261211` | `T3` | BUY | LIMIT | $74.53 | $0.00 | 6 | 0 | $0.00 | `PENDING` | `2026-12-11` | `-` |
+| `ORD_LRN_T1_20261213` | `T1` | BUY | MARKET | $80.45 | $0.00 | 22 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_LRN_T2_20261213` | `T2` | BUY | LIMIT | $75.19 | $0.00 | 24 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_LRN_T3_20261213` | `T3` | BUY | LIMIT | $69.92 | $0.00 | 26 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
 ### `SIG` — SIGNET JEWELERS LTD (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-12-09` | **Holding Duration:** `3 trading days`
-- **Capital Sized:** `$4,141.44` | **Deployed:** `$1,349.53` | **Current NAV Value:** `$1,337.70`
-- **Cost Basis:** `$103.81` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$77.86`
-- **Exit Discipline:** Target 1 `$141.50` (Trim 50%) | Target 2 `$176.88` (Cleanout 100%) | Hard Stop `$88.24`
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$102.90` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$77.18`
+- **Exit Discipline:** Target 1 `$141.50` (Trim 50%) | Target 2 `$176.88` (Cleanout 100%) | Hard Stop `$87.47`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_SIG_T1_20261209` | `T1` | BUY | MARKET | $102.59 | $103.81 | 13 | 13 | $-1,349.53 | `FILLED` | `2026-12-09` | `2026-12-09` |
-| `ORD_SIG_T2_20261209` | `T2` | BUY | LIMIT | $93.76 | $0.00 | 13 | 0 | $0.00 | `PENDING` | `2026-12-09` | `-` |
-| `ORD_SIG_T3_20261209` | `T3` | BUY | LIMIT | $83.71 | $0.00 | 15 | 0 | $0.00 | `PENDING` | `2026-12-09` | `-` |
+| `ORD_SIG_T1_20261213` | `T1` | BUY | MARKET | $102.90 | $0.00 | 17 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_SIG_T2_20261213` | `T2` | BUY | LIMIT | $92.97 | $0.00 | 19 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_SIG_T3_20261213` | `T3` | BUY | LIMIT | $83.03 | $0.00 | 22 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
-### `STRA` — Strategic Education, Inc. (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `11 trading days`
-- **Capital Sized:** `$2,777.80` | **Deployed:** `$863.60` | **Current NAV Value:** `$835.04`
-- **Cost Basis:** `$50.80` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$38.10`
-- **Exit Discipline:** Target 1 `$66.68` (Trim 50%) | Target 2 `$80.01` (Cleanout 100%) | Hard Stop `$43.18`
+### `M` — Macy's, Inc. (`TIER_DEEP_VALUE_CASH_COW`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$3,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$18.41` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$13.81`
+- **Exit Discipline:** Target 1 `$23.01` (Trim 50%) | Target 2 `$27.62` (Cleanout 100%) | Hard Stop `$15.65`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_STRA_T1_20261201` | `T1` | BUY | MARKET | $53.34 | $50.80 | 17 | 17 | $-863.60 | `FILLED` | `2026-12-01` | `2026-12-01` |
-| `ORD_STRA_T2_20261201` | `T2` | BUY | LIMIT | $44.85 | $0.00 | 19 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-| `ORD_STRA_T3_20261201` | `T3` | BUY | LIMIT | $38.90 | $0.00 | 23 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
+| `ORD_M_T1_20261213` | `T1` | BUY | MARKET | $18.41 | $0.00 | 63 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_M_T2_20261213` | `T2` | BUY | LIMIT | $16.40 | $0.00 | 71 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_M_T3_20261213` | `T3` | BUY | LIMIT | $14.39 | $0.00 | 81 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
-### `TDC` — TERADATA CORP /DE/ (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `11 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$3,550.03` | **Current NAV Value:** `$3,312.48`
-- **Cost Basis:** `$34.47` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$25.85`
-- **Exit Discipline:** Target 1 `$84.85` (Trim 50%) | Target 2 `$104.90` (Cleanout 100%) | Hard Stop `$29.30`
+### `DECK` — DECKERS OUTDOOR CORP (`TIER_3_TURNAROUND`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$74.64` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$55.98`
+- **Exit Discipline:** Target 1 `$100.76` (Trim 50%) | Target 2 `$130.99` (Cleanout 100%) | Hard Stop `$59.71`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_TDC_T1_20261201` | `T1` | BUY | MARKET | $37.40 | $35.95 | 49 | 49 | $-1,761.55 | `FILLED` | `2026-12-01` | `2026-12-01` |
-| `ORD_TDC_T2_20261201` | `T2` | BUY | LIMIT | $33.80 | $33.12 | 54 | 54 | $-1,788.48 | `FILLED` | `2026-12-01` | `2026-12-11` |
-| `ORD_TDC_T3_20261201` | `T3` | BUY | LIMIT | $31.46 | $0.00 | 58 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-
----
-
-### `TBCH` — Turtle Beach Corp (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `11 trading days`
-- **Capital Sized:** `$2,777.80` | **Deployed:** `$1,917.95` | **Current NAV Value:** `$1,742.16`
-- **Cost Basis:** `$16.12` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$12.09`
-- **Exit Discipline:** Target 1 `$19.56` (Trim 50%) | Target 2 `$23.48` (Cleanout 100%) | Hard Stop `$13.70`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_TBCH_T1_20261201` | `T1` | BUY | MARKET | $15.65 | $17.05 | 59 | 59 | $-1,005.95 | `FILLED` | `2026-12-01` | `2026-12-01` |
-| `ORD_TBCH_T2_20261201` | `T2` | BUY | LIMIT | $15.20 | $15.20 | 60 | 60 | $-912.00 | `FILLED` | `2026-12-01` | `2026-12-10` |
-| `ORD_TBCH_T3_20261201` | `T3` | BUY | LIMIT | $13.35 | $0.00 | 68 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-
----
-
-### `MPC` — Marathon Petroleum Corp (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `11 trading days`
-- **Capital Sized:** `$1,428.60` | **Deployed:** `$380.51` | **Current NAV Value:** `$347.71`
-- **Cost Basis:** `$380.51` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$285.38`
-- **Exit Discipline:** Target 1 `$467.47` (Trim 50%) | Target 2 `$607.71` (Cleanout 100%) | Hard Stop `$304.41`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_MPC_T1_20261201` | `T1` | BUY | MARKET | $346.27 | $380.51 | 1 | 1 | $-380.51 | `FILLED` | `2026-12-01` | `2026-12-01` |
-| `ORD_MPC_T2_20261201` | `T2` | BUY | LIMIT | $334.85 | $0.00 | 1 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-| `ORD_MPC_T3_20261201` | `T3` | BUY | LIMIT | $289.15 | $0.00 | 1 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-
----
-
-### `UPWK` — UPWORK, INC (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `11 trading days`
-- **Capital Sized:** `$1,428.60` | **Deployed:** `$437.36` | **Current NAV Value:** `$422.24`
-- **Cost Basis:** `$7.81` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$5.86`
-- **Exit Discipline:** Target 1 `$11.35` (Trim 50%) | Target 2 `$14.76` (Cleanout 100%) | Hard Stop `$6.25`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_UPWK_T1_20261201` | `T1` | BUY | MARKET | $8.41 | $7.81 | 56 | 56 | $-437.36 | `FILLED` | `2026-12-01` | `2026-12-01` |
-| `ORD_UPWK_T2_20261201` | `T2` | BUY | LIMIT | $7.09 | $0.00 | 66 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-| `ORD_UPWK_T3_20261201` | `T3` | BUY | LIMIT | $6.37 | $0.00 | 74 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-
----
-
-### `SPB` — Spectrum Brands Holdings, Inc. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-12-01` | **Holding Duration:** `11 trading days`
-- **Capital Sized:** `$1,428.60` | **Deployed:** `$773.80` | **Current NAV Value:** `$744.90`
-- **Cost Basis:** `$77.38` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$58.03`
-- **Exit Discipline:** Target 1 `$107.85` (Trim 50%) | Target 2 `$140.20` (Cleanout 100%) | Hard Stop `$61.90`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_SPB_T1_20261201` | `T1` | BUY | MARKET | $79.89 | $80.32 | 5 | 5 | $-401.60 | `FILLED` | `2026-12-01` | `2026-12-01` |
-| `ORD_SPB_T2_20261201` | `T2` | BUY | LIMIT | $74.87 | $74.44 | 5 | 5 | $-372.20 | `FILLED` | `2026-12-01` | `2026-12-03` |
-| `ORD_SPB_T3_20261201` | `T3` | BUY | LIMIT | $69.41 | $0.00 | 5 | 0 | $0.00 | `PENDING` | `2026-12-01` | `-` |
-
----
-
-### `INTU` — INTUIT INC. (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-11-30` | **Holding Duration:** `12 trading days`
-- **Capital Sized:** `$2,777.80` | **Deployed:** `$818.61` | **Current NAV Value:** `$832.47`
-- **Cost Basis:** `$272.87` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$204.65`
-- **Exit Discipline:** Target 1 `$339.65` (Trim 50%) | Target 2 `$407.58` (Cleanout 100%) | Hard Stop `$231.94`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_INTU_T1_20261130` | `T1` | BUY | MARKET | $271.72 | $272.87 | 3 | 3 | $-818.61 | `FILLED` | `2026-11-30` | `2026-11-30` |
-| `ORD_INTU_T2_20261130` | `T2` | BUY | LIMIT | $240.04 | $0.00 | 2 | 0 | $0.00 | `PENDING` | `2026-11-30` | `-` |
-| `ORD_INTU_T3_20261130` | `T3` | BUY | LIMIT | $207.21 | $0.00 | 3 | 0 | $0.00 | `PENDING` | `2026-11-30` | `-` |
-
----
-
-### `CRMD` — CorMedix Inc. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-25` | **Holding Duration:** `17 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$1,024.80` | **Current NAV Value:** `$971.73`
-- **Cost Basis:** `$5.60` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$4.20`
-- **Exit Discipline:** Target 1 `$6.86` (Trim 50%) | Target 2 `$8.92` (Cleanout 100%) | Hard Stop `$4.48`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_CRMD_T1_20261125` | `T1` | BUY | MARKET | $5.08 | $5.60 | 183 | 183 | $-1,024.80 | `FILLED` | `2026-11-25` | `2026-11-25` |
-| `ORD_CRMD_T2_20261125` | `T2` | BUY | LIMIT | $4.76 | $0.00 | 196 | 0 | $0.00 | `PENDING` | `2026-11-25` | `-` |
-| `ORD_CRMD_T3_20261125` | `T3` | BUY | LIMIT | $3.92 | $0.00 | 237 | 0 | $0.00 | `PENDING` | `2026-11-25` | `-` |
-
----
-
-### `EXE` — EXPAND ENERGY Corp (`TIER_DEEP_VALUE_CASH_COW`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `20 trading days`
-- **Capital Sized:** `$3,500.00` | **Deployed:** `$1,051.31` | **Current NAV Value:** `$1,060.93`
-- **Cost Basis:** `$80.87` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$60.65`
-- **Exit Discipline:** Target 1 `$110.66` (Trim 50%) | Target 2 `$132.80` (Cleanout 100%) | Hard Stop `$68.74`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_EXE_T1_20261122` | `T1` | BUY | MARKET | $88.53 | $80.87 | 13 | 13 | $-1,051.31 | `FILLED` | `2026-11-22` | `2026-11-23` |
-| `ORD_EXE_T2_20261122` | `T2` | BUY | LIMIT | $76.40 | $0.00 | 14 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-| `ORD_EXE_T3_20261122` | `T3` | BUY | LIMIT | $71.95 | $0.00 | 15 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-
----
-
-### `PYPL` — PayPal Holdings, Inc. (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `20 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,625.70` | **Current NAV Value:** `$1,664.70`
-- **Cost Basis:** `$54.19` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$40.64`
-- **Exit Discipline:** Target 1 `$75.80` (Trim 50%) | Target 2 `$94.75` (Cleanout 100%) | Hard Stop `$46.06`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_PYPL_T1_20261122` | `T1` | BUY | MARKET | $59.28 | $54.19 | 30 | 30 | $-1,625.70 | `FILLED` | `2026-11-22` | `2026-11-23` |
-| `ORD_PYPL_T2_20261122` | `T2` | BUY | LIMIT | $50.95 | $0.00 | 35 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-| `ORD_PYPL_T3_20261122` | `T3` | BUY | LIMIT | $47.70 | $0.00 | 38 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-
----
-
-### `SND` — Smart Sand, Inc. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `20 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$1,866.75` | **Current NAV Value:** `$1,726.38`
-- **Cost Basis:** `$4.51` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$3.38`
-- **Exit Discipline:** Target 1 `$5.49` (Trim 50%) | Target 2 `$7.14` (Cleanout 100%) | Hard Stop `$3.61`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_SND_T1_20261122` | `T1` | BUY | MARKET | $4.77 | $4.80 | 195 | 195 | $-936.00 | `FILLED` | `2026-11-22` | `2026-11-23` |
-| `ORD_SND_T2_20261122` | `T2` | BUY | LIMIT | $4.25 | $4.25 | 219 | 219 | $-930.75 | `FILLED` | `2026-11-22` | `2026-12-11` |
-| `ORD_SND_T3_20261122` | `T3` | BUY | LIMIT | $3.70 | $0.00 | 251 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-
----
-
-### `HOG` — HARLEY-DAVIDSON, INC. (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `20 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$1,807.49` | **Current NAV Value:** `$1,695.75`
-- **Cost Basis:** `$31.71` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$23.78`
-- **Exit Discipline:** Target 1 `$44.13` (Trim 50%) | Target 2 `$57.37` (Cleanout 100%) | Hard Stop `$25.37`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_HOG_T1_20261122` | `T1` | BUY | MARKET | $32.69 | $32.85 | 28 | 28 | $-919.80 | `FILLED` | `2026-11-22` | `2026-11-23` |
-| `ORD_HOG_T2_20261122` | `T2` | BUY | LIMIT | $30.69 | $30.61 | 29 | 29 | $-887.69 | `FILLED` | `2026-11-22` | `2026-12-11` |
-| `ORD_HOG_T3_20261122` | `T3` | BUY | LIMIT | $28.53 | $0.00 | 31 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-
----
-
-### `LRN` — Stride, Inc. (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `20 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,789.68` | **Current NAV Value:** `$1,930.80`
-- **Cost Basis:** `$74.57` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$55.93`
-- **Exit Discipline:** Target 1 `$122.83` (Trim 50%) | Target 2 `$152.83` (Cleanout 100%) | Hard Stop `$63.38`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_LRN_T1_20261122` | `T1` | BUY | MARKET | $76.24 | $74.57 | 24 | 24 | $-1,789.68 | `FILLED` | `2026-11-22` | `2026-11-23` |
-| `ORD_LRN_T2_20261122` | `T2` | BUY | LIMIT | $69.75 | $0.00 | 25 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-| `ORD_LRN_T3_20261122` | `T3` | BUY | LIMIT | $64.93 | $0.00 | 27 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-
----
-
-### `DINO` — HF Sinclair Corp (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `20 trading days`
-- **Capital Sized:** `$2,800.00` | **Deployed:** `$890.00` | **Current NAV Value:** `$820.00`
-- **Cost Basis:** `$89.00` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$66.75`
-- **Exit Discipline:** Target 1 `$121.18` (Trim 50%) | Target 2 `$157.53` (Cleanout 100%) | Hard Stop `$71.20`
-- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
-
-| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
-| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_DINO_T1_20261122` | `T1` | BUY | MARKET | $89.76 | $89.00 | 10 | 10 | $-890.00 | `FILLED` | `2026-11-22` | `2026-11-23` |
-| `ORD_DINO_T2_20261122` | `T2` | BUY | LIMIT | $78.24 | $0.00 | 11 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
-| `ORD_DINO_T3_20261122` | `T3` | BUY | LIMIT | $67.47 | $0.00 | 13 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
+| `ORD_DECK_T1_20261213` | `T1` | BUY | MARKET | $74.64 | $0.00 | 12 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_DECK_T2_20261213` | `T2` | BUY | LIMIT | $68.15 | $0.00 | 13 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_DECK_T3_20261213` | `T3` | BUY | LIMIT | $61.65 | $0.00 | 15 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
 ### `ADBE` — ADOBE INC. (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-11-22` | **Holding Duration:** `20 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$3,342.56` | **Current NAV Value:** `$3,326.24`
-- **Cost Basis:** `$208.91` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$156.68`
-- **Exit Discipline:** Target 1 `$281.46` (Trim 50%) | Target 2 `$349.49` (Cleanout 100%) | Hard Stop `$177.57`
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$207.03` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$155.27`
+- **Exit Discipline:** Target 1 `$272.10` (Trim 50%) | Target 2 `$340.12` (Cleanout 100%) | Hard Stop `$175.98`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_ADBE_T1_20261122` | `T1` | BUY | MARKET | $221.68 | $220.11 | 8 | 8 | $-1,760.88 | `FILLED` | `2026-11-22` | `2026-11-23` |
-| `ORD_ADBE_T2_20261122` | `T2` | BUY | LIMIT | $206.90 | $197.71 | 8 | 8 | $-1,581.68 | `FILLED` | `2026-11-22` | `2026-12-10` |
-| `ORD_ADBE_T3_20261122` | `T3` | BUY | LIMIT | $192.60 | $0.00 | 9 | 0 | $0.00 | `PENDING` | `2026-11-22` | `-` |
+| `ORD_ADBE_T1_20261213` | `T1` | BUY | MARKET | $207.03 | $0.00 | 8 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_ADBE_T2_20261213` | `T2` | BUY | LIMIT | $185.23 | $0.00 | 9 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_ADBE_T3_20261213` | `T3` | BUY | LIMIT | $163.43 | $0.00 | 11 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
-### `STRT` — STRATTEC SECURITY CORP (`TIER_1_COMPOUNDER`)
-- **Entry Date:** `2026-10-26` | **Holding Duration:** `47 trading days`
-- **Capital Sized:** `$5,500.00` | **Deployed:** `$1,859.40` | **Current NAV Value:** `$1,776.30`
-- **Cost Basis:** `$61.98` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$46.48`
-- **Exit Discipline:** Target 1 `$78.61` (Trim 50%) | Target 2 `$99.78` (Cleanout 100%) | Hard Stop `$52.68`
+### `PYPL` — PayPal Holdings, Inc. (`TIER_1_COMPOUNDER`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$5,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$55.33` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$41.50`
+- **Exit Discipline:** Target 1 `$75.80` (Trim 50%) | Target 2 `$94.75` (Cleanout 100%) | Hard Stop `$47.03`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_STRT_T1_20261026` | `T1` | BUY | MARKET | $60.47 | $61.98 | 30 | 30 | $-1,859.40 | `FILLED` | `2026-10-26` | `2026-10-26` |
-| `ORD_STRT_T2_20261026` | `T2` | BUY | LIMIT | $56.84 | $0.00 | 32 | 0 | $0.00 | `PENDING` | `2026-10-26` | `-` |
-| `ORD_STRT_T3_20261026` | `T3` | BUY | LIMIT | $52.91 | $0.00 | 34 | 0 | $0.00 | `PENDING` | `2026-10-26` | `-` |
+| `ORD_PYPL_T1_20261213` | `T1` | BUY | MARKET | $55.33 | $0.00 | 33 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_PYPL_T2_20261213` | `T2` | BUY | LIMIT | $51.95 | $0.00 | 35 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_PYPL_T3_20261213` | `T3` | BUY | LIMIT | $48.58 | $0.00 | 37 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
-### `CRWS` — CROWN CRAFTS INC (`TIER_3_TURNAROUND`)
-- **Entry Date:** `2026-10-26` | **Holding Duration:** `47 trading days`
-- **Capital Sized:** `$1,355.20` | **Deployed:** `$901.44` | **Current NAV Value:** `$864.00`
-- **Cost Basis:** `$2.35` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$1.76`
-- **Exit Discipline:** Target 1 `$3.17` (Trim 50%) | Target 2 `$4.12` (Cleanout 100%) | Hard Stop `$1.88`
+### `INTU` — INTUIT INC. (`TIER_DEEP_VALUE_CASH_COW`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$3,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$277.73` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$208.30`
+- **Exit Discipline:** Target 1 `$347.16` (Trim 50%) | Target 2 `$416.60` (Cleanout 100%) | Hard Stop `$236.07`
 - **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_CRWS_T1_20261026` | `T1` | BUY | MARKET | $2.42 | $2.43 | 186 | 186 | $-451.98 | `FILLED` | `2026-10-26` | `2026-10-26` |
-| `ORD_CRWS_T2_20261026` | `T2` | BUY | LIMIT | $2.27 | $2.27 | 198 | 198 | $-449.46 | `FILLED` | `2026-10-26` | `2026-11-16` |
-| `ORD_CRWS_T3_20261026` | `T3` | BUY | LIMIT | $2.12 | $0.00 | 213 | 0 | $0.00 | `PENDING` | `2026-10-26` | `-` |
+| `ORD_INTU_T1_20261213` | `T1` | BUY | MARKET | $277.73 | $0.00 | 4 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_INTU_T2_20261213` | `T2` | BUY | LIMIT | $245.04 | $0.00 | 4 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_INTU_T3_20261213` | `T3` | BUY | LIMIT | $212.35 | $0.00 | 5 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
-### `IZEA` — IZEA Worldwide, Inc. (`TIER_2_NET_NET`)
-- **Entry Date:** `2026-10-26` | **Holding Duration:** `47 trading days`
-- **Capital Sized:** `$1,000.00` | **Deployed:** `$329.46` | **Current NAV Value:** `$383.98`
-- **Cost Basis:** `$2.25` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$1.69`
-- **Exit Discipline:** Target 1 `$2.57` (Trim 50%) | Target 2 `$3.08` (Cleanout 100%) | Hard Stop `$2.25`
-- **Current Status:** `PARTIALLY_TRIMMED` | **Realized P&L:** `$46.40`
+### `DFIN` — Donnelley Financial Solutions, Inc. (`TIER_3_TURNAROUND`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$61.51` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$46.13`
+- **Exit Discipline:** Target 1 `$83.04` (Trim 50%) | Target 2 `$107.95` (Cleanout 100%) | Hard Stop `$49.21`
+- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
 
 | Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
 | :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
-| `ORD_IZEA_T1_20261026` | `T1` | BUY | MARKET | $2.35 | $2.31 | 141 | 141 | $-325.71 | `FILLED` | `2026-10-26` | `2026-10-26` |
-| `ORD_IZEA_T2_20261026` | `T2` | BUY | LIMIT | $2.21 | $2.20 | 150 | 150 | $-330.00 | `FILLED` | `2026-10-26` | `2026-11-06` |
-| `ORD_IZEA_T3_20261026` | `T3` | BUY | LIMIT | $2.06 | $0.00 | 161 | 0 | $0.00 | `PENDING` | `2026-10-26` | `-` |
-| `ORD_IZEA_EXIT_T1_20261127` | `EXIT_T1` | SELL | LIMIT | $2.57 | $2.57 | 145 | 145 | $372.65 | `FILLED` | `2026-11-27` | `2026-11-27` |
+| `ORD_DFIN_T1_20261213` | `T1` | BUY | MARKET | $61.51 | $0.00 | 15 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_DFIN_T2_20261213` | `T2` | BUY | LIMIT | $57.82 | $0.00 | 16 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_DFIN_T3_20261213` | `T3` | BUY | LIMIT | $53.82 | $0.00 | 17 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+
+---
+
+### `CRUS` — CIRRUS LOGIC, INC. (`TIER_3_TURNAROUND`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$106.61` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$79.96`
+- **Exit Discipline:** Target 1 `$143.92` (Trim 50%) | Target 2 `$187.10` (Cleanout 100%) | Hard Stop `$85.29`
+- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
+
+| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
+| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
+| `ORD_CRUS_T1_20261213` | `T1` | BUY | MARKET | $106.61 | $0.00 | 8 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_CRUS_T2_20261213` | `T2` | BUY | LIMIT | $98.22 | $0.00 | 9 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_CRUS_T3_20261213` | `T3` | BUY | LIMIT | $89.83 | $0.00 | 10 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+
+---
+
+### `STRT` — STRATTEC SECURITY CORP (`TIER_DEEP_VALUE_CASH_COW`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$3,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$58.87` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$44.15`
+- **Exit Discipline:** Target 1 `$73.59` (Trim 50%) | Target 2 `$88.30` (Cleanout 100%) | Hard Stop `$50.04`
+- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
+
+| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
+| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
+| `ORD_STRT_T1_20261213` | `T1` | BUY | MARKET | $58.87 | $0.00 | 19 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_STRT_T2_20261213` | `T2` | BUY | LIMIT | $54.68 | $0.00 | 21 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_STRT_T3_20261213` | `T3` | BUY | LIMIT | $50.48 | $0.00 | 23 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+
+---
+
+### `UEIC` — UNIVERSAL ELECTRONICS INC (`TIER_DEEP_VALUE_CASH_COW`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$3,500.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$4.54` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$3.41`
+- **Exit Discipline:** Target 1 `$5.67` (Trim 50%) | Target 2 `$6.81` (Cleanout 100%) | Hard Stop `$3.86`
+- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
+
+| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
+| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
+| `ORD_UEIC_T1_20261213` | `T1` | BUY | MARKET | $4.54 | $0.00 | 256 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_UEIC_T2_20261213` | `T2` | BUY | LIMIT | $3.86 | $0.00 | 302 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_UEIC_T3_20261213` | `T3` | BUY | LIMIT | $3.18 | $0.00 | 366 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+
+---
+
+### `EGAN` — EGAIN Corp (`TIER_3_TURNAROUND`)
+- **Entry Date:** `2026-12-13` | **Holding Duration:** `0 trading days`
+- **Capital Sized:** `$2,800.00` | **Deployed:** `$0.00` | **Current NAV Value:** `$0.00`
+- **Cost Basis:** `$4.94` (VWAP) | **Catastrophic Stop (-25% VWAP):** `$3.71`
+- **Exit Discipline:** Target 1 `$6.67` (Trim 50%) | Target 2 `$8.67` (Cleanout 100%) | Hard Stop `$3.95`
+- **Current Status:** `ACTIVE` | **Realized P&L:** `$0.00`
+
+| Order ID | Tranche | Side | Type | Target Px | Fill Px | Target Sh | Filled Sh | Cash Impact | Status | Placed | Filled |
+| :--- | :---: | :---: | :---: | ---: | ---: | ---: | ---: | ---: | :---: | :---: | :---: |
+| `ORD_EGAN_T1_20261213` | `T1` | BUY | MARKET | $4.94 | $0.00 | 188 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_EGAN_T2_20261213` | `T2` | BUY | LIMIT | $4.33 | $0.00 | 215 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
+| `ORD_EGAN_T3_20261213` | `T3` | BUY | LIMIT | $3.72 | $0.00 | 250 | 0 | $0.00 | `PENDING` | `2026-12-13` | `-` |
 
 ---
 
@@ -396,54 +251,49 @@
 
 | Ticker | Tranche | Type | Target Price | Target Shares | Estimated Cost | Placed Date | Order Objective |
 | :--- | :---: | :---: | ---: | ---: | ---: | :---: | :--- |
-| **`STRT`** | `T2` | `LIMIT` | **$56.84** | 32 sh | $1,818.88 | `2026-10-26` | Tranche 2 Retest Limit (-6.0%) |
-| **`STRT`** | `T3` | `LIMIT` | **$52.91** | 34 sh | $1,798.94 | `2026-10-26` | Tranche 3 Flush Limit (-12.5%) |
-| **`IZEA`** | `T3` | `LIMIT` | **$2.06** | 161 sh | $331.66 | `2026-10-26` | Tranche 3 Flush Limit (-12.5%) |
-| **`CRWS`** | `T3` | `LIMIT` | **$2.12** | 213 sh | $451.56 | `2026-10-26` | Tranche 3 Flush Limit (-12.5%) |
-| **`EXE`** | `T2` | `LIMIT` | **$76.40** | 14 sh | $1,069.60 | `2026-11-22` | Tranche 2 Retest Limit (-6.0%) |
-| **`EXE`** | `T3` | `LIMIT` | **$71.95** | 15 sh | $1,079.25 | `2026-11-22` | Tranche 3 Flush Limit (-12.5%) |
-| **`PYPL`** | `T2` | `LIMIT` | **$50.95** | 35 sh | $1,783.25 | `2026-11-22` | Tranche 2 Retest Limit (-6.0%) |
-| **`PYPL`** | `T3` | `LIMIT` | **$47.70** | 38 sh | $1,812.60 | `2026-11-22` | Tranche 3 Flush Limit (-12.5%) |
-| **`SND`** | `T3` | `LIMIT` | **$3.70** | 251 sh | $928.70 | `2026-11-22` | Tranche 3 Flush Limit (-12.5%) |
-| **`HOG`** | `T3` | `LIMIT` | **$28.53** | 31 sh | $884.43 | `2026-11-22` | Tranche 3 Flush Limit (-12.5%) |
-| **`LRN`** | `T2` | `LIMIT` | **$69.75** | 25 sh | $1,743.75 | `2026-11-22` | Tranche 2 Retest Limit (-6.0%) |
-| **`LRN`** | `T3` | `LIMIT` | **$64.93** | 27 sh | $1,753.11 | `2026-11-22` | Tranche 3 Flush Limit (-12.5%) |
-| **`DINO`** | `T2` | `LIMIT` | **$78.24** | 11 sh | $860.64 | `2026-11-22` | Tranche 2 Retest Limit (-6.0%) |
-| **`DINO`** | `T3` | `LIMIT` | **$67.47** | 13 sh | $877.11 | `2026-11-22` | Tranche 3 Flush Limit (-12.5%) |
-| **`ADBE`** | `T3` | `LIMIT` | **$192.60** | 9 sh | $1,733.40 | `2026-11-22` | Tranche 3 Flush Limit (-12.5%) |
-| **`CRMD`** | `T2` | `LIMIT` | **$4.76** | 196 sh | $932.96 | `2026-11-25` | Tranche 2 Retest Limit (-6.0%) |
-| **`CRMD`** | `T3` | `LIMIT` | **$3.92** | 237 sh | $929.04 | `2026-11-25` | Tranche 3 Flush Limit (-12.5%) |
-| **`INTU`** | `T2` | `LIMIT` | **$240.04** | 2 sh | $480.08 | `2026-11-30` | Tranche 2 Retest Limit (-6.0%) |
-| **`INTU`** | `T3` | `LIMIT` | **$207.21** | 3 sh | $621.63 | `2026-11-30` | Tranche 3 Flush Limit (-12.5%) |
-| **`STRA`** | `T2` | `LIMIT` | **$44.85** | 19 sh | $852.15 | `2026-12-01` | Tranche 2 Retest Limit (-6.0%) |
-| **`STRA`** | `T3` | `LIMIT` | **$38.90** | 23 sh | $894.70 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
-| **`TDC`** | `T3` | `LIMIT` | **$31.46** | 58 sh | $1,824.68 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
-| **`TBCH`** | `T3` | `LIMIT` | **$13.35** | 68 sh | $907.80 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
-| **`MPC`** | `T2` | `LIMIT` | **$334.85** | 1 sh | $334.85 | `2026-12-01` | Tranche 2 Retest Limit (-6.0%) |
-| **`MPC`** | `T3` | `LIMIT` | **$289.15** | 1 sh | $289.15 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
-| **`UPWK`** | `T2` | `LIMIT` | **$7.09** | 66 sh | $467.94 | `2026-12-01` | Tranche 2 Retest Limit (-6.0%) |
-| **`UPWK`** | `T3` | `LIMIT` | **$6.37** | 74 sh | $471.38 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
-| **`SPB`** | `T3` | `LIMIT` | **$69.41** | 5 sh | $347.05 | `2026-12-01` | Tranche 3 Flush Limit (-12.5%) |
-| **`SIG`** | `T2` | `LIMIT` | **$93.76** | 13 sh | $1,218.88 | `2026-12-09` | Tranche 2 Retest Limit (-6.0%) |
-| **`SIG`** | `T3` | `LIMIT` | **$83.71** | 15 sh | $1,255.65 | `2026-12-09` | Tranche 3 Flush Limit (-12.5%) |
-| **`CRTO`** | `T2` | `LIMIT` | **$20.73** | 33 sh | $684.09 | `2026-12-11` | Tranche 2 Retest Limit (-6.0%) |
-| **`CRTO`** | `T3` | `LIMIT` | **$18.86** | 36 sh | $678.96 | `2026-12-11` | Tranche 3 Flush Limit (-12.5%) |
-| **`PATK`** | `T2` | `LIMIT` | **$80.07** | 5 sh | $400.35 | `2026-12-11` | Tranche 2 Retest Limit (-6.0%) |
-| **`PATK`** | `T3` | `LIMIT` | **$74.53** | 6 sh | $447.18 | `2026-12-11` | Tranche 3 Flush Limit (-12.5%) |
+| **`LRN`** | `T1` | `MARKET` | **$80.45** | 22 sh | $1,769.90 | `2026-12-13` | Tranche 1 Market Entry |
+| **`LRN`** | `T2` | `LIMIT` | **$75.19** | 24 sh | $1,804.56 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`LRN`** | `T3` | `LIMIT` | **$69.92** | 26 sh | $1,817.92 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`SIG`** | `T1` | `MARKET` | **$102.90** | 17 sh | $1,749.30 | `2026-12-13` | Tranche 1 Market Entry |
+| **`SIG`** | `T2` | `LIMIT` | **$92.97** | 19 sh | $1,766.43 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`SIG`** | `T3` | `LIMIT` | **$83.03** | 22 sh | $1,826.66 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`M`** | `T1` | `MARKET` | **$18.41** | 63 sh | $1,159.83 | `2026-12-13` | Tranche 1 Market Entry |
+| **`M`** | `T2` | `LIMIT` | **$16.40** | 71 sh | $1,164.40 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`M`** | `T3` | `LIMIT` | **$14.39** | 81 sh | $1,165.59 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`DECK`** | `T1` | `MARKET` | **$74.64** | 12 sh | $895.68 | `2026-12-13` | Tranche 1 Market Entry |
+| **`DECK`** | `T2` | `LIMIT` | **$68.15** | 13 sh | $885.95 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`DECK`** | `T3` | `LIMIT` | **$61.65** | 15 sh | $924.75 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`ADBE`** | `T1` | `MARKET` | **$207.03** | 8 sh | $1,656.24 | `2026-12-13` | Tranche 1 Market Entry |
+| **`ADBE`** | `T2` | `LIMIT` | **$185.23** | 9 sh | $1,667.07 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`ADBE`** | `T3` | `LIMIT` | **$163.43** | 11 sh | $1,797.73 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`PYPL`** | `T1` | `MARKET` | **$55.33** | 33 sh | $1,825.89 | `2026-12-13` | Tranche 1 Market Entry |
+| **`PYPL`** | `T2` | `LIMIT` | **$51.95** | 35 sh | $1,818.25 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`PYPL`** | `T3` | `LIMIT` | **$48.58** | 37 sh | $1,797.46 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`INTU`** | `T1` | `MARKET` | **$277.73** | 4 sh | $1,110.92 | `2026-12-13` | Tranche 1 Market Entry |
+| **`INTU`** | `T2` | `LIMIT` | **$245.04** | 4 sh | $980.16 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`INTU`** | `T3` | `LIMIT` | **$212.35** | 5 sh | $1,061.75 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`DFIN`** | `T1` | `MARKET` | **$61.51** | 15 sh | $922.65 | `2026-12-13` | Tranche 1 Market Entry |
+| **`DFIN`** | `T2` | `LIMIT` | **$57.82** | 16 sh | $925.12 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`DFIN`** | `T3` | `LIMIT` | **$53.82** | 17 sh | $914.94 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`CRUS`** | `T1` | `MARKET` | **$106.61** | 8 sh | $852.88 | `2026-12-13` | Tranche 1 Market Entry |
+| **`CRUS`** | `T2` | `LIMIT` | **$98.22** | 9 sh | $883.98 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`CRUS`** | `T3` | `LIMIT` | **$89.83** | 10 sh | $898.30 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`STRT`** | `T1` | `MARKET` | **$58.87** | 19 sh | $1,118.53 | `2026-12-13` | Tranche 1 Market Entry |
+| **`STRT`** | `T2` | `LIMIT` | **$54.68** | 21 sh | $1,148.28 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`STRT`** | `T3` | `LIMIT` | **$50.48** | 23 sh | $1,161.04 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`UEIC`** | `T1` | `MARKET` | **$4.54** | 256 sh | $1,162.24 | `2026-12-13` | Tranche 1 Market Entry |
+| **`UEIC`** | `T2` | `LIMIT` | **$3.86** | 302 sh | $1,165.72 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`UEIC`** | `T3` | `LIMIT` | **$3.18** | 366 sh | $1,163.88 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
+| **`EGAN`** | `T1` | `MARKET` | **$4.94** | 188 sh | $928.72 | `2026-12-13` | Tranche 1 Market Entry |
+| **`EGAN`** | `T2` | `LIMIT` | **$4.33** | 215 sh | $930.95 | `2026-12-13` | Tranche 2 Retest Limit (-6.0%) |
+| **`EGAN`** | `T3` | `LIMIT` | **$3.72** | 250 sh | $930.00 | `2026-12-13` | Tranche 3 Flush Limit (-12.5%) |
 
 </details>
 
 <details markdown="1">
 <summary>🏆 <b>Click to Expand Closed Lifecycle History (Target Hits & Liquidations)</b></summary>
 
-| Ticker | Archetype | Entry Date | Closed Date | Days Held | Exit Price | Exit Reason | Realized P&L ($) |
-| :--- | :--- | :---: | :---: | :---: | ---: | :---: | ---: |
-| **`DLTH`** | `QUARANTINED` | `2026-10-26` | `2026-12-11` | **47d** | $2.95 | `CATASTROPHIC_STOP` | **$-87.15** |
-| **`LOVE`** | `TIER_3_TURNAROUND` | `2026-10-26` | `2026-12-10` | **46d** | $7.65 | `CATASTROPHIC_STOP` | **$-1,234.37** |
-| **`ZUMZ`** | `TIER_1_COMPOUNDER` | `2026-10-26` | `2026-12-08` | **44d** | $11.52 | `HARD_STOP` | **$-791.74** |
-| **`SNDK`** | `TIER_DEEP_VALUE_CASH_COW` | `2026-12-01` | `2026-12-07` | **7d** | $89.56 | `HARD_STOP` | **+$14.70** |
-| **`UEIC`** | `TIER_2_NET_NET` | `2026-10-26` | `2026-11-24` | **30d** | $5.17 | `HARD_STOP` | **+$32.96** |
-| **`NRDS`** | `TIER_1_COMPOUNDER` | `2026-10-26` | `2026-11-06` | **12d** | $7.95 | `HARD_STOP` | **$-1,043.38** |
+Zero closed positions recorded to date. All active positions remain in-flight under trailing rules.
 
 </details>
 
@@ -452,12 +302,12 @@
 
 | Portfolio Sleeve | Target Budget Cap | Current Allocated | Remaining Headroom | Sleeve Status |
 | :--- | ---: | ---: | ---: | :---: |
-| **Tier 1: COMPOUNDER** | $65,000.00 | $31,641.44 (48.7%) | $33,358.56 | 🟢 UNCONSTRAINED |
-| **Tier 3: TURNAROUND** | $20,000.00 | $18,210.09 (91.1%) | $1,789.91 | 🟡 TIGHT |
-| **Cash Cow / Deep Value** | $15,000.00 | $13,925.05 (92.8%) | $1,074.95 | 🟡 TIGHT |
-| **Tier 2: NET_NET** | $5,000.00 | $1,000.00 (20.0%) | $4,000.00 | 🟢 UNCONSTRAINED |
+| **Tier 1: COMPOUNDER** | $65,000.00 | $22,000.00 (33.8%) | $43,000.00 | 🟢 UNCONSTRAINED |
+| **Tier 3: TURNAROUND** | $20,000.00 | $11,200.00 (56.0%) | $8,800.00 | 🟢 UNCONSTRAINED |
+| **Cash Cow / Deep Value** | $15,000.00 | $14,000.00 (93.3%) | $1,000.00 | 🟡 TIGHT |
+| **Tier 2: NET_NET** | $5,000.00 | $0.00 (0.0%) | $5,000.00 | 🟢 UNCONSTRAINED |
 | **Quarantined (Defensive Cap)** | $1,000.00 | $0.00 (0.0%) | $1,000.00 | 🟡 TIGHT |
-| **Treasury Dry Powder Floor** | $10,000.00 Min (10% NAV) | $69,163.14 (71.9%) | $59,163.14 | 🟢 HEALTHY (71.9%) |
+| **Treasury Dry Powder Floor** | $10,000.00 Min (10% NAV) | $100,000.00 (100.0%) | $90,000.00 | 🟢 HEALTHY (100.0%) |
 
 </details>
 
@@ -466,7 +316,7 @@
 
 ### 1. Double-Entry Accounting & SEC Rule 15c6-1 ($T+1$) Settlement
 - **Stateful SQLite Ledger:** Portfolio state is tracked in `data_lake/portfolio_tracker.sqlite` with strict double-entry ledger debit/credit balances across cash, equities, and brokerage interest.
-- **Dynamic 3.58% Cash Sweep Yield:** Settled dry powder accrues daily brokerage sweep interest at **3.58% APY** (**+$6.61/day** on **$67,442** settled reserves as of `2026-10-27`). Proceeds from trimmed or closed equity positions settle for 1 trading session under SEC $T+1$ before earning sweep interest.
+- **Dynamic 3.58% Cash Sweep Yield:** Settled dry powder accrues daily brokerage sweep interest at **3.58% APY** (**+$9.81/day** on **$100,000** settled reserves as of `2026-10-27`). Proceeds from trimmed or closed equity positions settle for 1 trading session under SEC $T+1$ before earning sweep interest.
 
 ### 2. Microstructure Execution: 3-Tranche Limit Order Ladders
 - **Tranche 1 (33.3% Market Entry):** Established immediately upon passing Stage 2 forensic triage.
