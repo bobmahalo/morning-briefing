@@ -1,5 +1,5 @@
 # 🗄️ Open SEC XBRL Data Lake & Wide-Net Market Scanner
-**Generated:** 2026-12-12 16:08 UTC | **Coverage:** `5,349` Active `10-K`/`10-Q` Operating Companies (`68` Normalized Columns) | **Quotes:** `2026-12-12 15:32:18 UTC` (`Fresh`)
+**Generated:** 2026-12-13 23:29 UTC | **Coverage:** `5,349` Active `10-K`/`10-Q` Operating Companies (`68` Normalized Columns) | **Quotes:** `2026-12-13 21:03:12 UTC` (`Fresh`)
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -16,8 +16,8 @@ Instead of burning paid API tokens querying slow-moving quarterly balance sheets
 | :--- | :--- | :---: | :---: | :---: |
 | **Master Universe (All Scanned Filers)** | `5,349` rows × `68` cols | `CSV` | [📥 Download CSV](https://bobmahalo.github.io/morning-briefing/data/Master_Universe_All_Stocks.csv) | [`raw/.../Master_Universe_All_Stocks.csv`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/Master_Universe_All_Stocks.csv) |
 | **Master Universe SQLite Database** | `5,349` rows (`master_universe` table) | `SQLite3` | [📥 Download SQLite](https://bobmahalo.github.io/morning-briefing/data/master_universe.sqlite) | [`raw/.../master_universe.sqlite`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/master_universe.sqlite) |
-| **Non-Dilutive Operating Hunting Buckets** | `790` fresh operating rows (`>= 1` bucket, non-Fin/REIT) | `CSV` | [📥 Download CSV](https://bobmahalo.github.io/morning-briefing/data/Hunting_Buckets_Sub5_and_DeepValue.csv) | [`raw/.../Hunting_Buckets_Sub5_and_DeepValue.csv`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/Hunting_Buckets_Sub5_and_DeepValue.csv) |
-| **Stage 1 Forensic Convergence Shortlist** | `22` fresh operating multi-bucket survivors | `CSV` | [📥 Download CSV](https://bobmahalo.github.io/morning-briefing/data/Stage1_Convergence_Shortlist.csv) | [`raw/.../Stage1_Convergence_Shortlist.csv`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/Stage1_Convergence_Shortlist.csv) |
+| **Non-Dilutive Operating Hunting Buckets** | `787` fresh operating rows (`>= 1` bucket, non-Fin/REIT) | `CSV` | [📥 Download CSV](https://bobmahalo.github.io/morning-briefing/data/Hunting_Buckets_Sub5_and_DeepValue.csv) | [`raw/.../Hunting_Buckets_Sub5_and_DeepValue.csv`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/Hunting_Buckets_Sub5_and_DeepValue.csv) |
+| **Stage 1 Forensic Convergence Shortlist** | `24` fresh operating multi-bucket survivors | `CSV` | [📥 Download CSV](https://bobmahalo.github.io/morning-briefing/data/Stage1_Convergence_Shortlist.csv) | [`raw/.../Stage1_Convergence_Shortlist.csv`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/Stage1_Convergence_Shortlist.csv) |
 | **Financials & REITs Pinned Signals** | `245` fresh `SIC 6000–6799` buyback/insider signals | `CSV` | [📥 Download CSV](https://bobmahalo.github.io/morning-briefing/data/Financial_REIT_Signals.csv) | [`raw/.../Financial_REIT_Signals.csv`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/Financial_REIT_Signals.csv) |
 | **CPA XBRL Tag Fallback Dictionary** | Ranked `us-gaap` aliases & derived identities | `YAML` | [📥 View YAML](https://bobmahalo.github.io/morning-briefing/data/xbrl_aliases.yaml) | [`raw/.../xbrl_aliases.yaml`](https://raw.githubusercontent.com/bobmahalo/morning-briefing/main/data/xbrl_aliases.yaml) |
 
@@ -79,17 +79,17 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 ## 2. Wide-Net Market Scanner: Universe Health & 4 Hunting Buckets
 
 - **Total Operating `10-K`/`10-Q` Companies Scanned:** `5,349` (`4,862` non-dilutive operating filers + `487` quarantined by Step A Dilution Sieve)
-- **Companies with Live Exchange Price:** `4,329` (`1,168` trading at `<= $5.00/sh`)
-- **Stage 1 Multi-Bucket Forensic Survivors:** `22` companies passing all binary solvency, dilution, and F-Score gates
+- **Companies with Live Exchange Price:** `4,329` (`1,169` trading at `<= $5.00/sh`)
+- **Stage 1 Multi-Bucket Forensic Survivors:** `24` companies passing all binary solvency, dilution, and F-Score gates
 
 ### Summary of the 4 Hunting Buckets
 
 | Hunting Bucket | Total Qualifiers | Sub-$5.00 (`<= $5`) | `$5.01 - $20.00` | `> $20.00` |
 | :--- | ---: | ---: | ---: | ---: |
-| **1. Net Cash Floor / Graham NCAV (`Bucket_1_Net_Cash_Floor`)** | **152** | `87` | `54` | `11` |
+| **1. Net Cash Floor / Graham NCAV (`Bucket_1_Net_Cash_Floor`)** | **152** | `88` | `53` | `11` |
 | **2. High-FCF Deep Value Turnaround (`Bucket_2_High_FCF_Turnaround`)** | **121** | `31` | `40` | `50` |
-| **3. Cannibal Share Buybacks (`Bucket_3_Cannibal_Buybacks`)** | **302** | `9` | `46` | `247` |
-| **4. C-Suite / Cluster Insider Buying (`Bucket_4_Cluster_Insider_Buy`)** | **400** | `153` | `115` | `120` |
+| **3. Cannibal Share Buybacks (`Bucket_3_Cannibal_Buybacks`)** | **302** | `10` | `45` | `247` |
+| **4. C-Suite / Cluster Insider Buying (`Bucket_4_Cluster_Insider_Buy`)** | **393** | `153` | `111` | `117` |
 | **Supplemental: Deep Tangible Book Discount (`TBV >= 80%`, Ex-Bucket 1)** | **176** | `44` | `79` | `53` |
 
 ## Bucket 1: Net Cash Floor & Graham NCAV (`Bucket_1_Net_Cash_Floor`)
@@ -131,11 +131,11 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 | **AMWL** | American Well Corp | `$10.10` | $172.30M | `$10.48` | `$9.69` | `$9.20` | **-11.22%** | `5.21%` | `5/9` | `1_NET_CASH_FLOOR` |
 | **LGL** | LGL GROUP INC | `$6.67` | $84.17M | `$6.89` | `$6.86` | `$6.81` | **NR** | `128.02%` | `4/9` | `1_NET_CASH_FLOOR` |
 | **CABR** | Caring Brands, Inc. | `$0.65` | $7.48M | `$0.66` | `$0.68` | `$0.46` | **NR** | `-16.26%` | `NR/9` | `1_NET_CASH_FLOOR` |
-| [**KROS**](https://bobmahalo.github.io/Single-Stock-Scan/KROS.html) | Keros Therapeutics, Inc. | `$12.24` | $240.20M | `$12.45` | `$13.22` | `$14.22` | **-20.10%** | `-35.59%` | `6/9` | `1_NET_CASH_FLOOR` |
+| [**KROS**](https://bobmahalo.github.io/Single-Stock-Scan/KROS.html) | Keros Therapeutics, Inc. | `$12.28` | $240.99M | `$12.45` | `$13.22` | `$14.22` | **-20.03%** | `-35.59%` | `6/9` | `1_NET_CASH_FLOOR` |
 | **QNT** | Quantinuum Inc. | `$51.71` | $1,903.38M | `$51.73` | `$49.68` | `$-8.62` | **NR** | `NR` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
 | **AVTX** | Avalo Therapeutics, Inc. | `$6.95` | $401.87M | `$6.79` | `$6.15` | `$7.37` | **NR** | `218.87%` | `2/9` | `1_NET_CASH_FLOOR` |
-| **QTTB** | Q32 Bio Inc. | `$10.26` | $307.02M | `$9.51` | `$9.41` | `$9.61` | **NR** | `143.20%` | `3/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
-| **CLIR** | ClearSign Technologies Corp | `$1.64` | $11.16M | `$1.49` | `$1.41` | `NR` | **NR** | `-87.22%` | `NR/9` | `1_NET_CASH_FLOOR` |
+| [**KULR**](https://bobmahalo.github.io/Single-Stock-Scan/KULR.html) | KULR Technology Group, Inc. | `$1.19` | $55.07M | `$1.12` | `$1.34` | `$1.68` | **NR** | `1.33%` | `2/9` | `1_NET_CASH_FLOOR` |
+| **QTTB** | Q32 Bio Inc. | `$10.26` | $307.02M | `$9.51` | `$9.41` | `$9.61` | **NR** | `143.20%` | `3/9` | `1_NET_CASH_FLOOR` |
 
 ## Bucket 2: High-FCF Deep Value Turnarounds (`Bucket_2_High_FCF_Turnaround`)
 
@@ -151,8 +151,8 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 | **KODK** | EASTMAN KODAK CO | `$8.10` | $789.75M | `$2.02` | `$-0.18` | `$6.41` | **58.88%** | `20.97%` | `6/9` | `2_HIGH_FCF_TURNAROUND` |
 | **ZEO** | Zeo Energy Corp. | `$0.22` | $1.19M | `$0.41` | `$1.65` | `$-0.98` | **58.17%** | `NR` | `4/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND` |
 | [**CRWS**](https://bobmahalo.github.io/Single-Stock-Scan/CRWS.html) | CROWN CRAFTS INC | `$2.25` | $24.46M | `$-1.25` | `$2.00` | `$3.26` | **57.36%** | `1.58%` | `NR/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND` |
+| [**DXC**](https://bobmahalo.github.io/Single-Stock-Scan/DXC.html) | DXC Technology Co | `$14.58` | $2,266.76M | `$-13.47` | `$-25.16` | `$16.27` | **45.44%** | `-10.72%` | `6/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **COLL** | COLLEGIUM PHARMACEUTICAL, IN | `$24.07` | $747.99M | `$-5.16` | `$-38.22` | `$-33.21` | **44.96%** | `-1.69%` | `5/9` | `2_HIGH_FCF_TURNAROUND` |
-| [**DXC**](https://bobmahalo.github.io/Single-Stock-Scan/DXC.html) | DXC Technology Co | `$15.76` | $2,450.22M | `$-13.47` | `$-25.16` | `$16.27` | **42.04%** | `-10.72%` | `6/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **SENEA** | Seneca Foods Corp | `$34.92` | $238.75M | `$-4.54` | `$46.62` | `$117.32` | **38.17%** | `-1.61%` | `NR/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND` |
 | [**UFI**](https://bobmahalo.github.io/Single-Stock-Scan/UFI.html) | UNIFI INC | `$5.22` | $97.03M | `$-3.81` | `$3.31` | `NR` | **36.03%** | `1.24%` | `6/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND` |
 | **PBF** | PBF Energy Inc. | `$59.55` | $7,309.53M | `$-1.12` | `$-8.95` | `$64.81` | **35.91%** | `4.07%` | `3/9` | `2_HIGH_FCF_TURNAROUND` |
@@ -165,9 +165,9 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 | **VSNT** | Versant Media Group, Inc. | `$37.72` | $5,224.96M | `$-13.53` | `$-14.55` | `$-0.65` | **31.39%** | `-3.91%` | `4/9` | `2_HIGH_FCF_TURNAROUND` |
 | **MYPS** | PLAYSTUDIOS, Inc. | `$5.38` | $64.80M | `$7.59` | `$6.29` | `$8.07` | **31.29%** | `-4.18%` | `5/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **JVA** | COFFEE HOLDING CO INC | `$4.72` | $26.94M | `$-0.21` | `$4.29` | `$5.43` | **29.61%** | `0.00%` | `2/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND` |
-| [**NRDS**](https://bobmahalo.github.io/Single-Stock-Scan/NRDS.html) | NERDWALLET, INC. | `$7.64` | $494.63M | `$1.03` | `$2.01` | `$3.11` | **29.52%** | `-15.86%` | `NR/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | [**M**](https://bobmahalo.github.io/Single-Stock-Scan/M.html) | Macy's, Inc. | `$18.41` | $4,770.84M | `$-16.73` | `$-16.93` | `$13.76` | **29.51%** | `-2.53%` | `7/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **MBLY** | Mobileye Global Inc. | `$4.28` | $1,080.29M | `$5.09` | `$5.76` | `$9.19` | **29.34%** | `16.85%` | `5/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND | 4_CLUSTER_INSIDER_BUY` |
+| [**NRDS**](https://bobmahalo.github.io/Single-Stock-Scan/NRDS.html) | NERDWALLET, INC. | `$7.70` | $498.19M | `$1.03` | `$2.01` | `$3.11` | **29.31%** | `-15.86%` | `8/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **DSP** | Viant Technology Inc. | `$11.26` | $238.97M | `$7.64` | `$7.99` | `$3.88` | **28.15%** | `10.66%` | `7/9` | `1_NET_CASH_FLOOR | 2_HIGH_FCF_TURNAROUND` |
 | **HBB** | Hamilton Beach Brands Holdin | `$28.82` | $387.80M | `$2.04` | `$10.43` | `$15.88` | **27.64%** | `-0.38%` | `4/9` | `2_HIGH_FCF_TURNAROUND` |
 | **PMTS** | CPI Card Group Inc. | `$26.09` | $303.49M | `$-21.98` | `$-17.96` | `$-6.75` | **26.80%** | `2.15%` | `4/9` | `2_HIGH_FCF_TURNAROUND | 4_CLUSTER_INSIDER_BUY` |
@@ -195,7 +195,7 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 | **PRKS** | United Parks & Resorts Inc. | `$37.08` | $1,684.81M | `$-52.10` | `$-64.88` | `$-13.19` | **8.92%** | `-16.71%` | `6/9` | `3_CANNIBAL_BUYBACKS` |
 | **ZD** | ZIFF DAVIS, INC. | `$50.09` | $1,658.09M | `$15.54` | `$8.40` | `$18.25` | **6.54%** | `-16.21%` | `7/9` | `3_CANNIBAL_BUYBACKS` |
 | **PINS** | PINTEREST, INC. | `$20.39` | $11,880.27M | `$-2.69` | `$1.18` | `$4.37` | **10.62%** | `-16.11%` | `6/9` | `3_CANNIBAL_BUYBACKS` |
-| [**NRDS**](https://bobmahalo.github.io/Single-Stock-Scan/NRDS.html) | NERDWALLET, INC. | `$7.64` | $494.63M | `$1.03` | `$2.01` | `$3.11` | **29.52%** | `-15.86%` | `NR/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
+| [**NRDS**](https://bobmahalo.github.io/Single-Stock-Scan/NRDS.html) | NERDWALLET, INC. | `$7.70` | $498.19M | `$1.03` | `$2.01` | `$3.11` | **29.31%** | `-15.86%` | `8/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **BFAM** | BRIGHT HORIZONS FAMILY SOLUT | `$45.61` | $2,186.13M | `$-41.52` | `$-50.00` | `$-22.54` | **11.59%** | `-15.25%` | `8/9` | `3_CANNIBAL_BUYBACKS` |
 | **DBX** | DROPBOX, INC. | `$37.06` | $8,342.21M | `$-14.49` | `$-16.59` | `$-11.89` | **10.97%** | `-15.09%` | `6/9` | `3_CANNIBAL_BUYBACKS` |
 | **CRM** | Salesforce, Inc. | `$169.41` | $134,850.36M | `$-44.07` | `$-64.87` | `$-36.35` | **10.71%** | `-15.05%` | `7/9` | `3_CANNIBAL_BUYBACKS` |
@@ -222,7 +222,7 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 | [**PYPL**](https://bobmahalo.github.io/Single-Stock-Scan/PYPL.html) | PayPal Holdings, Inc. | `$55.33` | $45,960.32M | `$-4.77` | `$-1.91` | `$10.25` | **13.71%** | `-11.22%` | `8/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **UTMD** | UTAH MEDICAL PRODUCTS INC | `$69.86` | $199.07M | `$29.74` | `$33.48` | `$37.00` | **5.46%** | `-11.05%` | `NR/9` | `3_CANNIBAL_BUYBACKS` |
 | **DVA** | DAVITA INC. | `$160.43` | $10,091.05M | `$-205.04` | `$-200.57` | `$-132.91` | **12.82%** | `-10.91%` | `6/9` | `3_CANNIBAL_BUYBACKS` |
-| [**DXC**](https://bobmahalo.github.io/Single-Stock-Scan/DXC.html) | DXC Technology Co | `$15.76` | $2,450.22M | `$-13.47` | `$-25.16` | `$16.27` | **42.04%** | `-10.72%` | `6/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
+| [**DXC**](https://bobmahalo.github.io/Single-Stock-Scan/DXC.html) | DXC Technology Co | `$14.58` | $2,266.76M | `$-13.47` | `$-25.16` | `$16.27` | **45.44%** | `-10.72%` | `6/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
 | **GDDY** | GoDaddy Inc. | `$99.51` | $12,068.05M | `NR` | `NR` | `$-38.78` | **14.45%** | `-10.26%` | `5/9` | `3_CANNIBAL_BUYBACKS` |
 | **CVEO** | Civeo Corp | `$33.15` | $342.67M | `$-19.77` | `$-16.46` | `$6.95` | **8.62%** | `-10.23%` | `6/9` | `3_CANNIBAL_BUYBACKS` |
 | **DHX** | DHI GROUP, INC. | `$3.87` | $164.38M | `$-0.83` | `$-1.66` | `$-1.08` | **13.54%** | `-9.93%` | `4/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS` |
@@ -234,43 +234,43 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 | **PBLS** | Parabilis Medicines, Inc. | `$34.40` | $4,251.60M | `$3.89` | `$6.09` | `$8.13` | **NR** | `6,021.17%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **MAIR** | Madison Air Solutions Corp | `$24.95` | $13,228.15M | `$-1.03` | `$-1.88` | `$-0.85` | **NR** | `NR` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **BRVE** | Braveheart Bio, Inc. | `$27.96` | $2,512.78M | `$1.34` | `$3.81` | `$5.54` | **NR** | `1,765.60%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
-| [**GME**](https://bobmahalo.github.io/Single-Stock-Scan/GME.html) | GameStop Corp. | `$25.22` | $12,733.20M | `$4.34` | `$4.13` | `$15.14` | **5.82%** | `12.70%` | `6/9` | `4_CLUSTER_INSIDER_BUY` |
-| **SMMT** | Summit Therapeutics Inc. | `$24.77` | $19,810.15M | `$0.76` | `$0.67` | `$0.70` | **-2.66%** | `7.43%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
-| **ROL** | ROLLINS INC | `$36.45` | $17,422.36M | `$-2.08` | `$-2.84` | `$-1.39` | **3.86%** | `-1.36%` | `5/9` | `4_CLUSTER_INSIDER_BUY` |
-| **KARD** | Kardigan, Inc. | `$12.86` | $1,203.66M | `$0.71` | `$4.36` | `$5.83` | **NR** | `643.69%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
-| **ADRX** | ADARx Pharmaceuticals, Inc. | `$15.03` | $1,671.24M | `$8.04` | `$5.07` | `$5.17` | **NR** | `NR` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
+| [**GME**](https://bobmahalo.github.io/Single-Stock-Scan/GME.html) | GameStop Corp. | `$25.23` | $12,738.25M | `$4.34` | `$4.13` | `$15.14` | **5.81%** | `12.70%` | `6/9` | `4_CLUSTER_INSIDER_BUY` |
 | **DPC** | DPC Holdings PLC | `$32.42` | $4,843.32M | `$1.17` | `$1.93` | `$4.42` | **NR** | `32.56%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
+| **KARD** | Kardigan, Inc. | `$12.86` | $1,203.66M | `$0.71` | `$4.36` | `$5.83` | **NR** | `643.69%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **SCTX** | Scribe Therapeutics, Inc. | `$11.52` | $218.16M | `$8.81` | `$6.13` | `$6.61` | **NR** | `496.86%` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
-| **ASPE** | Aspen Neuroscience, Inc. | `$14.75` | $436.38M | `$0.16` | `$1.10` | `$-9.21` | **NR** | `NR` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
-| **LFTO** | Liftoff Mobile, Inc. | `$26.00` | $4,405.55M | `$-6.03` | `$-7.45` | `$-6.47` | **NR** | `25.65%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
-| **BBTX** | Bambusa Therapeutics, Inc. | `$17.48` | $908.52M | `$0.81` | `$0.90` | `$-1.64` | **NR** | `NR` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **LILA** | Liberty Latin America Ltd. | `$10.14` | $1,974.26M | `$-43.57` | `$-46.82` | `$-13.43` | **NR** | `-6.26%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **COHR** | COHERENT CORP. | `$239.13` | $47,098.73M | `$-13.17` | `$-3.36` | `$34.94` | **-3.89%** | `25.33%` | `6/9` | `4_CLUSTER_INSIDER_BUY` |
-| **ATTO** | Attovia Therapeutics, Inc. | `$15.01` | $686.15M | `$2.44` | `$8.54` | `$8.70` | **NR** | `654.04%` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
-| **LYEL** | Lyell Immunopharma, Inc. | `$15.30` | $376.16M | `$1.94` | `$4.27` | `$7.84` | **-37.21%** | `15.87%` | `2/9` | `4_CLUSTER_INSIDER_BUY` |
+| **ASPE** | Aspen Neuroscience, Inc. | `$14.75` | $436.38M | `$0.16` | `$1.10` | `$-9.21` | **NR** | `NR` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
+| **BBTX** | Bambusa Therapeutics, Inc. | `$17.48` | $908.52M | `$0.81` | `$0.90` | `$-1.64` | **NR** | `NR` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
+| **SMMT** | Summit Therapeutics Inc. | `$24.77` | $19,810.15M | `$0.76` | `$0.67` | `$0.70` | **-2.66%** | `7.43%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | [**LRN**](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) | Stride, Inc. | `$80.45` | $3,382.83M | `$2.83` | `$21.29` | `$33.67` | **14.91%** | `-4.13%` | `7/9` | `2_HIGH_FCF_TURNAROUND | 3_CANNIBAL_BUYBACKS | 4_CLUSTER_INSIDER_BUY` |
-| **ETRA** | Electra Therapeutics, Inc. | `$8.70` | $546.94M | `$4.05` | `$6.19` | `$6.25` | **NR** | `NR` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
 | **FUN** | Six Flags Entertainment Corp | `$10.39` | $1,063.00M | `$-47.73` | `$-60.39` | `$-22.78` | **NR** | `0.82%` | `4/9` | `4_CLUSTER_INSIDER_BUY` |
 | **AVO** | Mission Produce, Inc. | `$10.94` | $959.20M | `$-5.05` | `$-4.62` | `$5.65` | **-0.24%** | `24.16%` | `8/9` | `4_CLUSTER_INSIDER_BUY` |
+| **ADRX** | ADARx Pharmaceuticals, Inc. | `$15.03` | $1,671.24M | `$8.04` | `$5.07` | `$5.17` | **NR** | `NR` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
+| **ATTO** | Attovia Therapeutics, Inc. | `$15.01` | $686.15M | `$2.44` | `$8.54` | `$8.70` | **NR** | `654.04%` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
 | **AVR** | Anteris Technologies Global  | `$5.71` | $556.20M | `$2.06` | `$2.07` | `$2.33` | **-16.81%** | `136.65%` | `3/9` | `4_CLUSTER_INSIDER_BUY` |
 | **ET** | Energy Transfer LP | `NR` | NR | `$-20.26` | `$-19.03` | `NR` | **NR** | `0.32%` | `5/9` | `4_CLUSTER_INSIDER_BUY` |
-| [**ALMS**](https://bobmahalo.github.io/Single-Stock-Scan/ALMS.html) | ALUMIS INC. | `$3.29` | $426.02M | `$0.17` | `$2.57` | `$2.93` | **-75.33%** | `24.19%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **UTI** | UNIVERSAL TECHNICAL INSTITUT | `$21.17` | $1,166.44M | `$-2.74` | `$-5.56` | `$5.61` | **-1.05%** | `1.23%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
-| **QTTB** | Q32 Bio Inc. | `$10.26` | $307.02M | `$9.51` | `$9.41` | `$9.61` | **NR** | `143.20%` | `3/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
 | **CGON** | CG Oncology, Inc. | `$80.25` | $7,167.84M | `$0.21` | `$10.66` | `$10.98` | **-2.64%** | `10.73%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **SUJA** | SUJA LIFE, INC. | `$5.55` | $132.15M | `NR` | `NR` | `NR` | **NR** | `NR` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **MSM** | MSC INDUSTRIAL DIRECT CO INC | `$113.72` | $6,352.48M | `$-8.29` | `$4.23` | `$11.31` | **3.54%** | `0.12%` | `8/9` | `4_CLUSTER_INSIDER_BUY` |
-| **BLSM** | BlossomHill Therapeutics, In | `$10.75` | $341.69M | `$7.08` | `NR` | `$6.64` | **NR** | `NR` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
+| [**ALMS**](https://bobmahalo.github.io/Single-Stock-Scan/ALMS.html) | ALUMIS INC. | `$4.19` | $541.74M | `$0.17` | `$2.57` | `$2.93` | **-59.24%** | `24.19%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **QNT** | Quantinuum Inc. | `$51.71` | $1,903.38M | `$51.73` | `$49.68` | `$-8.62` | **NR** | `NR` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
 | **RAPP** | Rapport Therapeutics, Inc. | `$22.66` | $1,343.57M | `$6.51` | `$6.41` | `$6.60` | **-9.02%** | `24.38%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **NTSK** | Netskope Inc | `$34.44` | $14,171.83M | `$0.52` | `$-0.64` | `$0.00` | **-0.39%** | `68.19%` | `6/9` | `4_CLUSTER_INSIDER_BUY` |
 | **CV** | CapsoVision, Inc | `$6.15` | $329.70M | `NR` | `NR` | `$0.49` | **-8.88%** | `14.44%` | `3/9` | `4_CLUSTER_INSIDER_BUY` |
 | **UBER** | Uber Technologies, Inc | `$60.54` | $123,616.51M | `$-4.01` | `$-11.87` | `$7.69` | **8.43%** | `-1.73%` | `5/9` | `4_CLUSTER_INSIDER_BUY` |
+| **BLSM** | BlossomHill Therapeutics, In | `$10.75` | $341.69M | `$7.08` | `NR` | `$6.64` | **NR** | `NR` | `NR/9` | `1_NET_CASH_FLOOR | 4_CLUSTER_INSIDER_BUY` |
 | **FBIN** | Fortune Brands Innovations,  | `$46.59` | $5,519.78M | `$-19.94` | `$-15.91` | `NR` | **10.05%** | `-1.38%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **AMR** | Alpha Metallurgical Resource | `$129.62` | $1,641.32M | `$25.13` | `$7.16` | `$114.49` | **NR** | `-1.52%` | `4/9` | `4_CLUSTER_INSIDER_BUY` |
 | **PMTS** | CPI Card Group Inc. | `$26.09` | $303.49M | `$-21.98` | `$-17.96` | `$-6.75` | **26.80%** | `2.15%` | `4/9` | `2_HIGH_FCF_TURNAROUND | 4_CLUSTER_INSIDER_BUY` |
 | **TUSK** | MAMMOTH ENERGY SERVICES, INC | `$3.19` | $153.29M | `$0.19` | `$0.62` | `$5.43` | **-93.19%** | `-0.14%` | `4/9` | `4_CLUSTER_INSIDER_BUY` |
 | **ANGX** | Angel Studios, Inc. | `$4.38` | $830.29M | `$-0.18` | `$-0.90` | `NR` | **NR** | `20.76%` | `4/9` | `4_CLUSTER_INSIDER_BUY` |
+| **VANI** | Vivani Medical, Inc. | `$1.45` | $130.79M | `$-0.03` | `$-0.07` | `$0.15` | **-19.66%** | `23.65%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
+| **CTEV** | Claritev Corp | `$22.80` | $389.31M | `$-276.41` | `$-280.77` | `$-256.48` | **-7.14%** | `3.32%` | `5/9` | `4_CLUSTER_INSIDER_BUY` |
+| **CDNL** | Cardinal Infrastructure Grou | `$5.40` | $111.22M | `NR` | `NR` | `$1.53` | **-10.59%** | `NR` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
+| **BSX** | BOSTON SCIENTIFIC CORP | `$42.72` | $61,921.50M | `$-8.20` | `$-7.88` | `$0.02` | **5.38%** | `-2.22%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
+| **GLOO** | Gloo Holdings, Inc. | `$1.99` | $181.26M | `$-0.25` | `$-0.46` | `$-0.14` | **-35.40%** | `1,002.53%` | `5/9` | `4_CLUSTER_INSIDER_BUY` |
 
 ## Deep Tangible Book Discount (`TBV >= 80%` of Price — `176` Non-Cash-Floor Qualifiers)
 
@@ -306,8 +306,8 @@ ORDER BY FCF_to_Price_Yield_Pct DESC;
 | **NC** | NACCO INDUSTRIES INC | `$29.05` | $219.26M | **203.13%** | `$-8.81` | `$-0.50` | `$59.00` | `NR` | `5/9` | `nan` |
 | **ASIX** | AdvanSix Inc. | `$12.70` | $343.01M | **201.57%** | `$-14.37` | `$-16.92` | `$25.60` | `1.13%` | `NR/9` | `nan` |
 | **NUS** | NU SKIN ENTERPRISES, INC. | `$5.22` | $254.10M | **199.27%** | `$-2.14` | `$-1.26` | `$10.40` | `-10.33%` | `7/9` | `nan` |
-| [**GCO**](https://bobmahalo.github.io/Single-Stock-Scan/GCO.html) | GENESCO INC | `$26.29` | $283.09M | **194.83%** | `$-60.27` | `$-30.88` | `$51.22` | `10.20%` | `7/9` | `3_CANNIBAL_BUYBACKS | 4_CLUSTER_INSIDER_BUY` |
 | **CLNE** | Clean Energy Fuels Corp. | `$1.30` | $286.64M | **192.20%** | `$-0.75` | `$-0.62` | `$2.50` | `15.63%` | `4/9` | `2_HIGH_FCF_TURNAROUND | 4_CLUSTER_INSIDER_BUY` |
+| [**GCO**](https://bobmahalo.github.io/Single-Stock-Scan/GCO.html) | GENESCO INC | `$26.70` | $287.50M | **191.84%** | `$-60.27` | `$-30.88` | `$51.22` | `10.05%` | `7/9` | `3_CANNIBAL_BUYBACKS | 4_CLUSTER_INSIDER_BUY` |
 | **AVXL** | ANAVEX LIFE SCIENCES CORP. | `$0.63` | $58.73M | **191.46%** | `NR` | `NR` | `$1.21` | `NR` | `NR/9` | `nan` |
 | **BKV** | BKV Corp | `$10.98` | $1,185.75M | **187.85%** | `$-12.84` | `$-15.87` | `$20.63` | `3.49%` | `NR/9` | `4_CLUSTER_INSIDER_BUY` |
 | **RVII** | Robinhood Ventures Fund II | `$12.60` | $114.19M | **184.28%** | `NR` | `NR` | `$23.21` | `NR` | `NR/9` | `nan` |
@@ -335,7 +335,7 @@ Publicly traded U.S. operating companies file quarterly (`10-Q`) and annual (`10
 | **Raw TTM Flow & Balance Sheet Totals (`Cols 25–39`)** | `Revenue_TTM_M`, `Operating_Income_TTM_M`, `Net_Income_TTM_M`, `Operating_Cash_Flow_TTM_M`, `Free_Cash_Flow_TTM_M`, `Total_Cash_M`, `Total_Debt_M`, `Total_Liabilities_M`, `Stock_Buybacks_TTM_M`, `Stock_Issued_TTM_M`, `Dividends_Paid_TTM_M` | Raw dollar building blocks ($M) so external quants can construct any custom formula without re-parsing SEC filings. |
 | **Efficiency, Growth & Share Dilution (`Cols 40–50`)** | `Gross_Margin_TTM_Pct`, `Operating_Margin_TTM_Pct`, `ROIC_TTM_Pct`, `ROIC_5Y_Median_Pct`, `Current_Ratio`, `Revenue_5Y_CAGR_Pct`, `Share_Count_1Y_Change_Pct`, `Share_Count_5Y_CAGR_Pct`, `Shareholder_Yield_Pct` | Quality compounder screening, capital allocation audits, and cannibal buyback tracking. |
 | **Forensic Accounting & Insider Flow (`Cols 51–60`)** | `Piotroski_F_Score`, `Altman_Z_Score`, `Altman_Zone`, `Beneish_M_Score`, `SBC_Pct_OCF_TTM`, `Insider_Open_Market_Buys_12M`, `Insider_C_Suite_Buyers_12M`, `Insider_Net_Buy_USD_12M` | Solvency verification, earnings manipulation screening, and OpenInsider Form 4 cluster tracking. |
-| **Optional Strategy Sieves (`Cols 61–68`)** | `Is_Dilution_Vampire` (`487` flagged), `Bucket_1_Net_Cash_Floor` (`152`), `Bucket_2_High_FCF_Turnaround` (`121`), `Bucket_3_Cannibal_Buybacks` (`302`), `Bucket_4_Cluster_Insider_Buy` (`400`), `Buckets_Count` | Optional deep-value hunting buckets feeding our `22`-stock Stage 1 Convergence Shortlist. |
+| **Optional Strategy Sieves (`Cols 61–68`)** | `Is_Dilution_Vampire` (`487` flagged), `Bucket_1_Net_Cash_Floor` (`152`), `Bucket_2_High_FCF_Turnaround` (`121`), `Bucket_3_Cannibal_Buybacks` (`302`), `Bucket_4_Cluster_Insider_Buy` (`393`), `Buckets_Count` | Optional deep-value hunting buckets feeding our `24`-stock Stage 1 Convergence Shortlist. |
 
 ### 3. Core Mathematical & Forensic Formulas
 
