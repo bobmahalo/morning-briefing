@@ -136,7 +136,7 @@ Gold frequently experiences multi-month or multi-year digestion cycles after str
 
 ## 2. Why Legacy `DXY < 200W`, `GDX/GLD > 0.216`, and Hardcoded Chart Floors Were Retired
 
-In our isolated Shadow Workbench V4 (`49` global cumulative trials, `2006–2026` causal `T+1_OPEN` testing, `0/49` promoted), our empirical audits exposed two broken locks in the original `2-of-3` Gold confirmation gate:
+In our isolated Shadow Workbench V4 (`2006–2026` causal `T+1_OPEN` testing, live promotion ledger tracked in `shadow/reports/Shadow_Hypothesis_Blueprint.md`), our empirical audits exposed two broken locks in the original `2-of-3` Gold confirmation gate:
 
 | Retired Gate / Context Gauge | 20-Year Empirical Finding | Current Role in Radar |
 | :--- | :--- | :--- |
@@ -153,7 +153,7 @@ The engine enforces the exact **pure 2-leg `HYP-16` condition** on completed wee
 
 $$\text{2013 Secular Trap Active} \iff \left(\text{Gold Weekly Close} \le \text{100W SMA}\right) \;\land\; \left(\frac{\text{GLD}}{\text{SPY}} \text{ Weekly Close} < \text{100W MA}\right)$$
 
-- **Empirical Profile & Honesty Caveat:** Over `19.5` years OOS, `HYP-16` delivered **`+607.1%` vs. `+511.9%` `GLD`** (`+543.3%` vs. `+113.5%` `HYP-35` on the common `2007+` window), reduced max drawdown from `-45.3%` to `-30.3%`, and passed `4/4` macro regimes (dodging the `2011–2015` bear: `+13.5%` vs. `-25.6%`). Because its conservative permutation `p = 0.33` / global BH-FDR `q = 0.68` does not clear statistical promotion (`0/49` promoted in Shadow Lab), adopting `HYP-16` is framed strictly as **harm-reduction simplification** replacing a falsified `5.88%/yr`-drag lock — not as proven alpha.
+- **Empirical Profile & Honesty Caveat:** Over `19.5` years OOS, `HYP-16` delivered **`+607.1%` vs. `+511.9%` `GLD`** (`+543.3%` vs. `+113.5%` `HYP-35` on the common `2007+` window), reduced max drawdown from `-45.3%` to `-30.3%`, and passed `4/4` macro regimes (dodging the `2011–2015` bear: `+13.5%` vs. `-25.6%`). Because its conservative permutation `p = 0.33` / global BH-FDR `q = 0.68` does not clear statistical promotion (remaining unpromoted in Shadow Lab), adopting `HYP-16` is framed strictly as **harm-reduction simplification** replacing a falsified `5.88%/yr`-drag lock — not as proven alpha.
 
 ## 4. Vehicle Selection & IRS Collectibles Tax Friction (`GLDM` vs. `GLD`)
 
@@ -178,7 +178,7 @@ Sleeve 3 operates strictly as an **indicator and veto layer at v1**. Standalone 
 
 ## 2. Contextual Regime Modifiers (Read-Only Diagnostics)
 
-- **Moody's Baa Corporate Spread (`FRED BAA10Y` vs. `200D` SMA — Passive Shadow `HYP-11` Context):** Displayed strictly read-only in Sleeve 3 alongside the live `HY OAS` veto. In our isolated Shadow Lab, weekly `BAA10Y < 200D SMA` was our leading duration-immune credit tail-insurance diagnostic (`-17.6%` vs. `-56.7%` `SPY` max drawdown, `0.70%/yr` drag, `p_cons = 0.065`), but remains in forward observation (`0/49` promoted) and **never vetoes `SPY` tranches**.
+- **Moody's Baa Corporate Spread (`FRED BAA10Y` vs. `200D` SMA — Passive Shadow `HYP-11` Context):** Displayed strictly read-only in Sleeve 3 alongside the live `HY OAS` veto. In our isolated Shadow Lab, weekly `BAA10Y < 200D SMA` was our leading duration-immune credit tail-insurance diagnostic (`-17.6%` vs. `-56.7%` `SPY` max drawdown, `0.70%/yr` drag, `p_cons = 0.065`), but remains strictly in forward observation (unpromoted in Shadow Lab) and **never vetoes `SPY` tranches**.
 - **OpEx Calendar Window (`Dec OpEx → Jan` Unpinning):** Between mid-November and mid-January, the radar highlights the next `VIXOpEx` (Wednesday 30 days prior to the following month's 3rd Friday), Monthly OpEx (3rd Friday), and Quarterly OpEx. Large year-end institutional collar and short-put dealer inventories can mechanically cushion downside into December OpEx before expiring and unpinning price discovery in January.
 - **FINRA Margin Leverage (`Rule 4521(d)`):** Ratios `>= 3.00x` free credit balances indicate elevated retail and institutional margin leverage — not a timing trigger by itself (due to the ~3-week reporting lag), but an amplifier that can accelerate forced liquidation cascades once trend breaks begin.
 - **Cross-Index Dispersion (`QQQ` vs. `IWM`):** Compares 52-week drawdown and 20-day annualized realized volatility between mega-cap growth (`QQQ`) and domestic small caps (`IWM`) to distinguish narrow index-concentration air-pockets from broad domestic credit stress.
