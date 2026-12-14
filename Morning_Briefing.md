@@ -1,5 +1,5 @@
 # ☕ Antigravity Morning Briefing: Executive Overview (V1.1)
-**Generated:** 2026-12-14 17:55:00 UTC | **Engine:** Antigravity V3 Core (Dual-Engine System)
+**Generated:** 2026-12-14 19:51:52 UTC | **Engine:** Antigravity V3 Core (Dual-Engine System)
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -11,7 +11,7 @@
 ```text
 ┌──────────────────────────────────────────────────────────────────────────────┐
 │ ANTIGRAVITY MORNING BRIEFING: 60-SECOND EXECUTIVE DASHBOARD                  │
-│ Generated: 2026-12-14 17:55 UTC | Macro Regime: REFLATION REGIME             │
+│ Generated: 2026-12-14 19:51 UTC | Macro Regime: REFLATION REGIME             │
 │ VIX: 23.25 | Treasury Floor: 4.26% | Core Compounder Posture: 65%            │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
@@ -36,7 +36,7 @@
 
 <!-- START_MACRO_PULSE_STRIP -->
 ### 🌐 Global Benchmark Strip (Daily Cross-Asset Pulse)
-> 📸 **SNAPSHOT:** Previous Close / Pre-Market as of 2026-12-14 17:55 UTC (Live)
+> 📸 **SNAPSHOT:** Previous Close / Pre-Market as of 2026-12-14 19:51 UTC (Live)
 
 | **S&P 500**<br>`^GSPC` | **NASDAQ Comp**<br>`^IXIC` | **Russell 2000**<br>`^RUT` | **US 10Y Yield**<br>`^TNX` | **WTI Crude**<br>`CL=F` | **Gold**<br>`GC=F` | **Bitcoin**<br>`BTC-USD` | **VIX**<br>`^VIX` |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -52,7 +52,7 @@
 ├───────────────────────────────────────────────────────────────────────────────┤
 │ • Macro Weather Phase: REFLATION (Growth Accelerating | Inflation Rising)     │
 │ • Fed Net Liquidity:   $5.88T (+$31B 30-Day Trend [Expanding])                │
-│ • Yield Curve (10Y-2Y): +14 bps (Bear Flattening - Front-End Policy Pressure) │
+│ • Yield Curve (10Y-2Y): +14 bps (Bull Flattening - Long-End Duration Bid)     │
 │ • Credit Risk (HY OAS): 380 bps (+25 bps [Widening]) - Elevated Concavity     │
 │ • Margin Debt (FINRA): $1.48T (3.41x Free Cash | +1.8% MoM [Elevated Tinder]) │
 │ • Allocation Posture:  65% Compounders | 15% Turnarounds | 20% Cash/T-Bill    │
@@ -61,16 +61,16 @@
 
 | Economic Vital | Current Level | Prior Period | Directional Trend | Economic Context |
 | :--- | :---: | :---: | :---: | :--- |
-| **Real GDP Growth** | **+4.3%** | +2.2% | 📈 Accelerating | Annualized real GDP growth (FRED A191RL1Q225SBEA); QoQ pace shift |
-| **Core CPI Inflation** | **2.9%** | 2.6% | 📈 Accelerating | Ex-Food & Energy YoY (FRED CPILFESL) |
-| **Core PCE Inflation** | **3.3%** | 3.1% | 📈 Accelerating | Federal Reserve primary Core PCE inflation YoY (FRED PCEPILFE) |
-| **Fed Funds Rate** | **4.00%–4.25%** | 3.75%–4.00% | 📈 Tightening | Federal Reserve policy target range & EFFR (FRED DFEDTARL/U, DFF) |
-| **10Y - 2Y Spread** | **+14 bps** | 25 bps | 📉 Bear Flattening | 10Y (4.88%) minus 2Y (4.74%) vs. 30d prior (4.98% / 4.73%) |
-| **10Y Real Yield (TIPS)** | **+2.79%** | +2.78% | 📈 Restrictive Hurdle | 10Y TIPS Real Yield (Nominal 10Y minus Breakeven Inflation); institutional real discount-rate hurdle (>2.0% compresses high-multiple growth). |
-| **30Y Mortgage Spread** | **+235 bps (7.23%)** | +220 bps | 📈 Convexity Premium | 30Y Fixed Mortgage (7.23%) minus 10Y Treasury (+235 bps vs. ~170 bps norm); gauges MBS negative convexity and rate-volatility tax. |
-| **Fed Net Liquidity** | **$5.88T** | $5.84T | 📈 +$31B 30D Trend | Net Liquidity Proxy (WALCL - TGA - ON RRP) tracking commercial bank reserve plumbing |
-| **Credit Risk (HY OAS)** | **380 bps** | 355 bps | 📈 Widening | ICE BofA US High Yield Index Option-Adjusted Spread (FRED BAMLH0A0HYM2); leading indicator for corporate default risk and market liquidity. |
-| **FINRA Margin Debt** | **$1.48T (3.41x Cash)** | $1.45T (3.42x) | 📈 +1.8% MoM (Elevated Tinder) | FINRA Rule 4521(d) Margin Debt ($1.48T) vs. Free Credit Cash ($433.9B); structural dry-tinder leverage gauge (monthly, ~3-week lag). |
+| **Real GDP Growth** | **+4.3%** | +2.2% | 📈 Accelerating | Annualized real GDP growth (FRED A191RL1Q225SBEA); QoQ pace shift *(Q3 2026)* |
+| **Core CPI Inflation** | **2.9%** | 2.6% | 📈 Accelerating | Ex-Food & Energy YoY (FRED CPILFESL) *(Nov 2026)* |
+| **Core PCE Inflation** | **3.3%** | 3.1% | 📈 Accelerating | Federal Reserve primary Core PCE inflation YoY (FRED PCEPILFE) *(Oct 2026)* |
+| **Fed Funds Rate** | **4.00%–4.25%** | 3.75%–4.00% | 📈 Tightening | Federal Reserve policy target range & EFFR (FRED DFEDTARL/U, DFF) *(2026-12-14)* |
+| **10Y - 2Y Spread** | **+14 bps** | 25 bps | 📉 Bull Flattening | 10Y (4.88%) minus 2Y (4.74%) vs. 30d prior (4.98% / 4.73%) *(2026-12-11)* |
+| **10Y Real Yield (TIPS)** | **+2.79%** | +2.78% | 📈 Restrictive Hurdle | 10Y TIPS Real Yield (Nominal 10Y minus Breakeven Inflation); institutional real discount-rate hurdle (>2.0% compresses high-multiple growth). *(2026-12-11)* |
+| **30Y Mortgage Spread** | **+235 bps (7.23%)** | +220 bps | 📈 Convexity Premium | 30Y Fixed Mortgage (7.23%) minus 10Y Treasury (+235 bps vs. ~170 bps norm); gauges MBS negative convexity and rate-volatility tax. *(2026-12-10)* |
+| **Fed Net Liquidity** | **$5.88T** | $5.84T | 📈 +$31B 30D Trend | Net Liquidity Proxy (WALCL - TGA - ON RRP) tracking commercial bank reserve plumbing *(2026-12-09)* |
+| **Credit Risk (HY OAS)** | **380 bps** | 355 bps | 📈 Widening | ICE BofA US High Yield Index Option-Adjusted Spread (FRED BAMLH0A0HYM2); leading indicator for corporate default risk and market liquidity. *(Dec 11, 2026)* |
+| **FINRA Margin Debt** | **$1.48T (3.41x Cash)** | $1.45T (3.42x) | 📈 +1.8% MoM (Elevated Tinder) | FINRA Rule 4521(d) Margin Debt ($1.48T) vs. Free Credit Cash ($433.9B); structural dry-tinder leverage gauge (monthly, ~3-week lag). *(Sep 2026)* |
 
 <details markdown="1">
 <summary>💡 <b>How to Read the Yield Curve & Fed Net Liquidity (Click to Expand Guide)</b></summary>
@@ -101,7 +101,7 @@
 
 ---
 
-> **Corporate Credit Risk & High Yield OAS (ICE BofA Option-Adjusted Spread):** The institutional canary separating equity narratives from debt market reality.
+> **Corporate Credit Risk & High Yield OAS (ICE BofA Option-Adjusted Spread):** The institutional bond-market indicator separating equity narratives from debt market reality.
 > Spreads measure the yield premium investors demand to hold high-yield corporate bonds over risk-free U.S. Treasuries of matching duration.
 
 | Credit Spread Regime | Spread Range | Transmission & Portfolio Posture |
@@ -116,8 +116,8 @@
 
 | Structural Tripwire | Critical Threshold | Regime Meaning & Institutional Transmission |
 | :--- | :---: | :--- |
-| **1. Volatility Regime (`VIX`)** | `VIX > 23.0` | Implied volatility escapes ordinary regime distributions, signaling that institutional hedging has transitioned from orderly skew pricing into tail-event panic. |
-| **2. Credit Health (`HYG` / HY OAS)** | `HYG < $76` or `HY OAS > 400 bps` | Junk credit breaks structural support. Because institutional bond desks prioritize solvency and recovery rates over equity stories, credit spreads lead equity tops in 7 of the last 8 economic cycles (median lead: 7 months). |
+| **1. Volatility Regime (`VIX`)** | `VIX > 23.0` | Implied volatility escapes ordinary regime distributions, signaling that institutional hedging has transitioned from orderly skew pricing into elevated tail-risk hedging and stressed dispersion. |
+| **2. Credit Health (`HYG` / HY OAS)** | `HYG < $76` or `HY OAS > 400 bps` | Junk credit breaks structural support. Because institutional bond desks prioritize solvency and recovery rates over equity stories, credit spreads have historically widened ahead of major equity drawdowns (median historical lead time ~7 months across tightening cycles). |
 | **3. Risk-Free Hurdle (`10Y Yield`)** | `US10Y > 5.24%` | Sovereign benchmark yields pierce the inverse P/E earnings yield of the S&P 500, creating an institutional hurdle rate where risk-free coupons trigger large-scale reallocation out of high-multiple equities. |
 
 ---
@@ -128,9 +128,9 @@
 | :--- | :--- | :--- | :--- |
 | **Priority 1** | **Debt Solvency & Credit Spreads** | Equity Valuation & Momentum | If corporate credit spreads blow out (`HY OAS > 400 bps`), equity narrative momentum is subordinated. Enforce liquidation floors. |
 | **Priority 2** | **Front-Month Options Flows (OpEx)** | Multi-Month Macro Forecasts | Inside a 30-day OpEx window, dealer hedging obligations (`vanna`, `charm`, `gamma`) dictate immediate price action. Do not short structural dealer buybacks on Day 1 post-event pops based on distant macro worries. |
-| **Priority 3** | **Central Bank Tightening** | Calendar Seasonality | A central bank actively hiking into an inverted yield curve or softening ISM backlogs invalidates post-midterm seasonal tailwinds (the 2018 trap). Never deploy dry powder into late-cycle rate hikes. |
+| **Priority 3** | **Central Bank Tightening** | Calendar Seasonality | A central bank actively hiking into an inverted yield curve or softening ISM backlogs invalidates post-midterm seasonal tailwinds (the 2018 trap). Deploying reserve cash aggressively into active late-cycle rate hikes has historically carried adverse forward return asymmetry. |
 | **Priority 4** | **Emergency Margin Liquidity** | Multi-Year Safe-Haven Status | In the first 72 hours of an acute dollar liquidity squeeze, sovereign entities and levered funds sell liquid gold and Treasuries to meet margin calls. Enter hedges AFTER the initial margin liquidation wave exhausts. |
-| **Priority 5** | **Single-Stock Balance Sheets** | Broad Index Technical Breaks | A net-cash compounder does not care about an S&P 500 200-day moving average breakdown. Trailing breakdown stops bleed `-34 bps` on single stocks; reserve index trend stops strictly for `VOO`/`SPY`. |
+| **Priority 5** | **Single-Stock Balance Sheets** | Broad Index Technical Breaks | A net-cash compounder does not care about an S&P 500 200-day moving average breakdown. Trailing technical breakdown stops tend to whipsaw quality single stocks on routine index volatility; reserve index trend stops strictly for `VOO`/`SPY`. |
 
 </details>
 
@@ -263,7 +263,7 @@
 | :--- | :---: | :--- |
 | **Minimum Bid Floor (`Rule 8`)** | `Bid ≥ $0.25` (`$25/ctr`) | Enforces zero-slippage execution strictly at the exchange `Bid` and eliminates nickel/dime (`$0.05–$0.20`) contracts. |
 | **Short Expiry (`DTE`)** | `14–45 DTE` (`~30 DTE` Target) | Captures the steepest segment of the time-decay (Theta) curve without jumping out to 60-day back-month chains. |
-| **Safest Strike (`Delta`)** | `-0.05 to -0.15` (Lowest `|Delta|`) | Selects the furthest out-of-the-money strike inside the `-0.05 to -0.15` band that clears `Bid ≥ $0.25` and liquidity. |
+| **Safest Strike (`Delta`)** | `-0.05 to -0.15` (Lowest `abs(Delta)`) | Selects the furthest out-of-the-money strike inside the `-0.05 to -0.15` band that clears `Bid ≥ $0.25` and liquidity. |
 | **Spread % & Open Int** | `OI ≥ 25` & `(Ask−Bid)/Bid ≤ 25%` | Tier 1 Prime-Cut requires liquid chains (`OI ≥ 25`, tight spread, verified `Ask`). Zero-OI chains are excluded; thin-OI (`< 25`) or wide-spread strikes are routed to the **Tier 2 Watchlist**. When 0 candidates clear all Tier 1 gates, the Top 5 table is labeled explicitly as a Tier 2 Watchlist fallback. |
 | **Earnings Timeline** | `🟢 Clear (> DTE)` vs `🚨 In-DTE` | Selling puts across an earnings release exposes a portfolio to binary gap risk. Plays with earnings inside the DTE window are flagged and routed to Tier 2. |
 | **Cash Collateral (`$Strike × 100`)** | `Listed Transparently` | Exact cash required per 100-share contract (`$XX.Xk`) is displayed on every row for investor awareness and is never a disqualifier. |
@@ -273,7 +273,7 @@
 
 </details>
 
-## 🏆 Top 5 Prime-Cut Allocations (Highest Stacked Yield — Liquid Tier 1 CSPs)
+## 🏆 Top 3 Prime-Cut Allocations (Highest Stacked Yield — Liquid Tier 1 CSPs)
 
 | Ticker | Spot Price | Strike | DTE | Delta | Absolute IV | Bid Premium | Spread % | Stacked Annual | Open Int | Earnings | Fib Zone | Structure / Caveat |
 | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :--- |
@@ -347,7 +347,7 @@
 | **SBC % OCF** | `≤ 30.0%` | Stock-Based Compensation as a % of Operating Cash Flow; flags executive stock dilution. |
 | **Sec V/Q (`n`)** | `Val / Qual (Peer Count)` | Sector-relative Valuation (`FCF/P`, `EBIT/EV`, `Sales/P`) and Quality (`ROIC`, margins, `F-Score`) grades (`A+`–`F`) ranked against `n ≥ 15` active operating peers (`4-Digit SIC → 2-Digit SIC → SEC Division`; Fin/REIT excluded; `⚠️`/`🚨` flags absolute FCF/solvency caveats). |
 | **12M Net Insider (`(nP)`)** | `Open-Market Buys − Sales` (Form 4 Deduped) | Color-coded net dollar flow (<span style="color:#16a34a;font-weight:700;">green `+`</span> net buying / <span style="color:#dc2626;font-weight:700;">red `-`</span> net selling) after collapsing joint `10%`/LP/GP Form 4 duplicates; appends `(nP)` whenever open-market purchases exist so C-suite conviction is never hidden behind sponsor or `10b5-1` sales. |
-| **Earnings (`ER: XXd`)** | `Warning-Only` (`≤ 14d` Event Window) | Countdown to next confirmed earnings (`ER: 34d` when `> 14d`; `ER: N/A` if unconfirmed). Within `≤ 14d`, displays `ER: Xd ⚠️ (±EM%)` using 60/30/10 ATM straddle Expected Move when `Call OI ≥ 1,000`, adding `GEX Unwind` when `0–45 DTE` gross `$|GEX(1%)| ≥ 0.5%` 30d ADDV, or `(Thin Opts)` when options are thin/unavailable. Never auto-blocks `$100K` entries. |
+| **Earnings (`ER: XXd`)** | `Warning-Only` (`≤ 14d` Event Window) | Countdown to next confirmed earnings (`ER: 34d` when `> 14d`; `ER: N/A` if unconfirmed). Within `≤ 14d`, displays `ER: Xd ⚠️ (±EM%)` using 60/30/10 ATM straddle Expected Move when `Call OI ≥ 1,000`, adding `GEX Unwind` when `0–45 DTE` gross `$GEX(1%) ≥ 0.5%` 30d ADDV, or `(Thin Opts)` when options are thin/unavailable. Never auto-blocks `$100K` entries. |
 
 </details>
 
@@ -393,7 +393,7 @@
 
 | Ticker | Company | Price | Market Cap | Net Cash % | Graham NCAV % | Runway | TTM FCF ($M) | Catalyst | 12M Net Insider | Earnings | SSR Dossier |
 | :--- | :--- | :-: | :-: | :-: | :-: | :-: | :-: | :--- | :-: | :-: | :--- |
-| **`OSUR`** | OraSure Technologies Inc | $3.23 | $223.0M | **61.30%** | **77.40%** | `36m` | $-49.6M | `Buybacks | Form 4 Insider` | <span style="color:#16a34a;font-weight:700;">+$546K (5P)</span> | ER: 72d | [OSUR Card](https://bobmahalo.github.io/Single-Stock-Scan/OSUR.html) |
+| **`OSUR`** | OraSure Technologies Inc | $3.23 | $223.0M | **61.30%** | **77.40%** | `36m` | $-49.6M | `Buybacks · Form 4 Insider` | <span style="color:#16a34a;font-weight:700;">+$546K (5P)</span> | ER: 72d | [OSUR Card](https://bobmahalo.github.io/Single-Stock-Scan/OSUR.html) |
 | **`CVV`** | Cvd Equipment Corp | $4.79 | $33.3M | **69.94%** | **73.70%** | `331m` | $-0.8M | `Form 4 Insider` | <span style="color:#16a34a;font-weight:700;">+$900K (4P)</span> | ER: 106d | [CVV Card](https://bobmahalo.github.io/Single-Stock-Scan/CVV.html) |
 | **`MXCT`** | MaxCyte, Inc. | $1.50 | $154.9M | **54.67%** | **60.00%** | `57m` | $-21.4M | `Form 4 Insider` | <span style="color:#16a34a;font-weight:700;">+$133K (2P)</span> | ER: 99d | [MXCT Card](https://bobmahalo.github.io/Single-Stock-Scan/MXCT.html) |
 | **`KROS`** | Keros Therapeutics, Inc. | $11.91 | $233.7M | **104.53%** | **111.00%** | `64m` | $-48.3M | `Buybacks` | <span style="color:#dc2626;font-weight:700;">-$459K (6P)</span> | ER: 79d | [KROS Card](https://bobmahalo.github.io/Single-Stock-Scan/KROS.html) |
@@ -471,14 +471,14 @@
 | **`LRN`** | $79.19 | $5,500.00 | **$79.19** (17 sh) | **$73.92** (-6.7%, 26 sh) / ↑$84.46 (+6.7%) | **$68.66** (-13.3%, 32 sh) | **75** |
 | **`SIG`** | $103.24 | $5,500.00 | **$103.24** (13 sh) | **$93.31** (-9.6%, 20 sh) | **$83.38** (-19.2%, 26 sh) | **59** |
 | **`M`** | $18.41 | $3,500.00 | **$18.41** (47 sh) | **$16.40** (-10.9%, 74 sh) | **$14.39** (-21.8%, 97 sh) | **218** |
-| **`DECK`** | $76.13 | $5,500.00 | **$76.13** (18 sh) | **$69.64** (-8.5%, 27 sh) | **$63.14** (-17.1%, 34 sh) | **79** |
+| **`DECK`** | $76.13 | $5,500.00 | **$76.13** (18 sh) | **$69.76** (-8.4%, 27 sh) | **$63.39** (-16.7%, 34 sh) | **79** |
 | **`ADBE`** | $207.20 | $5,500.00 | **$207.20** (6 sh) | **$185.40** (-10.5%, 10 sh) | **$163.61** (-21.0%, 13 sh) | **29** |
 | **`PYPL`** | $54.86 | $5,500.00 | **$54.86** (25 sh) | **$51.49** (-6.1%, 37 sh) | **$48.11** (-12.3%, 45 sh) | **107** |
 | **`STRT`** | $59.63 | $3,500.00 | **$59.63** (14 sh) | **$55.44** (-7.0%, 22 sh) | **$51.24** (-14.1%, 27 sh) | **63** |
 | **`UEIC`** | $4.53 | $3,500.00 | **$4.53** (193 sh) | **$3.85** (-15.0%, 318 sh) | **$3.17** (-30.0%, 441 sh) | **952** |
 | **`EGAN`** | $4.93 | $2,800.00 | **$4.93** (141 sh) | **$4.32** (-12.4%, 226 sh) | **$3.71** (-24.7%, 301 sh) | **668** |
 | **`CRON`** | $3.02 | $3,500.00 | **$3.02** (289 sh) | **$2.74** (-9.3%, 447 sh) | **$2.47** (-18.2%, 566 sh) | **1,302** |
-| **`CODA`** | $8.16 | $3,500.00 | **$8.16** (107 sh) | **$7.27** (-10.9%, 168 sh) | **$6.38** (-21.8%, 219 sh) | **494** |
+| **`CODA`** | $8.16 | $3,500.00 | **$8.16** (107 sh) | **$7.27** (-10.9%, 168 sh) | **$6.37** (-21.9%, 219 sh) | **494** |
 
 ### 3. Deterministic Valuation Exits & Stop Disciplines
 
@@ -487,14 +487,14 @@
 | **`LRN`** | `COMPOUNDER_FCF_TRAIL` | **$122.83** (10% FCF Yield Valuation Anchor) | `+55.1%` | **$152.83** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+93.0%` | **$61.94** | Structural Degradation Stop (-15.0% from VWAP $72.87) |
 | **`SIG`** | `COMPOUNDER_FCF_TRAIL` | **$141.50** (10% FCF Yield Valuation Anchor) | `+37.1%` | **$176.88** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+71.3%` | **$77.45** | Structural Degradation Stop (-15.0% from VWAP $91.12) |
 | **`M`** | `DEEP_VALUE_MEAN_REVERSION` | **$23.01** (Cash Multiple Re-Rating Target) | `+25.0%` | **$27.62** (Full Historical Valuation Exit) | `+50.0%` | **$13.55** | Structural Degradation Stop (-15.0% from VWAP $15.94) |
-| **`DECK`** | `COMPOUNDER_FCF_TRAIL` | **$83.92** (10% FCF Yield Valuation Anchor) | `+10.2%` | **$103.64** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+36.1%` | **$58.07** | Structural Degradation Stop (-15.0% from VWAP $68.32) |
+| **`DECK`** | `COMPOUNDER_FCF_TRAIL` | **$83.92** (10% FCF Yield Valuation Anchor) | `+10.2%` | **$103.64** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+36.1%` | **$58.20** | Structural Degradation Stop (-15.0% from VWAP $68.47) |
 | **`ADBE`** | `COMPOUNDER_FCF_TRAIL` | **$272.10** (10% FCF Yield Valuation Anchor) | `+31.3%` | **$340.12** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+64.2%` | **$153.12** | Structural Degradation Stop (-15.0% from VWAP $180.14) |
 | **`PYPL`** | `COMPOUNDER_FCF_TRAIL` | **$75.80** (10% FCF Yield Valuation Anchor) | `+38.2%` | **$94.75** (8% FCF Yield / Zero-Growth Intrinsic Value) | `+72.7%` | **$43.23** | Structural Degradation Stop (-15.0% from VWAP $50.86) |
 | **`STRT`** | `DEEP_VALUE_MEAN_REVERSION` | **$74.54** (Cash Multiple Re-Rating Target) | `+25.0%` | **$89.45** (Full Historical Valuation Exit) | `+50.0%` | **$46.38** | Structural Degradation Stop (-15.0% from VWAP $54.57) |
 | **`UEIC`** | `DEEP_VALUE_MEAN_REVERSION` | **$5.66** (Cash Multiple Re-Rating Target) | `+25.0%` | **$6.79** (Full Historical Valuation Exit) | `+50.0%` | **$3.12** | Structural Degradation Stop (-15.0% from VWAP $3.67) |
 | **`EGAN`** | `TURNAROUND_CATALYST_EXIT` | **$6.66** (Tangible Asset / C-Suite Turnaround Target) | `+35.1%` | **$8.66** (Catalyst Exuberance Target) | `+75.7%` | **$3.34** | Turnaround Failure Stop (-20.0% from VWAP $4.17) |
 | **`CRON`** | `DEEP_VALUE_MEAN_REVERSION` | **$3.77** (Cash Multiple Re-Rating Target) | `+25.0%` | **$4.53** (Full Historical Valuation Exit) | `+50.0%` | **$2.28** | Structural Degradation Stop (-15.0% from VWAP $2.68) |
-| **`CODA`** | `DEEP_VALUE_MEAN_REVERSION` | **$10.20** (Cash Multiple Re-Rating Target) | `+25.0%` | **$12.24** (Full Historical Valuation Exit) | `+50.0%` | **$6.01** | Structural Degradation Stop (-15.0% from VWAP $7.07) |
+| **`CODA`** | `DEEP_VALUE_MEAN_REVERSION` | **$10.20** (Cash Multiple Re-Rating Target) | `+25.0%` | **$12.24** (Full Historical Valuation Exit) | `+50.0%` | **$6.00** | Structural Degradation Stop (-15.0% from VWAP $7.06) |
 
 #### Specialized Exit Disciplines by Hunting Bucket
 - **Graham Net-Nets (None active):** Scale out 50% at 100% Graham NCAV; scale out remaining 50% at Tangible Book Value (TBV). Hard stop if operational burn erodes > 20% of net current assets.
@@ -597,69 +597,5 @@ A statistical screen is never bought blindly. The 3-Stage Funnel governs executi
   - **Exact `$100K` Grouped Sleeve Caps, Weekly Pacing & Smart Pre-Earnings Gate:** `65%` Core Operating (`Tier 1 Compounders 5.5%/7%` + `Cash Cows 3.5%/5%`) + `20%` Turnarounds (`2.8%/3.5%`) + `5%` Speculative Net-Nets (`1.0%/1.5%`, incl. `<= 1%` Quarantined sub-cap) + `10%` Permanent T-Bill Floor = `100%`. New `T1` entries pace by regime (`Calm 3/wk`, `Caution 2/wk` when `VIX >= 23` or `SPY < 200D`, `Stress 1/wk` when `VIX >= 30` or `HY OAS >= 400 bps`) and defer `<= 14d` before earnings when `±EM >= 8%`, `GEX Unwind`, or `Thin Opts` (while allowing quiet `±EM < 8%` prints).
   - **Bucket 1 Exit Target (Net-Nets):** Scale out 50% at **100% of Graham NCAV** and 50% at **Tangible Book Value (TBV)**. Stop out if operational burn erodes > 20% of net current assets.
   - **Buckets 2 & 3 Exit Target (Cannibal Compounders):** Formula-anchored to SEC XBRL cash flows rather than static percentages: Target 1 is set at the `10.0%` Ex-Cash FCF Yield boundary ($P_{\text{Target 1}} = \text{FCF}_{\text{TTM/Sh}}/0.10 + \max(0, \text{Net Cash/Sh})$), and Target 2 is set at the `8.0%` FCF Yield exit trigger or Zero-Growth Intrinsic DCF Value ($P_{\text{Target 2}} = \max(P_{\text{Zero-Growth}}, \text{FCF}_{\text{TTM/Sh}}/0.08 + \max(0, \text{Net Cash/Sh}))$).
-
-
-## XBRL concept integrity — November 9, 2026
-
-<details markdown="1">
-<summary>A=A mappings, units, and missing data</summary>
-
-Canonical financial fields now select one explicitly defined XBRL concept. Alternate concepts are retained as separate `Reported_...` fields, not substituted for totals or differently scoped measures. The dictionary records source definitions and labels. USD monetary facts and share units are selected explicitly; no implicit currency conversion occurs. Missing values remain NR.
-
-Unqualified gross-profit, operating-income, pretax-income and liabilities arithmetic fallbacks are removed. Project-defined free cash flow is operating cash flow minus payments to acquire PP&E, requiring matching periods and units. YTD subtraction requires matching fiscal starts, source concepts and units. Weighted-average share counts require direct quarterly disclosures rather than equal-quarter approximations.
-
-This mapping change reduces some canonical coverage. Supplemental fields are present in normalized facts and statement tables; the fixed master-universe export has not been expanded. Existing caches and published reports have not been regenerated. Downstream zero defaults, display labels and company-specific reconciliation must be checked before publishing a rebuilt lake. Dossier-specific extraction remains a separate repair scope.
-
-</details>
-
-
-### Superseding clarification: fixed columns and alias review inventory
-
-The data lake retains its original canonical columns. Alternate concepts are stored in `config/xbrl_alias_review_inventory.yaml`, not emitted as additional statement/data-lake columns. Candidates require definition, unit, period, scope and primary-filing evidence before approval. Earlier references to supplemental `Reported_...` output fields describe an interim implementation that has now been removed. Raw source data remains unchanged. Downstream formula and dossier work is deferred until the data-lake mapping review is settled.
-
-
-### Missing-cell audit queue — November 10, 2026
-
-The mapping audit separates candidates requiring filing evidence from alternatives already known to have incompatible accounting scope. Cash interest paid cannot substitute for accrual interest expense. A broad payable/accrual balance cannot substitute for trade payables. These rejected alternatives remain in the terms inventory for traceability, but are not counted as prospective direct aliases. Financial/REIT exclusions and unknown-SIC companies are reported separately. Snapshot cells retain periods and missing-value reasons; the current review snapshot is annual/instant, not TTM.
-
-
-### Source retention and contextual revenue mappings
-
-SEC source refreshes preserve prior and new content-addressed versions before replacing live caches. Existing baseline captures retain unknown original retrieval dates. Retaining bytes is distinct from implementing correct as-of observation selection, which remains separate work. Contract-revenue terminology is accepted only where verified as the total/sole consolidated operating-revenue line with matching period, unit and source observation. Sample validation does not authorize a universal alias. Evidence and missing-value states remain explicit.
-
-
-### Weekend scans & pre-publication verification gates — November 16, 2026
-
-Production `data_lake/bulk/master_universe.sqlite` and `reports/*.csv` are promoted atomically from validated `data_lake/candidate/` builds (`promote_candidate_snapshot()`), preserving timestamped `.backups/pre_promote_*` snapshots and enforcing zero column diffs. Bulk quote staleness (`quotes_cache.json` > 72h) is flagged visibly in reports and checked by `reporting/pre_pub_gate.py`, which blocks public pushes on stale quotes, Kramdown violations, synthetic test leaks, row-count mismatches, or Fin/REIT Stage 1 leakage, while routing thin-OI/wide-spread/high-strike `SP1500` options contracts into a separate Tier 2 Watchlist drawer.
-
-
-### Deep Dossier engine & offline vault alignment (Backlog Task 8) — November 16, 2026
-
-The standalone 4-layer Deep Dossier pipeline (`dossier_ingestor.py` → `dossier_models.py` → `dossier_strategy.py` → `dossier_report.py`) runs offline against `data_lake/stocks/`, aligning `companyfacts.json` (`as_of_period_end`) to the latest cached filing `period_end`, separating observed 5-year candle drawdown metrics from curated multi-decade precedents, explicitly surfacing `Unavailable`/`N/A` states when local candles or peer tapes are uncached, enforcing issuer CIK/symbol matching and share-capped `Code M -> Code S` pairing on Form 4 trades, computing CapEx-adjusted Free Cash Flow runway alongside GAAP operating burn runway, and passing Rule 14 mutation and `validate_kramdown_markdown(..., require_details=True)` checks across all 5 accounting archetypes.
-
-
-### GEX v2 Spot-Grid Zero-Gamma, Gross-vs.-Net Walls & Analytical Vanna/Charm — November 19, 2026
-
-`models/gex_engine.py`, `reporting/gex_report.py`, and `scripts/run_gex_ticker.py` retain settled `openInterest > 0` as the sole non-day-trading anchor across Tactical (`0–14 DTE`), Structural (`15–45 DTE`), and Quarterly (`46–120 DTE`) windows in one chain call, evaluate Portfolio Zero-Gamma Flip (`ZGL`) across a $\pm 20\%$ spot grid (returning `None` / `N/A` when strictly single-signed), separate Gross Call/Put OI Walls from Net `+GEX`/`-GEX` Walls, compute analytical BSM Vanna (`-1% IV`), Charm (`+1d`), Next-OpEx `|GEX|` roll-off %, and Expiring Call-Delta Mix, flag probable single-stock call-chasing inversion via `25Δ` Put-minus-Call IV skew, and exclude `theoreticalVolatility` and `closePrice` fallbacks.
-
-
-### Treasury/FRED Credit Curves & `10-Q` Maturity/Debt Repairs — November 19, 2026
-
-`ingestion/macro_vitals.py` and `models/macro_regime.py` persist the full U.S. Treasury nominal (`1M`–`30Y`) and TIPS real (`5Y`–`30Y`) curves alongside FRED ICE BofA corporate OAS and Effective Yield indices (`AAA`–`CCC`, `IG`, `HY`), exposing `interpolate_treasury_yield()` and a collapsible curve drawer in `Morning_Briefing`. On the issuer side, `models/debt_maturity.py` anchors contractual debt schedules strictly to a single qualifying `10-K` or `10-Q` filing (including `10-Q` `RemainderOfFiscalYear` without cross-period bucket leaks) and tracks undrawn revolver capacity separately from cash, while `ingestion/stock_vault.py::ensure_periodic_filing_htmls()` caches primary `.htm` filings for `SSR v2` context-validated debt and interest reconciliation while retaining strict containment on unverified secondary bond snapshots (`tests/test_bond_safety.py`).
-
-
-### Telemetry Integrity, Schwab Batch Quotes & Realized Expectancy Calibration — November 20, 2026
-
-`run_ssr.py`, `run_ssr_v2.py`, and `scripts/batch_refresh_all_cards.py` resolve spot quotes via authenticated `SchwabClient.get_quotes()` before falling back to Yahoo v8, propagate `> 72h` staleness metadata (`quote_is_stale`), and default routine card rebuilds to `log_to_ledger=False`. `reporting/forward_ledger.py` enforces active-lifecycle deduplication and delegates outcome scoring directly to Layer 3 `strategies/execution_simulator.py::simulate_position_execution()` (with catastrophic gap-down guards and dynamic hard-stop recalibration), while `build_deterministic_exit_rules()` requires `graham_ncav > price` and `tangible_book > price` for `TIER_2_NET_NETS`. On Engine 1, `antigravity_v3_core/scripts/performance_review.py` reports Rule-8 realized Net P&L, Return on Collateral (ROC), Annualized ROC, and Average ITM Tail Loss across both Independent Contract Cycles (first-seen `(Engine_Version, Ticker, Strike, Exp_Date)`) and All Unique Daily Scans while failing closed on `> 35%` retrospective split/corporate-action candle mismatches. All GitHub Pages push call sites route through non-interactive `run_git_push()` (`GIT_TERMINAL_PROMPT=0` + timeout).
-
-
-### Contenders Statement Ledger & Candidate `68`-Column Concept Reconciliation — November 26, 2026
-
-`ingestion/contenders_statement_ledger.py` (`scripts/scan_contenders_statements.py`) ingests SEC DERA Financial Statement Data Sets (`2024q1–2026q3`) and post-`2026-10-01` EDGAR `FilingSummary.xml` / `R*.htm` primary statement bundles (`<= 7.75 req/sec`, content-addressed in `.source_versions`) across active operating companies (`SIC 6000–6799` & `0000` excluded) into `issuer_statement_lines` (`8,791,778` rows across `42,404` accessions) and `issuer_concept_map` (`173,880` rows across `45` canonical fields) inside `data_lake/candidate/historical_lake.sqlite`. `ingestion/filing_context_validator.py` (`VALIDATOR_VERSION = "2026-11-26.v2"`) context-gates `us-gaap:PaymentsToAcquireProductiveAssets` on Consolidated Statement of Cash Flows Investing Activities when canonical `PaymentsToAcquirePropertyPlantAndEquipment` is absent, disqualifies `CapitalExpendituresIncurredButNotYetPaid`, and records `evidenced_non_applicable:no_investing_capex_line` when verified CF statements omit investing CapEx rows, raising candidate strict-operating `Revenue_TTM_M` coverage to `78.1%` (`3,016/3,860`) and Stage 1 shortlist survivors from `15` to `33` prior to `--promote-only`.
-
-
-### Track 1C: Period-Locked Flows, Bucket 1 Liquid Split & Atomic Production Promotion — November 30, 2026
-
-`models/valuation.py` (`resolve_period_locked_flow_col`, `pick_period_locked_cash_flows`) and `models/wide_net_scoreboard.py` lock core income and cash-flow lines (`Revenue`, `Operating_Income`, `Net_Income`, `Operating_Cash_Flow`, `Capital_Expenditures`, `Free_Cash_Flow`, `Stock_Based_Compensation`) strictly to one authoritative period (`TTM` when active, else latest `FY`—zero stale-`FY` backfills) and fail closed (`FCF = NR`) on negative same-period `CapEx < 0` or `FCF > OCF + 1e-6`. `Bucket_1_Net_Cash_Floor` is restricted to liquid Net Cash (`>= 50%` with `NCAV > 0`) or Graham NCAV (`>= 50%`) with `>= 24m` cash runway on both `OCF` and `FCF`, while leveraged Tangible Book discounts (`>= 80%`) surface separately via `select_deep_tangible_book_df()` (`68`-column schema preserved). `audit_master_universe_invariants()` gates `promote_candidate_snapshot()` and `validate_publication_bundle()`; `scripts/rebuild_candidate_lake.py --resnapshot-only` and `--promote-only` promoted `5,344` rows (`0` `FCF > OCF` anomalies, `0` leveraged Bucket 1 leaks, `70.8%` period-locked strict-operating `Revenue_TTM_M`, `27` Stage 1 Premier survivors) into `data_lake/bulk/master_universe.sqlite` (`SHA-256: 8db794ce8968`).
 
 </details>
