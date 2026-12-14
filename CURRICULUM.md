@@ -235,7 +235,7 @@ To distinguish routine market pullbacks from systemic liquidity contagion, we mo
                             THE DOUBLE-STACK HARVEST
 ┌──────────────────────────────────────┐      ┌──────────────────────────────────────┐
 │        COLLATERAL FOUNDATION         │  +   │         SYNTHETIC OPTION PUT         │
-│  100% Backed by Live U.S. T-Bills    │      │  Out-of-the-Money (Delta <= -0.15)   │
+│  100% Backed by Live U.S. T-Bills    │      │  OTM (-0.15 <= Delta <= -0.05)       │
 │  No Margin Borrowing / Zero Drag     │      │  Written on Liquid Equity Candidates │
 └──────────────────────────────────────┘      └──────────────────────────────────────┘
                                           ▼
@@ -437,22 +437,19 @@ $$\text{TTM FCF Yield} = \frac{\text{TTM Operating Cash Flow} - \text{TTM Capex}
 
 ## 2. Capital Allocation & The Dry Powder Mandate
 > **📌 The Disciplined Sizing Rule & Tobin's Separation Theorem:**
-> * We enforce a non-negotiable **10.0% Minimum Cash Floor ($10,000)** at all times.
-> * If Tier 1 (`TIER_1_COMPOUNDERS`) has a 45.0% sleeve target (5.5% target per stock) and Cash Cow / Deep Value (`TIER_DEEP_VALUE_CASH_COW`) has a 25.0% sleeve target (3.5% target per stock), and only 3 Tier 1 stocks pass our screens:
->   * We allocate $3 \times 5.5\% = 16.5\%$ of the portfolio across those 3 stocks.
->   * We **DO NOT** divide the remaining 28.5% across those 3 stocks.
->   * The unallocated sleeve capital **remains in the Treasury Floor Reserve as dry powder earning the live 13-week T-Bill rate (`^IRX`)**, generating passive daily cash flow while waiting patiently for new qualifying pitches.
-> * Pending buy limit-order obligations are subtracted from uncommitted cash when enforcing the 10.0% minimum cash floor, and a 30-day stop-loss wash-sale cooldown blocks immediate re-entry after a stop exit.
+> * We enforce a non-negotiable **10.0% Minimum Cash Floor ($10,000)** at all times, completing an exact **100.0% (`$100K`)** capital envelope: **65.0% Core Operating Sleeve** (shared by `TIER_1_COMPOUNDERS` at `5.5%/7%` and `TIER_DEEP_VALUE_CASH_COW` at `3.5%/5%`) + **20.0% Turnarounds** (`2.8%/3.5%`) + **5.0% Speculative Net-Nets** (`1.0%/1.5%`, including `<= 1.0%` Quarantined sub-cap) + **10.0% T-Bill Dry Powder Floor**.
+> * If only 3 Tier 1 stocks pass our screens, we allocate $3 \times 5.5\% = 16.5\%$ across those 3 stocks—we **DO NOT** divide remaining Core sleeve headroom across them. All unallocated sleeve capital **remains in the Treasury Floor Reserve as dry powder earning the live 13-week T-Bill rate (`^IRX`)**.
+> * OCO-deduplicated pending buy obligations (`compute_pending_buy_encumbrance_usd`, counting `max(T2, T2_UP)` rather than double-counting OCO siblings) are subtracted from uncommitted cash when enforcing the 10.0% minimum cash floor, and a 30-day stop-loss wash-sale cooldown blocks immediate re-entry after a stop exit.
 > * **Fail-Closed Verification & Complete-Math Gate:** Stage 1 (`select_stage1_convergence_df`) and Stage 3 (`calculate_stage3_position_sizing`) require complete, unfabricated forensic math (`Share_Price > 0`, `Piotroski_F_Score`, `Altman_Z_Score`, `FCF_to_Price_Yield_Pct`, `Revenue_TTM_M`), live/cached spot price, and 30-day trading volume without static ticker lists, price/volume tables, or default scores. Any finalist missing required forensic math (`MISSING_FORENSIC_MATH`), verified price, or 30d volume is withheld in `unverified_finalists`, leaving 100% of withheld capacity in Treasury Dry Powder; missing `VIX` surfaces `VOLATILITY_DATA_UNAVAILABLE` rather than defaulting to `VIX 18.5`.
-> * **Automatic Ingestion Rule:** When a newly qualified Stage 3 candidate appears in the Morning Briefing, Option 2 (`reconcile_portfolio.py`) automatically evaluates available dry powder and sleeve ceilings. If compliant with the 10% floor, **it queues Tranches 1–3 and allows at most 1 tranche fill per trading day**, preventing Day-1 gap-downs from collapsing all three tranches at once.
+> * **Regime-Paced Automatic Ingestion & Smart Pre-Earnings Event Gate:** Option 2 (`reconcile_portfolio.py`) paces brand-new `T1` openings by macro regime (**Calm:** `3/wk`, **Caution:** `2/wk` when `^VIX >= 23` or `SPY < 200D`, **Stress:** `1/wk` when `^VIX >= 30` or `HY OAS >= 400 bps`) and defers new `T1` entries within `<= 14d` of confirmed earnings if `±EM >= 8%`, `GEX Unwind` is active, or options are `Thin Opts` (allowing quiet `±EM < 8%` prints). On admission, **it queues `25% / 35% OCO / 40%` tranches and allows at most 1 buy fill per trading day**.
 
 ---
 
-## 3. The Volatility-Adjusted 3-Tranche Limit Order Ladder
-Positions are accumulated across three tranches scaled to 14-day Average True Range (`ATR%`) or 30-day Implied Volatility (`IV`), falling back to `-6.0%` and `-12.5%` baselines when volatility history is offline, subject to a **maximum 1 tranche fill per trading day** and **automatic `T2`/`T3` limit re-anchoring to the actual `T1` fill price**:
-1. **Tranche 1 (Baseline Entry — 33.3%):** Baseline market execution upon passing Stage 2 forensic triage; establishes actual entry anchor for `T2` and `T3`.
-2. **Tranche 2 (Support Retest Limit — 33.3%):** Patient limit order placed `-1.0x ATR%` (`-6.0%` baseline, bounded `[3.0%, 15.0%]`) below actual `T1` fill price to capture mean-reversion retests on subsequent sessions (`Day 2+`).
-3. **Tranche 3 (Capitulation Flush Limit — 33.4%):** Deep limit order placed `-2.0x ATR%` (`-12.5%` baseline, bounded `[1.5x Retest, 30.0%]`) below actual `T1` fill price to catch liquidity stop-runs on later sessions (`Day 3+`).
+## 3. The Volatility-Adjusted `25% / 35% OCO / 40%` Ladder
+Positions are accumulated across three tranches scaled to 14-day Average True Range (`ATR%`) or 30-day Implied Volatility (`IV`), falling back to `-6.0%` and `-12.5%` baselines when volatility history is offline, subject to a **maximum 1 buy tranche fill per trading day** and **automatic `T2`/`T2_UP`/`T3` re-anchoring to the actual `T1` fill price**:
+1. **Tranche 1 (Starter Entry — 25.0%):** Light starter execution upon passing Stage 2 forensic triage; limits Day-1 regret while anchoring `T2`/`T2_UP`/`T3`.
+2. **Tranche 2 (Two-Sided OCO — 35.0%):** Places **both** a `-1.0x ATR%` dip limit (`-6.0%` baseline) **and** (when room to run stays `<= 75%` of Target 1) a `+1.0x ATR%` **Confirmed-Close** upside add (`CONFIRM_BUY`). Filling one side automatically cancels the sibling; an upside add ratchets the hard stop tighter (`>= 0.90 × VWAP`) so runners never turn into oversized losses.
+3. **Tranche 3 (Capitulation Flush Limit — 40.0%):** Deep dip-only limit order placed `-2.0x ATR%` (`-12.5%` baseline, bounded `[1.5x Retest, 30.0%]`) below actual `T1` fill price to catch liquidity flushes on later sessions.
 
 ---
 
@@ -654,6 +651,11 @@ Backlog Task 4 validates the full archived SEC bulk universe in an isolated stag
 
 * **4-Layer Earnings Proximity & Options Unwind Pipeline (`models/earnings_proximity.py`, `ingestion/earnings_calendar.py`, `data_lake/earnings_calendar_cache.json`):** Added a deterministic, zero-fabrication pre-earnings calendar and options-liquidity cache (`yfinance` upcoming earnings dates + `SchwabClient` 0–45 DTE OPRA chains filtered strictly to standard 100-share contracts). Inside the `≤ 14d` pre-earnings window, liquid option chains (`Call OI ≥ 1,000` with verified `bid > 0` 60/30/10 ATM straddle Expected Move) display `ER: Xd ⚠️ (±EM%)`, escalating to `ER: Xd ⚠️ (±EM% | GEX Unwind)` (`\|` escaped in Markdown tables) when gross `0–45 DTE` `$|GEX(1%)| ≥ 0.5%` of 30-day ADDV; chains below `1,000` Call OI or lacking two-sided ATM quotes fail closed to `(Thin Opts)`, dates `> 14d` out show `ER: XXd`, and unconfirmed/stale dates show `ER: N/A`.
 * **Strict Warning-Only Rollout (`reporting/morning_briefing_section.py`, `strategies/position_sizing_and_execution.py`, `reporting/ssr_executive.py`, `run_ssr_v2.py`):** Surfaced the `Earnings` column across Engine `3A`, `3B`, `3C`, Stage 3 execution tables, and Executive Card Level 1 (`Earnings Catalyst:`) alongside synchronized Kramdown scorecard/methodology guides—enforcing zero auto-blocking or mutation of `$100K` portfolio sizing, shares, tranches, or stops.
+
+### Track B: Option 5 Weekly Learning Engine Upgrade (Capital-Weighted Attribution, Failure Tagger & Graveyard Guardrail) — December 14, 2026
+
+* **Persistent Calibration Archive & Week-over-Week Drift (`strategies/learning_retro.py`, `reporting/learning_retro_report.py`, `scripts/run_weekly_learning_retro.py`):** Upgraded Option `5` to upsert weekly counterfactual and options calibration snapshots idempotently by `as_of_date` into `data_lake/weekly_calibration_history.jsonl`, compute week-over-week expectancy/alpha/win-rate drift (`Section 1b`), and generate `reports/Weekly_Calibration_Log.md` with a collapsible Retired `shadow/` Graveyard Guardrail Ledger (`RETIRED_ANTI_PATTERN` mechanisms fetched read-only from `shadow_lab.sqlite` so Decision Docket proposals and research ideas do not repeat falsified hypotheses).
+* **Dollar-Weighted Attribution, Age Buckets & Failure-Mode Tagger:** Added `$100K`-faithful deployed-capital Dollar-Weighted Return ($R_{\text{DW}} = \frac{\sum \text{PnL}}{\sum \text{Deployed}} \times 100\%$) alongside Equal-Weighted returns (`Section 2e`), `0–14d` / `15–30d` / `31–60d` / `61d+` holding-age buckets, deterministic root-cause loss classification (`EARNINGS_OR_OVERNIGHT_GAP`, `MARKET_BETA_DRAG`, `SLOW_BLEED_DRIFT`, `SHARP_IDIOSYNCRATIC_FLUSH`, `MILD_DRAWDOWN_NOISE` in `Section 2f`), and read-only curation of `1–3` anomaly-matched unwired Practitioner concepts for isolated `shadow/` research (`Section 5c` — `ZERO AUTO-EDITS` to live strategy rules).
 
 
 

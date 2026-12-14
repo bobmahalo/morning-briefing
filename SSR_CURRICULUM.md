@@ -96,8 +96,9 @@ Every stock is classified through a strict **top-down veto cascade** (`reporting
                                                                             ▼               ▼
                                                                  🔴 TIER_QUARANTINED ┌──────────────────────────────┐
                                                                                      │ Gate 4: Compounder vs Cash   │
-                                                                                     │ Cow (Piot>=7, FCF Yield>=10%,│
-                                                                                     │ SBC Yield>=5%, Structural)?  │
+                                                                                     │ Cow (FCF>=10%, SBC>=5%,      │
+                                                                                     │ Piot>=6 & ROIC>=15% -> T1;   │
+                                                                                     │ Piot>=7 & ROIC<15% -> Cow)?  │
                                                                                      └──────┬───────────────┬───────┘
                                                                                         YES │               │ NO
                                                                                             │               ▼
@@ -107,27 +108,27 @@ Every stock is classified through a strict **top-down veto cascade** (`reporting
                                                                                             │      └──────┬───────────────┬───────┘
                                                                                             │         YES │               │ NO
                                                                                             │             ▼               ▼
-                                                                                            │  🔵 TIER_3_TURNAROUNDS  ⚪ TIER_UNSUITABLE_PASS
-                                                                                            │  (20% Sleeve|2.8% Tgt) (0% Allocation / PASS)
+                                                                                            │  🔵 TIER_3_TURNAROUNDS  🪙 Cow/⚪ PASS
+                                                                                            │  (20% Sleeve|2.8% Tgt) (Piot>=6 FCF>0/0%)
                                                                                             ▼
                                                                              ┌──────────────────────────────┐
-                                                                             │ ROIC >= 15% AND Reinvest > 0?│
+                                                                             │ ROIC >= 15% (Piot >= 6)?     │
                                                                              └──────┬───────────────┬───────┘
                                                                                 YES │               │ NO
                                                                                     ▼               ▼
                                                                     🟢 TIER_1_COMPOUNDERS  🪙 TIER_DEEP_VALUE_CASH_COW
-                                                                    (65% Sleeve | 5.5% Tgt)(3.5% Target / 5.0% Cap)
+                                                                    (65% Core | 5.5% Tgt)  (65% Core | 3.5% Tgt)
 ```
 
 ### Portfolio Sleeve & Per-Ticker Risk Budgeting (`strategies/position_sizing_and_execution.py`)
 
 | Archetype Badge | Tier Key | Sleeve Target | Per-Stock Target ($100k Book) | Hard Risk Ceiling | Economic Rationale & Time Horizon |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| **🟢 CORE STRUCTURAL OPERATING COMPOUNDER** | `TIER_1_COMPOUNDERS` | `65.0%` | `5.5%` (`$5,500`) | `7.0%` | Cash comes from genuine operating margins, 3-year median ROIC ≥ 15%, positive reinvestment, net cash, and share buybacks. **Time is your ally.** |
-| **🪙 CASH COW / DEEP VALUE PLAY** | `TIER_DEEP_VALUE_CASH_COW` | `7.0%` | `3.5%` (`$3,500`) | `5.0%` | High FCF yield (≥ 10.0%) and structural profits, but mature operations with lower ROIC (< 15%) or limited reinvestment. Held for multiple mean reversion. |
+| **🟢 CORE STRUCTURAL OPERATING COMPOUNDER** | `TIER_1_COMPOUNDERS` | `65.0% Shared Core` | `5.5%` (`$5,500`) | `7.0%` | Durable multi-cycle 5Y/3Y ROIC ≥ 15%, FCF ≥ 10%, Piotroski ≥ 6, net cash/low debt, and buybacks (CapEx warning stays visible as Level 2 flag). **Time is your ally.** |
+| **🪙 CASH COW / DEEP VALUE PLAY** | `TIER_DEEP_VALUE_CASH_COW` | `65.0% Shared Core` | `3.5%` (`$3,500`) | `5.0%` | High FCF yield (≥ 10.0%, Piotroski ≥ 7) or positive FCF net-cash value (`Piotroski ≥ 6`) with lower ROIC (< 15%). Shares the `$65K` Core sleeve with Compounders. |
 | **🔵 MICRO-TURNAROUND & VALUE CATALYST** | `TIER_3_TURNAROUNDS` | `20.0%` | `2.8%` (`$2,800`) | `3.5%` | Beaten-down cyclical or turnaround with ≥ 8% FCF yield or verified C-Suite Form 4 cluster buying. |
-| **🟡 BENJAMIN GRAHAM NET-NET ARBITRAGE** | `TIER_2_NET_NETS` | `5.0%` | `1.0%` (`$1,000`) | `1.5%` | Classic *cigar butt* trading at a strict 33% discount to Net Current Asset Value (Price ≤ 0.67 × NCAV). Because operations may be shrinking, **time is your enemy**—diversify in small 1% positions and sell at NCAV/TBV re-rating. |
-| **🔴 QUARANTINED / ACCOUNTING MIRAGE RISK** | `TIER_QUARANTINED` | `0%` (Excluded) | `≤ 1.0%` (`≤ $1,000`) | `1.0%` | Triggered by SEC regulatory red flags (NT filings, 8-K restatements), accounting manipulation (M > -1.78), material working capital liquidation (> 20% of OCF), or operational insolvency (Z < 1.81). |
+| **🟡 BENJAMIN GRAHAM NET-NET ARBITRAGE** | `TIER_2_NET_NETS` | `5.0% Speculative` | `1.0%` (`$1,000`) | `1.5%` | Classic *cigar butt* trading at a strict 33% discount to NCAV (Price ≤ 0.67 × NCAV). Shares the `$5K` speculative sleeve (incl. `≤ 1%` Quarantined sub-cap). |
+| **🔴 QUARANTINED / ACCOUNTING MIRAGE RISK** | `TIER_QUARANTINED` | `≤ 1.0% Sub-Cap` | `≤ 1.0%` (`≤ $1,000`) | `1.0%` | Triggered by SEC regulatory red flags (NT filings, 8-K restatements), accounting manipulation (M > -1.78), working capital liquidation (> 20% OCF), or operational insolvency (Z < 1.81 without Net-Cash shield). |
 | **⚪ UNSUITABLE / PASS** | `TIER_UNSUITABLE_PASS` | `0%` | `$0.00` (`0.0%`) | `0.0%` | Fails minimum liquidation floor, structural earnings power, or return-on-capital hurdle criteria. Zero allocation; capital preserved in Treasury T-Bills. |
 | **💵 U.S. T-BILLS / DRY POWDER FLOOR** | `CASH_RESERVE` | `10.0%+` | Baseline + Unfilled Sleeve | `100.0%` | Under **Tobin's Separation Theorem**, any unfilled sleeve capital remains in U.S. T-Bills rather than over-concentrating surviving picks. |
 
@@ -232,14 +233,14 @@ $$\text{Factor Percentile}_i = \text{pct\_rank}_{\text{peer}}\!\left(\frac{1}{|M
 
 ## 4. Deterministic 3-Tranche Limit Order Ladder & Valuation Exits
 
-### A. The 3-Tranche Accumulation Ladder (`build_3_tranche_ladder`)
-Avoid market-buying 100% of an allocation on day one. Every position is split into three mathematical tranches with a **maximum 1 tranche fill per trading day** and **`T2`/`T3` limit targets re-anchored proportionally to the actual `T1` fill price**:
+### A. The `25% / 35% OCO / 40%` Accumulation Ladder (`build_3_tranche_ladder`)
+Avoid full-porting on Day 1. Every position splits into `25% / 35% / 40%` tranches with a **maximum 1 buy tranche fill per trading day**, **`T2`/`T2_UP`/`T3` targets re-anchored proportionally to the actual `T1` fill price**, **Regime-Aware Weekly Pacing** (`Calm 3/wk`, `Caution 2/wk`, `Stress 1/wk`), and the **Smart Pre-Earnings Event Gate** (`<= 14d` defers `±EM >= 8%`, `GEX Unwind`, or `Thin Opts`):
 
 | Tranche | Order Type | Entry Price Formula | Weight | Tactical Purpose |
-| :---: | :---: | :---: | :---: | :--- |
-| **T1** | `MARKET / LIMIT` | Spot Price | `33.3%` | **Baseline Entry:** Establishes immediate exposure once the forensic audit passes and sets the entry anchor for `T2`/`T3`. |
-| **T2** | `GTC LIMIT` | `T1_Fill × (1 - Discount_retest)` | `33.3%` | **Support Retest Bid:** Scaled dynamically to 1.0× ATR or 30-day Implied Volatility (minimum -6.0% baseline default), eligible on Day 2+ after `T1`. |
-| **T3** | `GTC LIMIT` | `T1_Fill × (1 - Discount_flush)` | `33.4%` | **Capitulation Wick Bid:** Scaled dynamically to 2.0× ATR or 30-day Implied Volatility (minimum -12.5% baseline default), eligible on Day 3+ after `T2`. |
+| :---: | :---: | :--- | :---: | :--- |
+| **T1** | `MARKET / LIMIT` | Spot Price | `25.0%` | **Light Starter Entry:** Limits Day-1 regret while anchoring `T2`, `T2_UP`, and `T3`. |
+| **T2 (OCO)** | `GTC LIMIT` **OR** `CONFIRM_BUY` | `T1_Fill × (1 - d)` **OR** `T1_Fill × (1 + d)` (`≤ 75% T1`) | `35.0%` | **Two-Sided OCO:** Adds on `-1x ATR` dip (`min -6%`) OR confirmed daily close `>= +1x ATR` (capped `<= 75% Target 1`, ratcheting hard stop `>= 0.90 × VWAP`) so runners never stay tiny. |
+| **T3** | `GTC LIMIT` | `T1_Fill × (1 - Discount_flush)` | `40.0%` | **Capitulation Wick Bid:** Dip-only bid scaled to `2.0× ATR` (`min -12.5%` baseline) to catch liquidity flushes. |
 
 * **Full-Fill Blended Cost Basis (VWAP):** Computed strictly from integer-share planned/filled cost so small allocations on high-priced equities cannot inflate VWAP above spot via fractional-share truncation:
   $$\text{VWAP}_{\text{ladder}} = \frac{\sum (\text{Target Shares}_i \times \text{Target Price}_i)}{\sum \text{Target Shares}_i}$$

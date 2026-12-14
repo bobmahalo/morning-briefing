@@ -1,5 +1,5 @@
 # ⚡ Antigravity Morning TL;DR
-**Market Date:** `2026-12-11` | **Updated:** `2026-12-14 14:45 UTC` | **Read Time:** ~30 Seconds
+**Market Date:** `2026-12-11` | **Updated:** `2026-12-14 17:55 UTC` | **Read Time:** ~30 Seconds
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [⚡ TL;DR](https://bobmahalo.github.io/morning-briefing/TLDR.html) | [📈 $100K Model Portfolio](https://bobmahalo.github.io/morning-briefing/PORTFOLIO.html) | [🎯 Tactical Dip Radar](https://bobmahalo.github.io/morning-briefing/TACTICAL_DIP.html) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/)  
 [🎓 Master Curriculum](https://bobmahalo.github.io/morning-briefing/CURRICULUM.html) | [🔬 SSR Executive Curriculum](https://bobmahalo.github.io/morning-briefing/SSR_CURRICULUM.html) | [📘 Tactical Dip Curriculum](https://bobmahalo.github.io/morning-briefing/TACTICAL_CURRICULUM.html) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
@@ -29,7 +29,10 @@
 ## 2. Getting Paid to Wait (0–2 Safest Option Plays Only)
 *At most 2 cleanest cash-backed puts (tight spreads, no earnings before expiry, safest strikes)—aiming for a calm bonus above `4.26%` T-Bills, never forcing `1%/month` ([full watchlist →](https://bobmahalo.github.io/morning-briefing/)).*
 
-> **🟢 Stay in Safe Cash (`4.26%` 3-Month T-Bills) — `0` clean option plays today.** No contracts cleared our tight-spread, no-earnings, safest-strike checks today. Doing nothing in U.S. Treasury Bills already beats most high-yield savings accounts with zero stock risk—or inspect the wider-spread watchlist in the [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/).
+| Ticker | Today's Play | Plain-English Summary & The Catch |
+| :--- | :--- | :--- |
+| **`PFG`** *(stock at `$91.55`)* | Sell `$65.00` Put (`32d`) — pays `$65` | Sets aside `$6,500` cash (`100` shares × `$65.00`) earning `4.26%` T-Bill interest plus `$65` paid upfront (`~15.7%/yr` annualized with T-Bills if unassigned). **The catch:** if `PFG` finishes below `$65.00` in `32` days, you must buy `100` shares at `$65.00` even if it drops lower. |
+| **`CBOE`** *(stock at `$368.20`)* | Sell `$320.00` Put (`32d`) — pays `$180` | Sets aside `$32,000` cash (`100` shares × `$320.00`) earning `4.26%` T-Bill interest plus `$180` paid upfront (`~10.7%/yr` annualized with T-Bills if unassigned). **The catch:** if `CBOE` finishes below `$320.00` in `32` days, you must buy `100` shares at `$320.00` even if it drops lower. |
 
 ---
 
