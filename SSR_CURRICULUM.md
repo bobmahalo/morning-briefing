@@ -239,8 +239,8 @@ Avoid full-porting on Day 1. Every position splits into `25% / 35% / 40%` tranch
 | Tranche | Order Type | Entry Price Formula | Weight | Tactical Purpose |
 | :---: | :---: | :--- | :---: | :--- |
 | **T1** | `MARKET / LIMIT` | Spot Price | `25.0%` | **Light Starter Entry:** Limits Day-1 regret while anchoring `T2`, `T2_UP`, and `T3`. |
-| **T2 (OCO)** | `GTC LIMIT` **OR** `CONFIRM_BUY` | `T1_Fill × (1 - d)` **OR** `T1_Fill × (1 + d)` (`≤ 75% T1`) | `35.0%` | **Two-Sided OCO:** Adds on `-1x ATR` dip (`min -6%`) OR confirmed daily close `>= +1x ATR` (capped `<= 75% Target 1`, ratcheting hard stop `>= 0.90 × VWAP`) so runners never stay tiny. |
-| **T3** | `GTC LIMIT` | `T1_Fill × (1 - Discount_flush)` | `40.0%` | **Capitulation Wick Bid:** Dip-only bid scaled to `2.0× ATR` (`min -12.5%` baseline) to catch liquidity flushes. |
+| **T2 (OCO)** | `GTC LIMIT` **OR** `CONFIRM_BUY` | `T1_Fill × (1 - d)` **OR** `T1_Fill × (1 + d)` (`≤ 75% T1`) | `35.0%` | **Two-Sided OCO:** Adds on `-1x` `1d` daily ATR (`3%–10%`) dip OR confirmed daily close `>= +1x ATR` (`<= 75% Target 1`, persisting `-10%` VWAP hard stop across subsequent `T3` fills; auto-cancelled if Target 1 hits first). |
+| **T3** | `GTC LIMIT` | `T1_Fill × (1 - Discount_flush)` | `40.0%` | **Capitulation Wick Bid:** Dip-only bid scaled to `2.0× 1d ATR` (`<= 20%` bounded; `-12.5%` baseline offline); pre-`T3` hard stops seat `<= T3 × 0.97` so flush bids fill first. |
 
 * **Full-Fill Blended Cost Basis (VWAP):** Computed strictly from integer-share planned/filled cost so small allocations on high-priced equities cannot inflate VWAP above spot via fractional-share truncation:
   $$\text{VWAP}_{\text{ladder}} = \frac{\sum (\text{Target Shares}_i \times \text{Target Price}_i)}{\sum \text{Target Shares}_i}$$
@@ -252,25 +252,24 @@ Exit targets adapt dynamically to the stock's archetype so you don't hold a deca
    * **Target 2 (Sell 50%):** 100% of **Tangible Book Value (TBV)** (or +65.0% re-rating fallback).
    * **Hard Stop:** -20.0% anchored to blended VWAP. Immediate exit if quarterly operational burn erodes > 20% of Net Current Assets.
    * **Catastrophic Stop:** Non-negotiable liquidation at -25.0% from VWAP.
-2. **For Compounders (`TIER_1_COMPOUNDERS` — Formula-Driven Anchors, Zero Hardcoded Targets):**
-   * **Target 1 (Scale 50%):** Formula-anchored to the **10.0% Ex-Cash FCF Yield boundary**:
-     $$P_{\text{Target 1}} = \frac{\text{FCF}_{\text{TTM/Sh}}}{0.10} + \max(0, \text{Net Cash/Sh})$$
+2. **For Compounders (`TIER_1_COMPOUNDERS` — SBC-Adjusted Owner FCF Anchors, Zero Hardcoded Targets):**
+   * **Target 1 (Scale 50%):** Formula-anchored to the **10.0% Ex-Cash Owner FCF Yield boundary**:
+     $$P_{\text{Target 1}} = \frac{\text{Owner FCF}_{\text{TTM/Sh}}}{0.10} + \max(0, \text{Net Cash/Sh})$$
      *(Note: `+30.0%` fair-value re-rating serves strictly as an unverified fallback).*
-   * **Target 2 (Scale remaining 50%):** Formula-anchored to the **8.0% FCF Yield exit trigger or Zero-Growth Intrinsic Value**:
-     $$P_{\text{Target 2}} = \max\left(P_{\text{Zero-Growth DCF}},\; \frac{\text{FCF}_{\text{TTM/Sh}}}{0.08} + \max(0, \text{Net Cash/Sh})\right)$$
+   * **Target 2 (Scale remaining 50%):** Formula-anchored to the **8.0% Owner FCF Yield exit trigger or Zero-Growth Owner Intrinsic Value**:
+     $$P_{\text{Target 2}} = \max\left(P_{\text{Zero-Growth Owner IV}},\; \frac{\text{Owner FCF}_{\text{TTM/Sh}}}{0.08} + \max(0, \text{Net Cash/Sh})\right)$$
      *(Note: `+65.0%` zero-growth convergence serves strictly as an unverified fallback).*
-   * **Trailing FCF Hold:** Maintain remainder as long as TTM FCF Yield ≥ 10.0% and shares decline; exit if FCF yield < 8.0%.
-   * **Safety Stop Loss:** -15.0% anchored strictly to blended VWAP.
+   * **Trailing Owner FCF Hold:** Maintain remainder as long as TTM Owner FCF Yield ≥ 10.0% and shares decline; exit if Owner FCF yield < 8.0%.
+   * **Safety Stop Loss:** -15.0% anchored strictly to blended VWAP (seated safely `<= T3 × 0.97` pre-`T3`, or ratcheted to `-10.0%` after `T2_UP`).
    * **Catastrophic Stop:** Non-negotiable immediate market liquidation at -25.0% from VWAP, strictly overriding any delay for quarterly SEC filings.
 3. **For Turnarounds (`TIER_3_TURNAROUNDS`):**
-   * **Target 1 (Scale 50%):** Tangible Asset / C-Suite Turnaround Target (**+35.0%**).
+   * **Target 1 (Scale 50%):** Tangible Asset / C-Suite Turnaround Target (**+35.0%**, requiring `>= 1` C-Suite buyer; Director-only labeled `DIR_BUY`).
    * **Target 2 (Full Exit 50%):** Catalyst Exuberance Target (**+75.0%**).
-   * **Safety Stop Loss:** -20.0% anchored strictly to blended VWAP.
+   * **Safety Stop Loss:** -20.0% anchored strictly to blended VWAP (seated `<= T3 × 0.97` pre-`T3`).
    * **Catastrophic Stop:** Non-negotiable liquidation at -25.0% from VWAP.
-4. **For Cash Cows / Deep Value (`TIER_DEEP_VALUE_CASH_COW`):**
-   * **Target 1 (Scale 50%):** Cash Multiple Re-Rating Target (**+25.0%**).
-   * **Target 2 (Scale 50%):** Full Historical Valuation Exit (**+50.0%**).
-   * **Safety Stop Loss:** -15.0% anchored strictly to blended VWAP.
+4. **For Cash Cows (`3A >= 10% FCF`) vs. Net-Cash Value (`3B < 10% FCF` — `TIER_DEEP_VALUE_CASH_COW`):**
+   * **Cash Cows (`3A >= 10%` Entry FCF):** Target 1 **+25.0%**, Target 2 **+50.0%**, exit if TTM FCF Yield degrades `< 8.0%`; structural stop -15.0% from VWAP (`<= T3 × 0.97` pre-`T3`).
+   * **Net-Cash Value (`3B < 10%` Entry FCF — `NET_CASH_VALUE_REVERSION`):** Asset/mean-reversion targets (**+25.0% / +50.0% / TBV**); exit if core EBIT turns negative or net-cash cushion erodes `>= 20%` (no `< 8.0%` FCF-yield exit trap).
 5. **Universal Elevated Volume Exit Trigger:**
    * If 30-day volume surges to **≥ 3.0× normal ADDV** while price reaches historical valuation corridor upper bounds, scale 33%–50% directly into elevated market liquidity.
 6. **The Strength vs. Weakness Exit Asymmetry (Mean-Reversion Integrity):**
@@ -686,7 +685,12 @@ Backlog Task 4 validates the full archived SEC bulk universe in an isolated stag
 ### Phase 2: Pre-Earnings Countdown (`ER: XXd`) & Options-Gated `GEX Unwind` Badge — December 13, 2026
 
 * **4-Layer Earnings Proximity & Options Unwind Pipeline (`models/earnings_proximity.py`, `ingestion/earnings_calendar.py`, `data_lake/earnings_calendar_cache.json`):** Added a fail-closed, backward-compatible earnings calendar and 0–45 DTE standard-OPRA options snapshot pipeline (`yfinance` dates + `SchwabClient` chains). Dates `> 14d` away display `ER: XXd`; unconfirmed or stale dates display `ER: N/A`; dates `≤ 14d` display `ER: Xd ⚠️ (±EM%)` (`60/30/10` ATM straddle Expected Move requiring `bid > 0`) when `Call OI ≥ 1,000`, escalating to `ER: Xd ⚠️ (±EM% | GEX Unwind)` when `0–45 DTE` gross `$|GEX(1%)| ≥ 0.5%` of 30d ADDV, or falling back to `(Thin Opts)` when options are thin/unavailable.
-* **Strict Warning-Only Rollout (`reporting/ssr_executive.py`, `run_ssr_v2.py`, `reporting/morning_briefing_section.py`, `strategies/position_sizing_and_execution.py`):** Surfaced `Earnings Catalyst:` in SSR Executive Card Level 1 and the `Earnings` column across Engine `3A`/`3B`/`3C` and Stage 3 tables alongside updated Kramdown guides, while preserving 100% invariant `$100K` sizing, tranche ladders, and stop levels.
+### Zone B Morning Briefing Integrity Audit & Execution Calibration — December 14, 2026
+
+* **Live Section 1 Universe, Earnings Routing & Tail-Skew Gate:** Yield Stacker pulls live SEC operating stocks from `master_universe.sqlite` (`MCap >= $1B`, `FCF >= 6%` or `EBIT/EV >= 8%`, `Piotroski >= 6`, Financials/REITs `SIC 6000–6799` excluded), refreshes live earnings dates (`Est.` / `Unverified` routed to **Tier 2 Watchlist**), and checks deep-OTM wing IV against `~30d` ATM IV (`-0.50` delta) and `20D` realized vol.
+* **SEC `SIC_Code` Sectors, C-Suite Precision & 3B Core-EBIT Guard:** Stage 3 `20%` GICS sector caps resolve deterministically from SEC `SIC_Code` (`LRN`/`PYPL` cache drift eliminated), Stage 3 sizes all actionable `3A + 3B` survivors with Macro Weather postures kept inside `65/20/5/10`, `Bucket_4_Cluster_Insider_Buy` / `INSIDER` / Tier 3 require `>= 1` C-Suite buyer (`DIR_BUY` badge for Director-only), and negative-5Y-FCF / weak-EBIT spikes (`CRON`) demote to Engine `3C`.
+* **Owner-FCF Exits, 3B Split, `1d` Daily ATR & `T2_UP` OCO Lifecycle (`strategies/position_sizing_and_execution.py`, `strategies/portfolio_tracker.py`):** Compounder exits anchor to SBC-adjusted Owner FCF and `Zero-Growth Owner IV`; `< 10%` Engine `3B` Net-Cash Value moves onto `NET_CASH_VALUE_REVERSION` without the `< 8%` FCF-yield exit trap; ladders prefer `1d` daily ATR (`3%–10%` `T2`, `<= 20%` `T3`) with pre-`T3` hard stops seated `<= T3 × 0.97`; `Target 1` hitting first auto-cancels pending `T2_UP`; and a `T2_UP` fill persists the tightened `-10.0%` VWAP hard stop across subsequent `T3` fills and candles.
+
 
 
 
