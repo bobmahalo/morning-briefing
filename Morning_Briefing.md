@@ -1,5 +1,5 @@
 # ☕ Antigravity Morning Briefing: Macro, Volatility & Screened Issuers
-**Generated:** `2026-12-24 04:46 HST · 09:46 EST · 14:46 UTC` | **Quote Regime:** `LIVE RTH` | **Data Budget:** `$0/mo` Primary Feeds Only
+**Generated:** `2026-12-28 04:44 HST · 09:44 EST · 14:44 UTC` | **Quote Regime:** `OPENING BELL — SPREADS SETTLING` | **Data Budget:** `$0/mo` Primary Feeds Only
 
 [☕ Daily Morning Briefing](https://bobmahalo.github.io/morning-briefing/) | [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/) | [🗄️ Open SEC Data Lake](https://bobmahalo.github.io/morning-briefing/DATA_LAKE.html)
 
@@ -11,11 +11,11 @@
 
 ## ☕ Daily Market Read — *Defensive Stress — Structural Vetoes Active*
 
-On the surface, equity volatility has cooled from recent stress, yet primary trend structure remains unreclaimed. SPY closed the last completed session at $734.44 (trading near $738.07 live RTH)—0.3% below its $736.72 200D SMA (-5.7% off 52W highs), while sitting 9.0% above its $674.01 100W floor. VIX has de-escalated to 15.68 (-56.3% off its 35.89 60D peak) with VIX/VIX3M back in calm contango (0.82x), even as broader risk proxies remain in deeper drawdown (QQQ -10.8% at 29.4% 20D RV; IWM -12.6% at 19.6% RV). Aggregate U.S. equity valuation remains historically elevated at 242.1% of nominal GDP ($80.05T total CIK-deduped U.S. equity cap).
+Primary equity trend structure remains intact above long-term institutional moving averages. SPY closed the last completed session at $740.23—0.4% above its $737.04 200D SMA (-5.0% off 52W highs), while sitting 9.6% above its $675.33 100W floor. VIX has de-escalated to 14.82 (-58.7% off its 35.89 60D peak) with VIX/VIX3M back in calm contango (0.79x), even as broader risk proxies remain in deeper drawdown (QQQ -10.4% at 29.2% 20D RV; IWM -12.1% at 19.5% RV). Aggregate U.S. equity valuation remains historically elevated at 243.7% of nominal GDP ($80.60T total CIK-deduped U.S. equity cap).
 
-Under the hood, options markets are not compensating short-volatility risk: SPY implied volatility at 10.8% sits 10.1 vol points below 20D realized volatility (20.9% RV; -10.1% VRP), and across the 25 screened issuers below, 9 liquid names also carry negative VRP while 7 clear positive-VRP liquidity criteria. The active Dec/Jan Unpin Window (Monthly OpEx 2027-01-15) and shortened holiday liquidity can temporarily compress front-end implied volatility via self-limiting dealer hedging flows ahead of January positioning resets. High-yield credit spreads sit at 358 bps and tightening—elevated concavity (42 bps below the 400 bps structural tripwire), while the CCC distressed tail sits at 1,341 bps (18.17% effective yield), and Moody's BAA10Y (158.0 bps) sits just below its 159.2 bps 200D average. Across macro plumbing, the 10Y Treasury yields 5.03% (+2.86% TIPS real hurdle), Fed policy is tightening at 4.00%–4.25%, Fed net liquidity is expanding at $5.89T (+$66B over 30D), and FINRA margin leverage (3.19x Free Cash, -6.0% MoM) is in an active deleveraging unwind.
+Under the hood, options markets are not compensating short-volatility risk: SPY implied volatility at 14.8% sits 6.2 vol points below 20D realized volatility (21.0% RV; -6.2% VRP), and across the 22 screened issuers below, 6 liquid names also carry negative VRP while 10 clear positive-VRP liquidity criteria. The active Dec/Jan Unpin Window (Monthly OpEx 2027-01-15) and shortened holiday liquidity can temporarily compress front-end implied volatility via self-limiting dealer hedging flows ahead of January positioning resets. High-yield credit spreads sit at 355 bps and tightening—elevated concavity (45 bps below the 400 bps structural tripwire), while the CCC distressed tail sits at 1,332 bps (18.11% effective yield), and Moody's BAA10Y (158.0 bps) sits just below its 159.1 bps 200D average. Across macro plumbing, the 10Y Treasury yields 5.04% (+2.87% TIPS real hurdle), Fed policy is tightening at 4.00%–4.25%, Fed net liquidity is expanding at $5.89T (+$66B over 30D), and FINRA margin leverage (3.19x Free Cash, -6.0% MoM) is in an active deleveraging unwind.
 
-On the mechanical dashboard, active structural vetoes (Scheduled holiday half-day session — holiday VIX decay artifact & thin order book.) currently hold SPY deployment gates closed (with SPY dealer GEX placing the zero-gamma flip at $708.58 between the $720.00 Put Wall and $750.00 Call Wall). In the companion safety strip, GLD ($331.31 vs. $362.66 100W SMA) triggers the HYP-16 2-leg secular trap with both bullion and Gold/SPY below their 100W averages, while short-term sovereign reserves yield 4.46% on 3M T-Bills (5.01% state-tax-equivalent at 11%). Across the 25 screened issuers in Section 2, 7 meet all objective zone, earnings-clearance, positive-VRP, and option-liquidity criteria (LRN, INTU, BKNG, CTSH, LII, WSM (+1 more)); 17 carry volatility, thin-options, or 10-K audit flags, and 1 sits locked behind an imminent or unconfirmed earnings window.
+On the mechanical dashboard, active structural vetoes (Thin volume session (SPY vol 0.51x 20D avg < 0.60x) — awaiting full liquidity.) currently hold SPY deployment gates closed (with SPY dealer GEX placing the zero-gamma flip at $721.13 between the $720.00 Put Wall and $755.00 Call Wall). In the companion safety strip, GLD ($332.44 vs. $363.43 100W SMA) triggers the HYP-16 2-leg secular trap with both bullion and Gold/SPY below their 100W averages, while short-term sovereign reserves yield 4.46% on 3M T-Bills (5.01% state-tax-equivalent at 11%). Across the 22 screened issuers in Section 2, 10 meet all objective zone, earnings-clearance, positive-VRP, and option-liquidity criteria (LRN, SIG, PYPL, ADBE, INTU, BKNG (+4 more)); 12 carry volatility, thin-options, or 10-K audit flags.
 
 *Deterministic prose synthesis of Sections 0–2 (`strategies/daily_market_read.py`); objective regime diagnostics for educational reference only.*
 
@@ -23,25 +23,25 @@ On the mechanical dashboard, active structural vetoes (Scheduled holiday half-da
 
 ## Section 0: Market Mood, Total US Equity Capital Flow & Options Climate
 
-> **🇺🇸 TOTAL US MARKET CAP: $80.05T** · `+$655.49B (+0.83%) 1d` · `4,037 of 5,309 companies`  
+> **🇺🇸 TOTAL US MARKET CAP: $80.60T** · `+$558.46B (+0.70%) 1d` · `4,035 of 5,311 companies`  
 > *Flow Basis: Prior Close / Delayed Screener Snapshot (Nasdaq Public Screener) · CIK-Deduplicated (1 primary ticker / SEC CIK)*
 
 | Total US Equity MCap (`$0` CIK-Deduped) | Buffett Indicator (`MCap / Nominal GDP`) | FINRA Margin Debt `% MCap` | Fed Net Liquidity `% MCap` |
 | :---: | :---: | :---: | :---: |
-| **$80.05T** (252 split-guarded) | **242.1%** (`$33.07T` Q3 2026) | **1.70%** (`$1.36T` Nov 2026) | **7.36%** (`$5.89T`) |
+| **$80.60T** (252 split-guarded) | **243.7%** (`$33.07T` Q3 2026) | **1.69%** (`$1.36T` Nov 2026) | **7.31%** (`$5.89T`) |
 
-> **⚡ Options Climate Strip (`LIVE RTH`):** `VIX / VIX3M` *(Prior Close)*: **15.68 / 19.16** (`0.818x (Calm Slope — Contango)`) · `SPY VRP` (`Schwab 29D ATM IV · Live OPRA`): **IV 10.8% vs. 20D RV 20.9% → `-10.1%`** · Vomma Caution: **Clear (`VIX >= 15`)** · **NEGATIVE VRP (IV ≤ 20D RV) · Realized Vol Exceeds Implied Vol**
+> **⚡ Options Climate Strip (`OPENING BELL — SPREADS SETTLING`):** `VIX / VIX3M` *(Prior Close)*: **14.82 / 18.71** (`0.792x (Calm Slope — Contango)`) · `SPY VRP` (`Schwab 32D ATM IV · Prior Settlement`): **IV 14.8% vs. 20D RV 21.0% → `-6.2%`** · Vomma Caution: **⚠️ ACTIVE (`VIX < 15`)** · **NEGATIVE VRP (IV ≤ 20D RV) · Realized Vol Exceeds Implied Vol**
 
 ### 🌐 Global Benchmark Strip (Daily Cross-Asset Pulse)
-> 📸 **PRIOR CLOSE:** Completed-Session Close `2026-12-23` · Fetched 2026-12-24 14:47 UTC
+> 📸 **PRIOR CLOSE:** Completed-Session Close `2026-12-24` · Fetched 2026-12-28 14:44 UTC
 
 | **S&P 500**<br>`^GSPC` | **NASDAQ Comp**<br>`^IXIC` | **Russell 2000**<br>`^RUT` | **US 10Y Yield**<br>`^TNX` | **WTI Crude**<br>`CL=F` | **Gold**<br>`GC=F` | **Bitcoin**<br>`BTC-USD` | **VIX**<br>`^VIX` |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **7,378.4** | **25,029.0** | **2,688.8** | **5.03%** | **$81.29** | **$3,618.60** | **$46,999** | **15.68** |
-| `+0.82% 🟢` | `+1.14% 🟢` | `+0.45% 🟢` | `+2 bps 🔴` | `-3.62% 🟢` | `+0.31% 🟢` | `-2.05% 🔴` | `-1.67 🟢` |
+| **7,430.9** | **25,187.2** | **2,701.4** | **5.03%** | **$80.93** | **$3,646.70** | **$49,187** | **14.82** |
+| `+0.71% 🟢` | `+0.63% 🟢` | `+0.47% 🟢` | `+0 bps ⚪` | `-0.44% 🟢` | `+0.78% 🟢` | `+4.66% 🟢` | `-0.86 🟢` |
 
 ### 🧭 Macro Regime & Economic Vitals
-> 📅 **Macro Vitals Baseline:** As of `2026-12-24` (Current)
+> 📅 **Macro Vitals Baseline:** As of `2026-12-28` (Current)
 
 ```text
 ┌───────────────────────────────────────────────────────────────────────────────────┐
@@ -49,8 +49,8 @@ On the mechanical dashboard, active structural vetoes (Scheduled holiday half-da
 ├───────────────────────────────────────────────────────────────────────────────────┤
 │ • Macro Weather Phase: REFLATION (Growth Accelerating | Inflation Rising)         │
 │ • Fed Net Liquidity:   $5.89T (+$66B 30-Day Trend [Expanding])                    │
-│ • Yield Curve (10Y-2Y): +17 bps (Bear Flattening - Front-End Policy Pressure)     │
-│ • Credit Risk (HY OAS): 358 bps (-33 bps [Tightening]) - Elevated Concavity       │
+│ • Yield Curve (10Y-2Y): +19 bps (Bear Flattening - Front-End Policy Pressure)     │
+│ • Credit Risk (HY OAS): 355 bps (-34 bps [Tightening]) - Elevated Concavity       │
 │ • Margin Debt (FINRA): $1.36T (3.19x Free Cash | -6.0% MoM [Deleveraging Unwind]) │
 │ • Allocation Posture:  60% Core | 15% Turnarounds | 5% Net-Nets | 20% Cash/T-Bill │
 └───────────────────────────────────────────────────────────────────────────────────┘
@@ -61,12 +61,12 @@ On the mechanical dashboard, active structural vetoes (Scheduled holiday half-da
 | **Real GDP Growth** | **+4.3%** | +2.2% | 📈 Accelerating | Annualized real GDP growth (FRED A191RL1Q225SBEA); QoQ pace shift *(Q3 2026)* |
 | **Core CPI Inflation** | **2.9%** | 2.6% | 📈 Accelerating | Ex-Food & Energy YoY (FRED CPILFESL) *(Nov 2026)* |
 | **Core PCE Inflation** | **3.4%** | 3.3% | 📈 Accelerating | Federal Reserve primary Core PCE inflation YoY (FRED PCEPILFE) *(Nov 2026)* |
-| **Fed Funds Rate** | **4.00%–4.25%** | 3.75%–4.00% | 📈 Tightening | Federal Reserve policy target range & EFFR (FRED DFEDTARL/U, DFF) *(2026-12-24)* |
-| **10Y - 2Y Spread** | **+17 bps** | 29 bps | 📉 Bear Flattening | 10Y (5.03%) minus 2Y (4.86%) vs. 30d prior (4.92% / 4.63%) *(2026-12-23)* |
-| **10Y Real Yield (TIPS)** | **+2.86%** | +2.79% | 📈 Restrictive Hurdle | 10Y TIPS Real Yield (Nominal 10Y minus Breakeven Inflation); institutional real discount-rate hurdle (>2.0% compresses high-multiple growth). *(2026-12-23)* |
-| **30Y Mortgage Spread** | **+212 bps (7.15%)** | +219 bps | 📉 Spread Compressing | 30Y Fixed Mortgage (7.15%) minus 10Y Treasury (+212 bps vs. ~170 bps norm); gauges MBS negative convexity and rate-volatility tax. *(2026-12-17)* |
+| **Fed Funds Rate** | **4.00%–4.25%** | 3.75%–4.00% | 📈 Tightening | Federal Reserve policy target range & EFFR (FRED DFEDTARL/U, DFF) *(2026-12-28)* |
+| **10Y - 2Y Spread** | **+19 bps** | 28 bps | 📉 Bear Flattening | 10Y (5.04%) minus 2Y (4.85%) vs. 30d prior (4.91% / 4.63%) *(2026-12-24)* |
+| **10Y Real Yield (TIPS)** | **+2.87%** | +2.79% | 📈 Restrictive Hurdle | 10Y TIPS Real Yield (Nominal 10Y minus Breakeven Inflation); institutional real discount-rate hurdle (>2.0% compresses high-multiple growth). *(2026-12-24)* |
+| **30Y Mortgage Spread** | **+217 bps (7.21%)** | +237 bps | 📉 Spread Compressing | 30Y Fixed Mortgage (7.21%) minus 10Y Treasury (+217 bps vs. ~170 bps norm); gauges MBS negative convexity and rate-volatility tax. *(2026-12-24)* |
 | **Fed Net Liquidity** | **$5.89T** | $5.83T | 📈 +$66B 30D Trend | Net Liquidity Proxy (WALCL - TGA - ON RRP) tracking commercial bank reserve plumbing *(2026-12-16)* |
-| **Credit Risk (HY OAS)** | **358 bps** | 391 bps | 📉 Tightening | ICE BofA US High Yield Index Option-Adjusted Spread (FRED BAMLH0A0HYM2); leading indicator for corporate default risk and market liquidity. *(Dec 22, 2026)* |
+| **Credit Risk (HY OAS)** | **355 bps** | 389 bps | 📉 Tightening | ICE BofA US High Yield Index Option-Adjusted Spread (FRED BAMLH0A0HYM2); leading indicator for corporate default risk and market liquidity. *(Dec 23, 2026)* |
 | **FINRA Margin Debt** | **$1.36T (3.19x Cash)** | $1.45T (3.42x) | 📉 -6.0% MoM (Deleveraging Unwind) | FINRA Rule 4521(d) Margin Debt ($1.36T) vs. Free Credit Cash ($427.1B); structural dry-tinder leverage gauge (monthly, ~3-week lag). *(Nov 2026)* |
 
 <details markdown="1">
@@ -156,54 +156,54 @@ On the mechanical dashboard, active structural vetoes (Scheduled holiday half-da
 </details>
 
 <details markdown="1">
-<summary>🏛️ <b>U.S. Treasury Yield Curve &amp; ICE BofA Corporate Credit Ladder (10Y `5.03%` | BBB Yield `6.21%` | HY OAS `358 bps` — Click to Expand)</b></summary>
+<summary>🏛️ <b>U.S. Treasury Yield Curve &amp; ICE BofA Corporate Credit Ladder (10Y `5.04%` | BBB Yield `6.21%` | HY OAS `355 bps` — Click to Expand)</b></summary>
 
-> **Treasury Yield Curve (US Treasury, as of `2026-12-23`):** `10Y–3M`: `+57 bps` | `10Y–2Y`: `+17 bps` | `30Y–5Y`: `+55 bps`
+> **Treasury Yield Curve (US Treasury, as of `2026-12-24`):** `10Y–3M`: `+58 bps` | `10Y–2Y`: `+19 bps` | `30Y–5Y`: `+57 bps`
 
 | Tenor | Nominal Yield | 30D Prior | 30D $\Delta$ | TIPS Real Yield | Implied Breakeven |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| **1M** | **`4.35%`** | `4.20%` | `+15 bps` | `—` | `—` |
-| **3M** | **`4.46%`** | `4.37%` | `+9 bps` | `—` | `—` |
-| **6M** | **`4.66%`** | `4.45%` | `+21 bps` | `—` | `—` |
-| **1Y** | **`4.75%`** | `4.57%` | `+18 bps` | `—` | `—` |
-| **2Y** | **`4.86%`** | `4.63%` | `+23 bps` | `—` | `—` |
-| **3Y** | **`4.86%`** | `4.69%` | `+17 bps` | `—` | `—` |
-| **5Y** | **`4.87%`** | `4.74%` | `+13 bps` | `+2.69%` | `2.18%` |
-| **7Y** | **`4.93%`** | `4.81%` | `+12 bps` | `+2.77%` | `2.16%` |
-| **10Y** | **`5.03%`** | `4.92%` | `+11 bps` | `+2.86%` | `2.17%` |
-| **20Y** | **`5.45%`** | `5.33%` | `+12 bps` | `+3.11%` | `2.34%` |
-| **30Y** | **`5.42%`** | `5.29%` | `+13 bps` | `+3.26%` | `2.16%` |
+| **1M** | **`4.35%`** | `4.21%` | `+14 bps` | `—` | `—` |
+| **3M** | **`4.46%`** | `4.36%` | `+10 bps` | `—` | `—` |
+| **6M** | **`4.66%`** | `4.46%` | `+20 bps` | `—` | `—` |
+| **1Y** | **`4.77%`** | `4.59%` | `+18 bps` | `—` | `—` |
+| **2Y** | **`4.85%`** | `4.63%` | `+22 bps` | `—` | `—` |
+| **3Y** | **`4.85%`** | `4.67%` | `+18 bps` | `—` | `—` |
+| **5Y** | **`4.86%`** | `4.69%` | `+17 bps` | `+2.70%` | `2.16%` |
+| **7Y** | **`4.93%`** | `4.79%` | `+14 bps` | `+2.77%` | `2.16%` |
+| **10Y** | **`5.04%`** | `4.91%` | `+13 bps` | `+2.87%` | `2.17%` |
+| **20Y** | **`5.46%`** | `5.33%` | `+13 bps` | `+3.13%` | `2.33%` |
+| **30Y** | **`5.43%`** | `5.30%` | `+13 bps` | `+3.27%` | `2.16%` |
 
-> **ICE BofA Corporate Credit Curves (FRED, as of `2026-12-22`):** Broad market benchmark curves across credit tiers (distinct from issuer-specific secondary TRACE trades). `BBB–AAA Quality Spread`: `+74 bps` | `CCC–BB HY Dispersion`: `+1,130 bps`
+> **ICE BofA Corporate Credit Curves (FRED, as of `2026-12-23`):** Broad market benchmark curves across credit tiers (distinct from issuer-specific secondary TRACE trades). `BBB–AAA Quality Spread`: `+74 bps` | `CCC–BB HY Dispersion`: `+1,124 bps`
 
 | Credit Tier (ICE BofA) | OAS (bps) | 7D OAS $\Delta$ | Effective Yield (%) |
 | :--- | :---: | :---: | :---: |
-| **AAA Investment Grade** | **`48 bps`** | `-3 bps` | **`5.65%`** |
+| **AAA Investment Grade** | **`47 bps`** | `-4 bps` | **`5.65%`** |
 | **AA Investment Grade** | **`68 bps`** | `-6 bps` | **`5.74%`** |
-| **Single-A Investment Grade** | **`80 bps`** | `-5 bps` | **`5.80%`** |
-| **BBB Investment Grade (IG Floor)** | **`122 bps`** | `-6 bps` | **`6.21%`** |
-| **Broad IG Corporate Master** | **`97 bps`** | `-6 bps` | **`5.97%`** |
-| **BB High Yield (Cross-Over)** | **`211 bps`** | `-30 bps` | **`6.96%`** |
-| **Single-B High Yield** | **`399 bps`** | `-38 bps` | **`8.82%`** |
-| **CCC & Lower (Distressed Tail)** | **`1,341 bps`** | `-29 bps` | **`18.17%`** |
-| **Broad High Yield Master** | **`358 bps`** | `-33 bps` | **`8.41%`** |
+| **Single-A Investment Grade** | **`80 bps`** | `-6 bps` | **`5.80%`** |
+| **BBB Investment Grade (IG Floor)** | **`121 bps`** | `-8 bps` | **`6.21%`** |
+| **Broad IG Corporate Master** | **`96 bps`** | `-7 bps` | **`5.97%`** |
+| **BB High Yield (Cross-Over)** | **`208 bps`** | `-31 bps` | **`6.94%`** |
+| **Single-B High Yield** | **`396 bps`** | `-41 bps` | **`8.79%`** |
+| **CCC & Lower (Distressed Tail)** | **`1,332 bps`** | `-38 bps` | **`18.11%`** |
+| **Broad High Yield Master** | **`355 bps`** | `-34 bps` | **`8.39%`** |
 
 </details>
 
 <details markdown="1">
-<summary>🪙 <b>Metals, Miners &amp; Dollar Cross-Asset Radar (GDX/GLD `0.2330` | DXY `106.37` | Gold/WTI `44.5x` | GSR `87.3x` — Click to Expand)</b></summary>
+<summary>🪙 <b>Metals, Miners &amp; Dollar Cross-Asset Radar (GDX/GLD `0.2338` | DXY `106.06` | Gold/WTI `45.1x` | GSR `86.0x` — Click to Expand)</b></summary>
 
-> **Daily Cross-Asset Metals Pulse (As of `2026-12-23`):** Policy Fork: 🟡 Tightening / Strong-USD Caution (`2015` Policy Archetype) | 5D Control: 🔴 Tailwind Rejection (Gold ↓ despite DXY ↓)
+> **Daily Cross-Asset Metals Pulse (As of `2026-12-24`):** Policy Fork: 🟡 Tightening / Strong-USD Caution (`2015` Policy Archetype) | 5D Control: 🟡 Neutral / Noise Band (Small 5D move)
 
 | Cross-Asset Metric | Live Reading | Regime &amp; Institutional Context |
 | :--- | :---: | :--- |
-| **`GDX / GLD` (Miners vs. Bullion)** | **`0.2330`** | ⚪ Above `200D` avg (`0.2200`) (`GDX $77.18` / `GLD $331.31`); 5D ratio change `+3.01%` (passive context; `HYP-04`/`HYP-06` miner gates retired). |
-| **`GDX / SPY` (`20D` Equity-Beta Filter)** | **`+5.83%`** | ⚪ Outperforming `SPY` (20D) — passive equity-beta diagnostic (miners carry equity-drawdown and dilution drag; not a Gold buy/sell gate). |
-| **`DXY` vs. `200W` SMA &amp; Control** | **`106.37`** | ⚪ Strong-USD Regime (Above `200W`) vs. `200W SMA 102.15` (`+4.13%`); 5D `DXY` `-0.23%` vs. `GLD` `-1.13%` → 🔴 Tailwind Rejection (Gold ↓ despite DXY ↓). |
-| **`Gold × DXY` (FX-Adjusted Demand)** | **`352.41`** | Non-USD gold demand (`GLD × DXY / 100`, units `FX/oz`): 5D `-1.36%`, 20D `+4.31%`. |
-| **Rolling `252D` OLS Betas (`GDX`)** | vs GLD `+1.53x` (`r=+0.88`); vs DXY `-4.81x` (`r=-0.49`) | Trailing `252D` OLS daily-return betas; 5D realized miner-to-gold torque: `-1.64x`. |
-| **`Gold / WTI` (`GC=F / CL=F` Energy Margin)** | **`44.5x`** | Miner fuel-margin proxy (`GC=F $3,618.60` / `CL=F $81.29`); 20D ratio `+2.54%`. |
-| **`Gold / Silver Ratio` (`GC=F / SI=F`)** | **`87.3x`** | ⚪ Elevated + Rising Real Yields (`DFII10 > 200D` — passive barometer; 20Y `HYP-45` audit showed cheap Silver lagged Gold `-5.80%/yr`) (`GC=F $3,618.60` / `SI=F $41.46`); `DFII10 +2.86%` vs. `200D +2.38%`; 20D ratio `-0.13%`. |
+| **`GDX / GLD` (Miners vs. Bullion)** | **`0.2338`** | ⚪ Above `200D` avg (`0.2201`) (`GDX $77.72` / `GLD $332.44`); 5D ratio change `+2.64%` (passive context; `HYP-04`/`HYP-06` miner gates retired). |
+| **`GDX / SPY` (`20D` Equity-Beta Filter)** | **`+1.84%`** | ⚪ Outperforming `SPY` (20D) — passive equity-beta diagnostic (miners carry equity-drawdown and dilution drag; not a Gold buy/sell gate). |
+| **`DXY` vs. `200W` SMA &amp; Control** | **`106.06`** | ⚪ Strong-USD Regime (Above `200W`) vs. `200W SMA 102.16` (`+3.82%`); 5D `DXY` `+0.01%` vs. `GLD` `-1.99%` → 🟡 Neutral / Noise Band (Small 5D move). |
+| **`Gold × DXY` (FX-Adjusted Demand)** | **`352.59`** | Non-USD gold demand (`GLD × DXY / 100`, units `FX/oz`): 5D `-1.98%`, 20D `+3.86%`. |
+| **Rolling `252D` OLS Betas (`GDX`)** | vs GLD `+1.53x` (`r=+0.88`); vs DXY `-4.83x` (`r=-0.49`) | Trailing `252D` OLS daily-return betas; 5D realized miner-to-gold torque: `-0.30x`. |
+| **`Gold / WTI` (`GC=F / CL=F` Energy Margin)** | **`45.1x`** | Miner fuel-margin proxy (`GC=F $3,646.70` / `CL=F $80.93`); 20D ratio `+6.64%`. |
+| **`Gold / Silver Ratio` (`GC=F / SI=F`)** | **`86.0x`** | ⚪ Elevated + Rising Real Yields (`DFII10 > 200D` — passive barometer; 20Y `HYP-45` audit showed cheap Silver lagged Gold `-5.80%/yr`) (`GC=F $3,646.70` / `SI=F $42.42`); `DFII10 +2.87%` vs. `200D +2.38%`; 20D ratio `-2.63%`. |
 
 | Formula / Guardrail | Why This Metric (Not Raw `GLD / DXY` or `GDX / DXY`) |
 | :--- | :--- |
@@ -214,7 +214,7 @@ On the mechanical dashboard, active structural vetoes (Scheduled holiday half-da
 
 </details>
 
-🚨 **MACRO CATALYST COUNTDOWN:** 📅 in 15 Days: **Non-Farm Payrolls (NFP) & Unemployment** (2027-01-08) | 📅 in 20 Days: **Core CPI Inflation Data** (2027-01-13)
+🚨 **MACRO CATALYST COUNTDOWN:** ⚠️ in 11 Days: **Non-Farm Payrolls (NFP) & Unemployment** (2027-01-08) | 📅 in 16 Days: **Core CPI Inflation Data** (2027-01-13)
 
 <details markdown="1">
 <summary>📅 <b>Macro Event Radar: 45-Day IV Catalyst Breakdown (Click to Expand Table)</b></summary>
@@ -225,13 +225,14 @@ On the mechanical dashboard, active structural vetoes (Scheduled holiday half-da
 
 | Date | Catalyst Event | Countdown | Impact Tier | Options IV Reaction (Transmission Mechanism) |
 | :--- | :--- | :---: | :---: | :--- |
-| **2027-01-08** | Non-Farm Payrolls (NFP) & Unemployment | 📅 in 15 Days | ⚡ High | Labor market health gauge; sets recession vs soft-landing trajectory and front-end rate curve. |
-| **2027-01-13** | Core CPI Inflation Data | 📅 in 20 Days | 🔥 Critical | Primary Fed inflation anchor; upside surprise drives yield spike & equity multiple compression. |
-| **2027-01-14** | PPI Wholesale Inflation | 📅 in 21 Days | ⚡ High | Upstream wholesale pricing; leading indicator for corporate gross margin compression. |
-| **2027-01-15** | Monthly OPEX | 📅 in 22 Days | 🔥 Critical | Dealer gamma expiry; unpinning of major strike magnets & synthetic delta hedge rebalancing. |
-| **2027-01-27** | FOMC Rate Decision & Press Conference | 📅 in 34 Days | 🔥 Critical | Policy statement at 2:00 PM ET resets discount rate; post-decision press conference (2:30 PM ET) drives rapid IV crush. |
-| **2027-02-03** | Treasury Quarterly Refunding Announcement (QRA) | 📅 in 41 Days | 🔥 Critical | Treasury auction supply shock; coupon supply drains dealer liquidity & term premium surges. |
-| **2027-02-05** | Non-Farm Payrolls (NFP) & Unemployment | 📅 in 43 Days | ⚡ High | Labor market health gauge; sets recession vs soft-landing trajectory and front-end rate curve. |
+| **2027-01-08** | Non-Farm Payrolls (NFP) & Unemployment | ⚠️ in 11 Days | ⚡ High | Labor market health gauge; sets recession vs soft-landing trajectory and front-end rate curve. |
+| **2027-01-13** | Core CPI Inflation Data | 📅 in 16 Days | 🔥 Critical | Primary Fed inflation anchor; upside surprise drives yield spike & equity multiple compression. |
+| **2027-01-14** | PPI Wholesale Inflation | 📅 in 17 Days | ⚡ High | Upstream wholesale pricing; leading indicator for corporate gross margin compression. |
+| **2027-01-15** | Monthly OPEX | 📅 in 18 Days | 🔥 Critical | Dealer gamma expiry; unpinning of major strike magnets & synthetic delta hedge rebalancing. |
+| **2027-01-27** | FOMC Rate Decision & Press Conference | 📅 in 30 Days | 🔥 Critical | Policy statement at 2:00 PM ET resets discount rate; post-decision press conference (2:30 PM ET) drives rapid IV crush. |
+| **2027-02-03** | Treasury Quarterly Refunding Announcement (QRA) | 📅 in 37 Days | 🔥 Critical | Treasury auction supply shock; coupon supply drains dealer liquidity & term premium surges. |
+| **2027-02-05** | Non-Farm Payrolls (NFP) & Unemployment | 📅 in 39 Days | ⚡ High | Labor market health gauge; sets recession vs soft-landing trajectory and front-end rate curve. |
+| **2027-02-11** | Core CPI Inflation Data | 📅 in 45 Days | 🔥 Critical | Primary Fed inflation anchor; upside surprise drives yield spike & equity multiple compression. |
 
 </details>
 
@@ -244,8 +245,8 @@ $$\Delta \$_{1\text{d}} = \sum_{i \in \text{CIK}} \left( M_{i,\text{curr}} - \fr
 
 | Metric | Exact Formula / Rule | Primary `$0/mo` Origin |
 | :--- | :--- | :--- |
-| **Total US Equity MCap** | Sum of `market_cap_nasdaq` across unique SEC `CIK`s (`4,037` / `5,309` covered; `0` dup CIKs dropped) | SEC EDGAR `company_tickers.json` + Nasdaq Public Screener |
-| **1D Dollar Flow** | Exact prior-close inversion $M_{\text{curr}} / (1 + r_{1\text{d}})$; `1` split-day outliers (`abs(r) > 90%`) excluded | Nasdaq Screener `pctchange` / `netchange` (`Prior Close / Delayed Screener Snapshot (Nasdaq Public Screener)`) |
+| **Total US Equity MCap** | Sum of `market_cap_nasdaq` across unique SEC `CIK`s (`4,035` / `5,311` covered; `0` dup CIKs dropped) | SEC EDGAR `company_tickers.json` + Nasdaq Public Screener |
+| **1D Dollar Flow** | Exact prior-close inversion $M_{\text{curr}} / (1 + r_{1\text{d}})$; `3` split-day outliers (`abs(r) > 90%`) excluded | Nasdaq Screener `pctchange` / `netchange` (`Prior Close / Delayed Screener Snapshot (Nasdaq Public Screener)`) |
 | **Buffett Indicator** | Total CIK-Deduped US MCap divided by Quarterly SAAR Nominal GDP | FRED Series `GDP` (Billions USD, SAAR) |
 | **FINRA Margin `% MCap`** | FINRA Rule 4521(d) Customer Margin Debit Balances divided by Total US MCap | FINRA Margin Statistics (`~3-week` monthly publication lag) |
 | **Fed Net Liquidity `% MCap`** | $(\text{WALCL} - \text{TGA} - \text{ON RRP}) / \text{Total US MCap}$ | Federal Reserve H.4.1 via FRED (`WALCL`, `WTREGEN`, `RRPONTSYD`) |
@@ -259,22 +260,22 @@ $$\Delta \$_{1\text{d}} = \sum_{i \in \text{CIK}} \left( M_{i,\text{curr}} - \fr
 
 ## Section 1: `SPY` Structural Levels & Regime Command Card (`$0`)
 
-> **📡 Data Clocks:** **Equity/Macro Trend Gates:** `Prior Close 2026-12-23` · **OPRA Options/GEX:** `Live OPRA` (`LIVE RTH` — Regular Trading Hours (04:46 HST / 09:46 EST); live two-sided equity & OPRA quotes.)  
+> **📡 Data Clocks:** **Equity/Macro Trend Gates:** `Prior Close 2026-12-24` · **OPRA Options/GEX:** `Prior Settlement` (`OPENING BELL — SPREADS SETTLING` — Opening-bell auction (04:44 HST / 09:44 EST); wait 10–15 min for OPRA bid-ask spreads to normalize.)  
 > *Computed directly from `models/tactical_dip_model.py` (completed-session bars) + `models/gex_engine.py` (Schwab OPRA chain).*
 
 | `SPY` Spot & Regime | Structural Levels (`200D` / `100W`) | Regime Gates (`T1 / T2 / T3`) | `VIX` Peak De-Escalation | `SPY` Dealer GEX & OpEx | `SPY` `VRP` |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **$734.44** *(Prior Close 2026-12-23)*<br>52W DD: `-5.7%` · `HOLIDAY_THIN_BOOK_WAIT` | 200D: **$736.72** (`-0.3%`)<br>100W: **$674.01** (`+9.0%`) · Mid-Week (Wait Fri) | T1 (20%): 🔴 VETOED<br>T2 (50%): 🔴 VETOED · T3 (30%): 🟡 LOCKED | **🟢 CONFIRMED**<br>VIX/3M: `0.82x` · HY OAS: `358 bps` | Live Spot **$738.07** · ZGL: **$708.58** *(Live OPRA)*<br>Put $720.00 / Call $750.00 · OpEx `2027-01-15` | IV 10.8% (29D) vs RV 20.9% (`-10.1%`) |
+| **$740.23** *(Prior Close 2026-12-24)*<br>52W DD: `-5.0%` · `HOLIDAY_THIN_BOOK_WAIT` | 200D: **$737.04** (`+0.4%`)<br>100W: **$675.33** (`+9.6%`) · Fri Close Confirmed | T1 (20%): 🔴 VETOED<br>T2 (50%): 🔴 VETOED · T3 (30%): 🟡 LOCKED | **🟢 CONFIRMED**<br>VIX/3M: `0.79x` · HY OAS: `355 bps` | ZGL: **$721.13** *(Prior Settlement)*<br>Put $720.00 / Call $755.00 · OpEx `2027-01-15` | IV 14.8% (32D) vs RV 21.0% (`-6.2%`) |
 
 ### 🪙 Companion Macro Safety Strip: Gold (`100W` + `HYP-16`) & Cash T-Bill Ladder
 
 | Gold (`GLD` / `100W SMA`) | `HYP-16` 2-Leg Secular Trap | Gold Gates (`Scout / Scale`) | `1M` T-Bill | `3M` (`13W`) T-Bill | `6M` T-Bill | State-Tax-Free HYSA Eq (`11%` State) |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **$331.31** vs `$362.66` (🔴 Below 100W) | **🚨 ACTIVE (2013 Trap)** (`Gold/SPY` Below 100W) | 🔴 BELOW 100W / 🔴 BELOW 100W | `4.35%` | **`4.46%`** | `4.66%` | **`5.01%`** |
+| **$332.44** vs `$363.43` (🔴 Below 100W) | **🚨 ACTIVE (2013 Trap)** (`Gold/SPY` Below 100W) | 🔴 BELOW 100W / 🔴 BELOW 100W | `4.35%` | **`4.46%`** | `4.66%` | **`5.01%`** |
 
-> **🧭 Regime & Plumbing Context:** ⚠️ **Dec/Jan Unpin Window** (Monthly OpEx `2027-01-15` · VIXOpEx `2027-01-20`) · ⚠️ **Holiday Half-Day** · CCC OAS `1,341 bps` / Yield `18.17%` · BAA10Y `158.0 bps` (Below 200D `159.2 bps`) · QQQ `-10.8%` · RV `29.4%` / IWM `-12.6%` · RV `19.6%`
+> **🧭 Regime & Plumbing Context:** ⚠️ **Dec/Jan Unpin Window** (Monthly OpEx `2027-01-15` · VIXOpEx `2027-01-20`) · ⚠️ **Thin Volume (<0.60x 20D avg)** · CCC OAS `1,332 bps` / Yield `18.11%` · BAA10Y `158.0 bps` (Below 200D `159.1 bps`) · QQQ `-10.4%` · RV `29.2%` / IWM `-12.1%` · RV `19.5%`
 
-> **🚨 Active Tactical Vetoes:** Scheduled holiday half-day session — holiday VIX decay artifact & thin order book.
+> **🚨 Active Tactical Vetoes:** Thin volume session (SPY vol 0.51x 20D avg < 0.60x) — awaiting full liquidity.
 
 <details markdown="1">
 <summary>📘 <b>Section 1 Methodology & Provenance: SPY 20/50/30 Dip Gates, VIX De-Escalation, GEX v2, HYP-16 Gold & T-Bill TEY (Click to Expand)</b></summary>
@@ -293,70 +294,64 @@ $$\Delta \$_{1\text{d}} = \sum_{i \in \text{CIK}} \left( M_{i,\text{curr}} - \fr
 
 ## Section 2: Screened Underlying Issuers — Support, Volatility & Fundamental Metrics (`$0`)
 
-> **Dual-Lane Screen (`Rule 15` Downstream Consumer):** **Lane A (Fortress Compounders & Net-Cash Value):** `15` · **Lane B (Rate-Anchored Quality Leaders on Pullback, Floor `max(2.50%, 0.75 × 4.46% 13W T-Bill) = 3.34% (≤ 29.9x Owner FCF)`):** `10`  
-> **Condition Flag Breakdown:** `🟢 7 In Zone · VRP > 0 · Liquid Opts` · `🟠 17 In Zone · Vol/Opts/Audit Flag` · `🟡 0 Above Zone` · `🚫 1 Earnings Window`
+> **Dual-Lane Screen (`Rule 15` Downstream Consumer):** **Lane A (Fortress Compounders & Net-Cash Value):** `12` · **Lane B (Rate-Anchored Quality Leaders on Pullback, Floor `max(2.50%, 0.75 × 4.46% 13W T-Bill) = 3.34% (≤ 29.9x Owner FCF)`):** `10`  
+> **Condition Flag Breakdown:** `🟢 10 In Zone · VRP > 0 · Liquid Opts` · `🟠 12 In Zone · Vol/Opts/Audit Flag` · `🟡 0 Above Zone` · `🚫 0 Earnings Window`
 
 | Ticker | Condition Flag | Spot & Value Floor | Chart & Support Zone | Earnings & Window | Vol & Options Book | Smart Money (`$0`) | Structural Levels |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **`LRN`** (`Lane A · 3A`)<br>*Stride, Inc. · 0.00%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$82.14** *(ZG IV $133.62, +63%)*<br>OwnFCF `13.9%` · Pio `7/9` · Alt `5.2` | **-20.8%** off 52W · < 200D ($85.39)<br>Zone: $77.40–$85.39 *(100W $105.39)* | **Jan 26 (33d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 31.4% / RV 28.1% (`+3.3%` VRP)**<br>Liquid Opts (OI 2,227) · Live RTH | Form4 `+$49.91M` (`7P`) · `13D:1`<br>FINRA SI: `19.7%` (+20.0%) | ATR: T2 `$79.77` / T3 `$77.40`<br>Put/Call Wall `$80.00` / `$85.00` *(2nd tell)* |
-| **`INTU`** (`Lane A · 3A`)<br>*INTUIT INC. · +2.17%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$285.06** *(ZG IV $290.57, +2%)*<br>OwnFCF `9.4%` · Pio `7/9` · Alt `4.5` | **-58.0%** off 52W · < 200D ($331.90)<br>Zone: $265.46–$290.57 *(100W $510.22)* | **Feb 25 (63d)** *(Confirmed)*<br>Clean Exp: Jan 22 (`29 DTE`) | **IV 40.5% / RV 22.6% (`+17.9%` VRP)**<br>Liquid Opts (OI 254) · Live RTH | Form4 `-$130.10M` (`1P`) · `13G:2`<br>FINRA SI: `3.0%` (-4.8%) | ATR: T2 `$275.26` / T3 `$265.46`<br>Put/Call Wall `$280.00` / `$290.00` *(2nd tell)* |
-| **`BKNG`** (`Lane B`)<br>*Booking Holdings Inc. · +1.14%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$152.95** *(ZG IV $135.20, -12%)*<br>FCF* `8.1%` · Pio `NR` · Alt `6.1` | **-30.7%** off 52W · < 200D ($171.56)<br>Zone: $142.55–$171.56 *(100W $190.44)* | **Feb 24 (62d)** *(Confirmed)*<br>Clean Exp: Jan 22 (`29 DTE`) | **IV 34.5% / RV 30.9% (`+3.6%` VRP)**<br>Liquid Opts (OI 309) · Live RTH | Form4 `-$52.11M` · `13G:2`<br>FINRA SI: `2.1%` (+1.6%) | ATR: T2 `$147.75` / T3 `$142.55`<br>Put/Call Wall `$152.00` / `$154.00` *(2nd tell)* |
-| **`CTSH`** (`Lane B`)<br>*COGNIZANT TECHNOLOGY SOLUT… · +0.95%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$60.29** *(ZG IV $54.04, -10%)*<br>OwnFCF `8.1%` · Pio `7/9` · Alt `5.2` | **-30.7%** off 52W · > 200D ($56.99)<br>Zone: $55.97–$73.98 *(100W $68.00)* | **Feb 03 (41d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 34.9% / RV 29.5% (`+5.3%` VRP)**<br>Liquid Opts (OI 11,891) · Live RTH | Form4 `-$4.01M` (`1P`) · `13G:6`<br>FINRA SI: `6.1%` (+35.5%) | ATR: T2 `$58.13` / T3 `$55.97`<br>Put/Call Wall `$60.00` / `$62.50` *(2nd tell)* |
-| **`LII`** (`Lane B`)<br>*LENNOX INTERNATIONAL INC · +0.28%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$353.22** *(ZG IV $211.44, -40%)*<br>OwnFCF `6.7%` · Pio `5/9` · Alt `5.7` | **-39.9%** off 52W · < 200D ($438.31)<br>Zone: $331.14–$438.31 *(100W $503.49)* | **Feb 03 (41d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 34.8% / RV 33.0% (`+1.8%` VRP)**<br>Liquid Opts (OI 293) · Live RTH | Form4 `-$1.47M` · `13G:5`<br>FINRA SI: `6.0%` (-24.1%) | ATR: T2 `$342.18` / T3 `$331.14`<br>GEX omitted *(OI 1,091)* |
-| **`WSM`** (`Lane B`)<br>*WILLIAMS SONOMA INC · +0.49%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$178.29** *(ZG IV $110.78, -38%)*<br>OwnFCF `5.7%` · Pio `4/9` · Alt `6.7` | **-35.0%** off 52W · < 200D ($215.96)<br>Zone: $165.59–$215.96 *(100W $197.14)* | **Mar 17 (83d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 35.8% / RV 30.3% (`+5.5%` VRP)**<br>Liquid Opts (OI 1,913) · Live RTH | Form4 `NR` · `13G:7`<br>FINRA SI: `5.5%` (+9.4%) | ATR: T2 `$171.94` / T3 `$165.59`<br>GEX omitted *(OI 5,692)* |
-| **`NXT`** (`Lane B`)<br>*Nextpower Inc. · +0.58%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$75.66** *(ZG IV $41.07, -46%)*<br>OwnFCF `4.0%` · Pio `3/9` · Alt `4.7` | **-53.6%** off 52W · < 200D ($101.15)<br>Zone: $68.78–$101.15 *(100W $84.06)* | **Jan 27 (34d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 56.9% / RV 56.2% (`+0.6%` VRP)**<br>Liquid Opts (OI 9,412) · Live RTH | Form4 `-$48.54M` · `13G:8`<br>FINRA SI: `7.3%` (+2.8%) | ATR: T2 `$72.22` / T3 `$68.78`<br>Put/Call Wall `$70.00` / `$90.00` *(2nd tell)* |
-| **`M`** (`Lane A · 3A`)<br>*Macy's, Inc. · +0.05%* | **🟠 IN ZONE · VRP < 0** | **$18.25** *(ZG IV $42.51, +133%)*<br>OwnFCF `28.4%` · Pio `7/9` · Alt `2.6` | **-31.4%** off 52W · < 200D ($21.90)<br>Zone: $16.87–$21.90 *(100W $18.58)* | **Mar 17 (83d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`36 DTE`) | **IV 37.9% / RV 70.9% (`-32.9%` VRP)**<br>Liquid Opts (OI 321) · Live RTH | Form4 `-$4.34M` · `13G:6`<br>FINRA SI: `11.9%` (-12.1%) | ATR: T2 `$17.56` / T3 `$16.87`<br>Put/Call Wall `$18.00` / `$20.00` *(2nd tell)* |
-| **`STRT`** (`Lane A · 3B`)<br>*STRATTEC SECURITY CORP · +0.09%* | **🟠 IN ZONE · THIN/NO OPTS** | **$57.05** *(ZG IV $127.69, +124%)*<br>OwnFCF `15.4%` · Pio `9/9` · Alt `4.6` | **-38.7%** off 52W · < 200D ($72.42)<br>Zone: $53.43–$72.42 *(100W $66.59)* | **Feb 04 (42d)** *(Confirmed)*<br>No Listed Opts | **IV NR / RV 38.3% (`NR` VRP)**<br>No Listed Opts · Live RTH | Form4 `+$286K` (`3P`) · `13D:1`<br>FINRA SI: `7.4%` (+2.3%) | ATR: T2 `$55.24` / T3 `$53.43`<br>No Listed Opts |
-| **`SIG`** (`Lane A · 3A`)<br>*SIGNET JEWELERS LTD · -0.32%* | **🟠 IN ZONE · VRP < 0** | **$97.44** *(ZG IV $129.55, +33%)*<br>OwnFCF `13.8%` · Pio `8/9` · Alt `3.3` | **-24.6%** off 52W · > 200D ($94.62)<br>Zone: $85.82–$109.87 *(100W $85.82)* | **Mar 18 (84d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 44.1% / RV 44.4% (`-0.2%` VRP)**<br>Liquid Opts (OI 3,437) · Live RTH | Form4 `-$863K` · `13D:1`<br>FINRA SI: `10.2%` (-19.9%) | ATR: T2 `$93.13` / T3 `$88.82`<br>Put/Call Wall `$95.00` / `$110.00` *(2nd tell)* |
-| **`LEA`** (`Lane A · 3A`)<br>*LEAR CORP · +0.07%* | **🟠 IN ZONE · VRP < 0** | **$101.69** *(ZG IV $96.39, -5%)*<br>OwnFCF `13.0%` · Pio `6/9` · Alt `2.7` | **-32.4%** off 52W · < 200D ($124.18)<br>Zone: $96.15–$124.18 *(100W $112.05)* | **Feb 04 (42d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 28.4% / RV 35.9% (`-7.5%` VRP)**<br>Thin Opts (OI 144) · Live RTH | Form4 `-$15.53M` · `13G:3`<br>FINRA SI: `7.8%` (+11.8%) | ATR: T2 `$98.92` / T3 `$96.15`<br>GEX omitted *(OI 436)* |
-| **`UEIC`** (`Lane A · 3B`)<br>*UNIVERSAL ELECTRONICS INC · +6.31%* | **🟠 IN ZONE · THIN/NO OPTS** | **$4.55** *(ZG IV $6.96, +53%)*<br>OwnFCF `11.4%` · Pio `8/9` · Alt `2.9` | **-35.7%** off 52W · < 200D ($4.69)<br>Zone: $4.01–$4.69 *(100W $5.05)* | **Mar 11 (77d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 63.4% / RV 45.6% (`+17.8%` VRP)**<br>Thin Opts (OI 0) · Live RTH | Form4 `-$5.48M` · `13D:3`<br>FINRA SI: `1.4%` (-0.1%) | ATR: T2 `$4.28` / T3 `$4.01`<br>GEX omitted *(OI 4)* |
-| **`PYPL`** (`Lane A · 3A`)<br>*PayPal Holdings, Inc. · +1.49%* | **🟠 IN ZONE · VRP < 0** | **$57.26** *(ZG IV $68.36, +19%)*<br>OwnFCF `11.2%` · Pio `8/9` · Alt `1.9` | **-8.7%** off 52W · > 200D ($51.82)<br>Zone: $54.20–$68.36 *(100W $59.75)* | **Feb 02 (40d)** *(Confirmed)*<br>Clean Exp: Jan 22 (`29 DTE`) | **IV 24.7% / RV 28.1% (`-3.4%` VRP)**<br>Liquid Opts (OI 520) · Live RTH | Form4 `-$6.39M` (`1P`) · `13G:4`<br>FINRA SI: `3.5%` (-0.6%) | ATR: T2 `$55.73` / T3 `$54.20`<br>Put/Call Wall `$55.00` / `$60.00` *(2nd tell)* |
-| **`ADBE`** (`Lane A · 3A`)<br>*ADOBE INC. · +2.03%* | **🟠 IN ZONE · VRP < 0** | **$209.23** *(ZG IV $246.99, +18%)*<br>OwnFCF `10.5%` · Pio `7/9` · Alt `6.7` | **-41.8%** off 52W · < 200D ($240.76)<br>Zone: $193.31–$240.76 *(100W $308.76)* | **Mar 11 (77d)** *(Confirmed)*<br>Clean Exp: Jan 22 (`29 DTE`) | **IV 32.9% / RV 34.0% (`-1.1%` VRP)**<br>Liquid Opts (OI 570) · Live RTH | Form4 `-$48.78M` (`1P`) · `13G:5`<br>FINRA SI: `4.6%` (-1.6%) | ATR: T2 `$201.27` / T3 `$193.31`<br>Put/Call Wall `$200.00` / `$210.00` *(2nd tell)* |
-| **`DECK`** (`Lane A · 3A`)<br>*DECKERS OUTDOOR CORP · +0.17%* | **🟠 IN ZONE · VRP < 0** | **$75.50** *(ZG IV $91.09, +21%)*<br>OwnFCF `10.0%` · Pio `6/9` · Alt `7.5` | **-38.3%** off 52W · < 200D ($93.83)<br>Zone: $70.40–$91.09 *(100W $103.46)* | **Jan 28 (35d)** *(Confirmed)*<br>Clean Exp: Jan 22 (`29 DTE`) | **IV 33.8% / RV 38.7% (`-4.9%` VRP)**<br>Liquid Opts (OI 509) · Live RTH | Form4 `-$1.05M` · `13G:5`<br>FINRA SI: `8.1%` (-1.4%) | ATR: T2 `$72.95` / T3 `$70.40`<br>Put/Call Wall `$75.00` / `$80.00` *(2nd tell)* |
-| **`DFIN`** (`Lane A · 3A`)<br>*Donnelley Financial Soluti… · +1.48%* | **🟠 IN ZONE · THIN/NO OPTS** | **$59.69** *(ZG IV $63.40, +6%)*<br>OwnFCF `9.9%` · Pio `6/9` · Alt `5.1` | **-17.1%** off 52W · > 200D ($50.12)<br>Zone: $51.18–$61.23 *(100W $51.18)* | **Feb 17 (55d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 45.0% / RV 30.6% (`+14.4%` VRP)**<br>Thin Opts (OI 10) · Live RTH | Form4 `-$12.96M` (`3P`) · `13G:5`<br>FINRA SI: `3.0%` (-4.5%) | ATR: T2 `$57.64` / T3 `$55.59`<br>GEX omitted *(OI 23)* |
-| **`CRUS`** (`Lane A · 3A`)<br>*CIRRUS LOGIC, INC. · +0.17%* | **🟠 IN ZONE · VRP < 0** | **$109.22** *(ZG IV $114.20, +5%)*<br>OwnFCF `8.2%` · Pio `8/9` · Alt `10.4` | **-39.5%** off 52W · < 200D ($134.60)<br>Zone: $102.46–$114.20 *(100W $122.08)* | **Feb 02 (40d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 33.6% / RV 43.6% (`-10.0%` VRP)**<br>Thin Opts (OI 109) · Live RTH | Form4 `-$12.70M` · `13G:3`<br>FINRA SI: `7.0%` (-2.9%) | ATR: T2 `$105.84` / T3 `$102.46`<br>GEX omitted *(OI 671)* |
-| **`EGAN`** (`Lane A · 3B`)<br>*EGAIN Corp · +2.16%* | **🟠 IN ZONE · THIN/NO OPTS** | **$4.73** *(ZG IV $6.79, +44%)*<br>OwnFCF `7.5%` · Pio `8/9` · Alt `-0.3` | **-58.9%** off 52W · < 200D ($6.67)<br>Zone: $4.11–$6.67 *(100W $7.37)* | **Feb 02 (40d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 104.3% / RV 65.9% (`+38.4%` VRP)**<br>Thin Opts (OI 0) · Live RTH | Form4 `-$240K` · `13G:1`<br>FINRA SI: `5.0%` (+15.1%) | ATR: T2 `$4.42` / T3 `$4.11`<br>GEX omitted *(OI 20)* |
-| **`CODA`** (`Lane A · 3B`)<br>*Coda Octopus Group, Inc. · +2.56%* | **🟠 IN ZONE · THIN/NO OPTS** | **$9.22** *(ZG IV $8.35, -9%)*<br>OwnFCF `5.3%` · Pio `7/9` · Alt `10.9` | **-46.6%** off 52W · < 200D ($10.45)<br>Zone: $8.54–$10.45 *(100W $9.33)* | **Jan 28 (35d)** *(Confirmed)*<br>No Listed Opts | **IV NR / RV 36.9% (`NR` VRP)**<br>No Listed Opts · Live RTH | Form4 `-$1.32M` · `13G:2`<br>FINRA SI: `2.3%` (+24.0%) | ATR: T2 `$8.88` / T3 `$8.54`<br>No Listed Opts |
-| **`WSO`** (`Lane B`)<br>*WATSCO INC · -0.41%* | **🟠 IN ZONE · THIN/NO OPTS** | **$277.89** *(ZG IV $186.63, -33%)*<br>OwnFCF `5.9%` · Pio `5/9` · Alt `6.5` | **-39.5%** off 52W · < 200D ($347.83)<br>Zone: $256.97–$347.83 *(100W $391.63)* | **Feb 16 (54d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 33.3% / RV 32.4% (`+0.9%` VRP)**<br>Thin Opts (OI 101) · Live RTH | Form4 `-$2.97M` · `13G:7`<br>FINRA SI: `NR` | ATR: T2 `$267.43` / T3 `$256.97`<br>GEX omitted *(OI 438)* |
-| **`FIX`** (`Lane B`)<br>*COMFORT SYSTEMS USA INC · -0.38%* | **🟠 IN ZONE · 🔬 VERIFY 10-K** | **$1,203.30** *(ZG IV $834.27, -31%)*<br>OwnFCF `5.7%` · Pio `7/9` · Alt `5.4` `🔬` | **-42.0%** off 52W · < 200D ($1,580.02)<br>Zone: $1,077.37–$1,580.02 *(100W $1,077.37)* | **Feb 18 (56d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 48.7% / RV 53.5% (`-4.8%` VRP)**<br>Liquid Opts (OI 1,660) · Live RTH | Form4 `-$43K` · `13G:7`<br>FINRA SI: `3.9%` (+57.8%) | ATR: T2 `$1,153.42` / T3 `$1,103.54`<br>GEX omitted *(OI 3,468)* |
-| **`CMI`** (`Lane B`)<br>*CUMMINS INC · +0.52%* | **🟠 IN ZONE · VRP < 0** | **$454.66** *(ZG IV $251.99, -45%)*<br>OwnFCF `5.5%` · Pio `NR` · Alt `4.3` | **-38.4%** off 52W · < 200D ($577.34)<br>Zone: $430.34–$577.34 *(100W $479.55)* | **Feb 04 (42d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 28.7% / RV 33.9% (`-5.2%` VRP)**<br>Liquid Opts (OI 1,335) · Live RTH | Form4 `-$27.65M` (`1P`) · `13G:5`<br>FINRA SI: `2.9%` (-9.0%) | ATR: T2 `$442.50` / T3 `$430.34`<br>GEX omitted *(OI 2,649)* |
-| **`ON`** (`Lane B`)<br>*ON SEMICONDUCTOR CORP · +0.55%* | **🟠 IN ZONE · VRP < 0** | **$69.70** *(ZG IV $42.20, -40%)*<br>OwnFCF `5.4%` · Pio `4/9` · Alt `4.6` | **-48.3%** off 52W · < 200D ($82.87)<br>Zone: $62.40–$82.87 *(100W $64.25)* | **Feb 08 (46d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`36 DTE`) | **IV 53.1% / RV 71.4% (`-18.4%` VRP)**<br>Liquid Opts (OI 312) · Live RTH | Form4 `-$19.28M` · `13G:5`<br>FINRA SI: `7.5%` (+1.1%) | ATR: T2 `$66.05` / T3 `$62.40`<br>Put/Call Wall `$65.00` / `$75.00` *(2nd tell)* |
-| **`VRT`** (`Lane B`)<br>*Vertiv Holdings Co · -0.15%* | **🟠 IN ZONE · 🔬 VERIFY 10-K** | **$186.69** *(ZG IV $92.23, -51%)*<br>OwnFCF `4.3%` · Pio `5/9` · Alt `5.1` `🔬` | **-50.9%** off 52W · < 200D ($265.10)<br>Zone: $163.99–$265.10 *(100W $192.17)* | **Feb 10 (48d)** *(Confirmed)*<br>Clean Exp: Jan 22 (`29 DTE`) | **IV 52.1% / RV 77.6% (`-25.5%` VRP)**<br>Liquid Opts (OI 570) · Live RTH | Form4 `-$130.29M` · `13G:4`<br>FINRA SI: `3.7%` (+30.2%) | ATR: T2 `$175.34` / T3 `$163.99`<br>Put/Call Wall `$180.00` / `$230.00` *(2nd tell)* |
-| **`RAVE`** (`Lane A · 3B`)<br>*RAVE RESTAURANT GROUP, INC… · +7.05%* | **🚫 EARNINGS WINDOW** | **$2.43** *(ZG IV $4.02, +65%)*<br>OwnFCF `10.8%` · Pio `6/9` · Alt `11.6` | **-32.5%** off 52W · < 200D ($2.68)<br>Zone: $2.19–$2.68 *(100W $2.80)* | **Unconfirmed** *(Fail-Closed)*<br>Clean Exp: Jan 15 (`22 DTE`) | **IV 169.7% / RV 51.1% (`+118.5%` VRP)**<br>Thin Opts (OI 0) · Live RTH | Form4 `NR` · `13D:1`<br>FINRA SI: `0.5%` (+0.3%) | ATR: T2 `$2.31` / T3 `$2.19`<br>GEX omitted *(OI 451)* |
+| **`LRN`** (`Lane A · 3A`)<br>*Stride, Inc. · +0.21%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$82.31** *(ZG IV $133.62, +62%)*<br>OwnFCF `13.9%` · Pio `7/9` · Alt `5.2` | **-20.6%** off 52W · < 200D ($85.38)<br>Zone: $77.71–$85.38 *(100W $105.40)* | **Jan 26 (29d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 33.8% / RV 26.7% (`+7.1%` VRP)**<br>Liquid Opts (OI 2,237) · Open Bell | Form4 `+$49.91M` (`7P`) · `13D:1`<br>FINRA SI: `19.7%` (+20.0%) | ATR: T2 `$80.01` / T3 `$77.71`<br>Put/Call Wall `$80.00` / `$85.00` *(2nd tell)* |
+| **`SIG`** (`Lane A · 3A`)<br>*SIGNET JEWELERS LTD · -1.04%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$96.73** *(ZG IV $129.55, +34%)*<br>OwnFCF `13.9%` · Pio `8/9` · Alt `3.3` | **-25.2%** off 52W · > 200D ($94.67)<br>Zone: $85.81–$109.87 *(100W $85.81)* | **Mar 18 (80d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 49.8% / RV 44.4% (`+5.4%` VRP)**<br>Liquid Opts (OI 3,451) · Open Bell | Form4 `-$863K` · `13D:1`<br>FINRA SI: `10.2%` (-19.9%) | ATR: T2 `$92.33` / T3 `$87.93`<br>Put/Call Wall `$95.00` / `$110.00` *(2nd tell)* |
+| **`PYPL`** (`Lane A · 3A`)<br>*PayPal Holdings, Inc. · +1.33%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$57.17** *(ZG IV $68.36, +20%)*<br>OwnFCF `11.2%` · Pio `8/9` · Alt `1.9` | **-8.9%** off 52W · > 200D ($51.87)<br>Zone: $54.19–$68.36 *(100W $59.76)* | **Feb 02 (36d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`32 DTE`) | **IV 26.9% / RV 26.4% (`+0.5%` VRP)**<br>Liquid Opts (OI 323) · Open Bell | Form4 `-$6.39M` (`1P`) · `13G:4`<br>FINRA SI: `3.5%` (-0.6%) | ATR: T2 `$55.68` / T3 `$54.19`<br>Put/Call Wall `$55.00` / `$60.00` *(2nd tell)* |
+| **`ADBE`** (`Lane A · 3A`)<br>*ADOBE INC. · +2.07%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$209.30** *(ZG IV $246.99, +18%)*<br>OwnFCF `10.5%` · Pio `7/9` · Alt `6.8` | **-41.3%** off 52W · < 200D ($240.44)<br>Zone: $193.86–$240.44 *(100W $308.81)* | **Mar 11 (73d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`32 DTE`) | **IV 37.2% / RV 35.1% (`+2.0%` VRP)**<br>Liquid Opts (OI 487) · Open Bell | Form4 `-$48.78M` (`1P`) · `13G:5`<br>FINRA SI: `4.6%` (-1.6%) | ATR: T2 `$201.58` / T3 `$193.86`<br>Put/Call Wall `$200.00` / `$210.00` *(2nd tell)* |
+| **`INTU`** (`Lane A · 3A`)<br>*INTUIT INC. · +1.94%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$284.41** *(ZG IV $290.57, +2%)*<br>OwnFCF `9.4%` · Pio `7/9` · Alt `4.6` | **-58.1%** off 52W · < 200D ($331.12)<br>Zone: $266.39–$290.57 *(100W $510.27)* | **Feb 25 (59d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 42.0% / RV 21.1% (`+21.0%` VRP)**<br>Liquid Opts (OI 5,467) · Open Bell | Form4 `-$130.10M` (`1P`) · `13G:2`<br>FINRA SI: `3.0%` (-4.8%) | ATR: T2 `$275.40` / T3 `$266.39`<br>Put/Call Wall `$280.00` / `$290.00` *(2nd tell)* |
+| **`BKNG`** (`Lane B`)<br>*Booking Holdings Inc. · +1.18%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$153.00** *(ZG IV $135.20, -12%)*<br>FCF* `8.1%` · Pio `NR` · Alt `6.2` | **-30.7%** off 52W · < 200D ($171.46)<br>Zone: $142.98–$171.46 *(100W $190.46)* | **Feb 24 (58d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`32 DTE`) | **IV 37.7% / RV 30.4% (`+7.2%` VRP)**<br>Liquid Opts (OI 363) · Open Bell | Form4 `-$52.11M` · `13G:2`<br>FINRA SI: `2.1%` (+1.6%) | ATR: T2 `$147.99` / T3 `$142.98`<br>Put/Call Wall `$140.00` / `$154.00` *(2nd tell)* |
+| **`CTSH`** (`Lane B`)<br>*COGNIZANT TECHNOLOGY SOLUT… · +1.54%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$60.64** *(ZG IV $54.04, -11%)*<br>OwnFCF `8.0%` · Pio `7/9` · Alt `5.2` | **-30.3%** off 52W · > 200D ($56.98)<br>Zone: $56.62–$73.98 *(100W $68.01)* | **Feb 03 (37d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 36.7% / RV 26.6% (`+10.1%` VRP)**<br>Liquid Opts (OI 11,873) · Open Bell | Form4 `-$3.41M` (`1P`) · `13G:6`<br>FINRA SI: `6.1%` (+35.5%) | ATR: T2 `$58.63` / T3 `$56.62`<br>Put/Call Wall `$60.00` / `$62.50` *(2nd tell)* |
+| **`LII`** (`Lane B`)<br>*LENNOX INTERNATIONAL INC · +1.23%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$356.58** *(ZG IV $211.44, -41%)*<br>OwnFCF `6.7%` · Pio `5/9` · Alt `5.8` | **-39.3%** off 52W · < 200D ($437.55)<br>Zone: $335.94–$437.55 *(100W $503.53)* | **Feb 03 (37d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 36.9% / RV 32.3% (`+4.6%` VRP)**<br>Liquid Opts (OI 294) · Open Bell | Form4 `-$1.47M` · `13G:5`<br>FINRA SI: `6.0%` (-24.1%) | ATR: T2 `$346.26` / T3 `$335.94`<br>GEX omitted *(OI 1,043)* |
+| **`WSM`** (`Lane B`)<br>*WILLIAMS SONOMA INC · -0.19%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$177.08** *(ZG IV $110.78, -37%)*<br>OwnFCF `5.7%` · Pio `4/9` · Alt `6.5` | **-35.5%** off 52W · < 200D ($215.92)<br>Zone: $164.64–$215.92 *(100W $197.14)* | **Mar 17 (79d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 37.5% / RV 30.4% (`+7.1%` VRP)**<br>Liquid Opts (OI 1,917) · Open Bell | Form4 `-$53.35M` · `13G:7`<br>FINRA SI: `5.5%` (+9.4%) | ATR: T2 `$170.86` / T3 `$164.64`<br>GEX omitted *(OI 5,268)* |
+| **`NXT`** (`Lane B`)<br>*Nextpower Inc. · -0.33%* | **🟢 IN ZONE · VRP > 0 · LIQUID OPTS** | **$74.97** *(ZG IV $41.07, -45%)*<br>OwnFCF `4.0%` · Pio `3/9` · Alt `4.7` | **-54.0%** off 52W · < 200D ($100.94)<br>Zone: $68.39–$100.94 *(100W $84.05)* | **Jan 27 (30d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 61.4% / RV 54.2% (`+7.2%` VRP)**<br>Liquid Opts (OI 9,020) · Open Bell | Form4 `-$48.54M` · `13G:8`<br>FINRA SI: `7.3%` (+2.8%) | ATR: T2 `$71.68` / T3 `$68.39`<br>Put/Call Wall `$70.00` / `$90.00` *(2nd tell)* |
+| **`M`** (`Lane A · 3A`)<br>*Macy's, Inc. · -1.26%* | **🟠 IN ZONE · VRP < 0** | **$18.01** *(ZG IV $42.51, +136%)*<br>OwnFCF `28.8%` · Pio `7/9` · Alt `2.6` | **-32.3%** off 52W · < 200D ($21.90)<br>Zone: $16.63–$21.90 *(100W $18.58)* | **Mar 17 (79d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`32 DTE`) | **IV 38.1% / RV 70.9% (`-32.7%` VRP)**<br>Liquid Opts (OI 327) · Open Bell | Form4 `-$4.34M` · `13G:6`<br>FINRA SI: `11.9%` (-12.1%) | ATR: T2 `$17.32` / T3 `$16.63`<br>Put/Call Wall `$18.00` / `$23.00` *(2nd tell)* |
+| **`STRT`** (`Lane A · 3B`)<br>*STRATTEC SECURITY CORP · +0.78%* | **🟠 IN ZONE · THIN/NO OPTS** | **$57.45** *(ZG IV $127.69, +122%)*<br>OwnFCF `15.3%` · Pio `9/9` · Alt `4.6` | **-38.2%** off 52W · < 200D ($72.31)<br>Zone: $53.83–$72.31 *(100W $66.60)* | **Feb 04 (38d)** *(Confirmed)*<br>No Listed Opts | **IV NR / RV 38.6% (`NR` VRP)**<br>No Listed Opts · Open Bell | Form4 `+$286K` (`3P`) · `13D:1`<br>FINRA SI: `7.4%` (+2.3%) | ATR: T2 `$55.63` / T3 `$53.83`<br>No Listed Opts |
+| **`UEIC`** (`Lane A · 3B`)<br>*UNIVERSAL ELECTRONICS INC · +8.41%* | **🟠 IN ZONE · THIN/NO OPTS** | **$4.64** *(ZG IV $6.96, +50%)*<br>OwnFCF `11.2%` · Pio `8/9` · Alt `2.9` | **-34.5%** off 52W · < 200D ($4.70)<br>Zone: $4.06–$4.70 *(100W $5.05)* | **Mar 11 (73d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 71.7% / RV 52.0% (`+19.7%` VRP)**<br>Thin Opts (OI 0) · Open Bell | Form4 `-$5.48M` · `13D:3`<br>FINRA SI: `1.4%` (-0.1%) | ATR: T2 `$4.35` / T3 `$4.06`<br>GEX omitted *(OI 4)* |
+| **`DFIN`** (`Lane A · 3A`)<br>*Donnelley Financial Soluti… · +1.14%* | **🟠 IN ZONE · THIN/NO OPTS** | **$59.49** *(ZG IV $63.40, +7%)*<br>OwnFCF `10.0%` · Pio `6/9` · Alt `5.1` | **-17.4%** off 52W · > 200D ($50.18)<br>Zone: $51.18–$61.23 *(100W $51.18)* | **Feb 17 (51d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 44.5% / RV 31.2% (`+13.2%` VRP)**<br>Thin Opts (OI 10) · Open Bell | Form4 `-$12.96M` (`3P`) · `13G:5`<br>FINRA SI: `3.0%` (-4.5%) | ATR: T2 `$57.55` / T3 `$55.61`<br>GEX omitted *(OI 34)* |
+| **`DECK`** (`Lane A · 3A`)<br>*DECKERS OUTDOOR CORP · +1.33%* | **🟠 IN ZONE · VRP < 0** | **$76.37** *(ZG IV $91.09, +19%)*<br>OwnFCF `9.9%` · Pio `6/9` · Alt `7.6` | **-37.5%** off 52W · < 200D ($93.69)<br>Zone: $71.35–$91.09 *(100W $103.47)* | **Jan 28 (31d)** *(Confirmed)*<br>Clean Exp: Jan 22 (`25 DTE`) | **IV 36.2% / RV 38.5% (`-2.4%` VRP)**<br>Liquid Opts (OI 523) · Open Bell | Form4 `-$1.05M` · `13G:5`<br>FINRA SI: `8.1%` (-1.4%) | ATR: T2 `$73.86` / T3 `$71.35`<br>Put/Call Wall `$75.00` / `$80.00` *(2nd tell)* |
+| **`CRUS`** (`Lane A · 3A`)<br>*CIRRUS LOGIC, INC. · +0.25%* | **🟠 IN ZONE · VRP < 0** | **$109.31** *(ZG IV $114.20, +4%)*<br>OwnFCF `8.2%` · Pio `8/9` · Alt `10.3` | **-39.4%** off 52W · < 200D ($134.46)<br>Zone: $102.95–$114.20 *(100W $122.08)* | **Feb 02 (36d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 35.5% / RV 43.0% (`-7.5%` VRP)**<br>Thin Opts (OI 108) · Open Bell | Form4 `-$12.70M` · `13G:3`<br>FINRA SI: `7.0%` (-2.9%) | ATR: T2 `$106.13` / T3 `$102.95`<br>GEX omitted *(OI 727)* |
+| **`EGAN`** (`Lane A · 3B`)<br>*EGAIN Corp · +0.65%* | **🟠 IN ZONE · THIN/NO OPTS** | **$4.66** *(ZG IV $6.79, +46%)*<br>OwnFCF `7.6%` · Pio `8/9` · Alt `-0.4` | **-59.5%** off 52W · < 200D ($6.65)<br>Zone: $4.06–$6.65 *(100W $7.37)* | **Feb 02 (36d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 121.2% / RV 66.0% (`+55.3%` VRP)**<br>Thin Opts (OI 0) · Open Bell | Form4 `-$240K` · `13G:1`<br>FINRA SI: `5.0%` (+15.1%) | ATR: T2 `$4.36` / T3 `$4.06`<br>GEX omitted *(OI 20)* |
+| **`WSO`** (`Lane B`)<br>*WATSCO INC · +0.84%* | **🟠 IN ZONE · THIN/NO OPTS** | **$281.39** *(ZG IV $186.63, -34%)*<br>OwnFCF `5.8%` · Pio `5/9` · Alt `6.6` | **-38.7%** off 52W · < 200D ($347.37)<br>Zone: $261.75–$347.37 *(100W $391.65)* | **Feb 16 (50d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 34.3% / RV 31.1% (`+3.2%` VRP)**<br>Thin Opts (OI 127) · Open Bell | Form4 `-$2.97M` · `13G:7`<br>FINRA SI: `NR` | ATR: T2 `$271.57` / T3 `$261.75`<br>GEX omitted *(OI 428)* |
+| **`FIX`** (`Lane B`)<br>*COMFORT SYSTEMS USA INC · -1.37%* | **🟠 IN ZONE · 🔬 VERIFY 10-K** | **$1,191.33** *(ZG IV $834.27, -30%)*<br>OwnFCF `5.8%` · Pio `7/9` · Alt `5.4` `🔬` | **-42.6%** off 52W · < 200D ($1,578.94)<br>Zone: $1,077.21–$1,578.94 *(100W $1,077.21)* | **Feb 18 (52d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 53.4% / RV 53.9% (`-0.5%` VRP)**<br>Liquid Opts (OI 1,633) · Open Bell | Form4 `-$43K` · `13G:7`<br>FINRA SI: `3.9%` (+57.8%) | ATR: T2 `$1,146.54` / T3 `$1,101.75`<br>GEX omitted *(OI 3,446)* |
+| **`CMI`** (`Lane B`)<br>*CUMMINS INC · +0.94%* | **🟠 IN ZONE · VRP < 0** | **$456.52** *(ZG IV $251.99, -45%)*<br>OwnFCF `5.5%` · Pio `NR` · Alt `4.4` | **-38.1%** off 52W · < 200D ($576.84)<br>Zone: $433.08–$576.84 *(100W $479.60)* | **Feb 04 (38d)** *(Confirmed)*<br>Clean Exp: Jan 15 (`18 DTE`) | **IV 32.1% / RV 33.7% (`-1.6%` VRP)**<br>Liquid Opts (OI 1,335) · Open Bell | Form4 `-$27.65M` (`1P`) · `13G:5`<br>FINRA SI: `2.9%` (-9.0%) | ATR: T2 `$444.80` / T3 `$433.08`<br>GEX omitted *(OI 2,673)* |
+| **`ON`** (`Lane B`)<br>*ON SEMICONDUCTOR CORP · -0.48%* | **🟠 IN ZONE · VRP < 0** | **$68.99** *(ZG IV $42.20, -39%)*<br>OwnFCF `5.5%` · Pio `4/9` · Alt `4.5` | **-48.9%** off 52W · < 200D ($82.92)<br>Zone: $62.17–$82.92 *(100W $64.24)* | **Feb 08 (42d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`32 DTE`) | **IV 56.0% / RV 71.4% (`-15.4%` VRP)**<br>Liquid Opts (OI 316) · Open Bell | Form4 `-$19.28M` · `13G:5`<br>FINRA SI: `7.5%` (+1.1%) | ATR: T2 `$65.58` / T3 `$62.17`<br>Put/Call Wall `$65.00` / `$75.00` *(2nd tell)* |
+| **`VRT`** (`Lane B`)<br>*Vertiv Holdings Co · -0.76%* | **🟠 IN ZONE · 🔬 VERIFY 10-K** | **$185.55** *(ZG IV $92.23, -50%)*<br>OwnFCF `4.3%` · Pio `5/9` · Alt `5.0` `🔬` | **-51.2%** off 52W · < 200D ($264.68)<br>Zone: $165.37–$264.68 *(100W $192.15)* | **Feb 10 (44d)** *(Confirmed)*<br>Clean Exp: Jan 29 (`32 DTE`) | **IV 57.2% / RV 77.7% (`-20.4%` VRP)**<br>Liquid Opts (OI 660) · Open Bell | Form4 `-$130.29M` · `13G:4`<br>FINRA SI: `3.7%` (+30.2%) | ATR: T2 `$175.46` / T3 `$165.37`<br>Put/Call Wall `$180.00` / `$230.00` *(2nd tell)* |
 
 <details markdown="1">
-<summary>🔍 <b>Comprehensive Per-Ticker Audit Table (25 Screened Issuers: SSR Archive, ROIC, SBC, Debt/FCF, ATR Levels, Ex-Div, Smart Money & Secondary GEX — Click to Expand)</b></summary>
+<summary>🔍 <b>Comprehensive Per-Ticker Audit Table (22 Screened Issuers: SSR Archive, ROIC, SBC, Debt/FCF, ATR Levels, Ex-Div, Smart Money & Secondary GEX — Click to Expand)</b></summary>
 
 > **Single-Stock Archive:** Existing per-ticker executive cards remain archived at [🗂️ Single Stock Directory](https://bobmahalo.github.io/Single-Stock-Scan/) (linked inline via `[SSR]` below where an archive card exists).  
 > **Secondary Single-Stock GEX Disclaimer:** Put/Call Walls are displayed strictly for liquid high-OI chains (`wall OI >= 500`, `structural OI >= 2,000`) as a secondary microstructure tell. In single stocks, customer call buying and institutional put selling can invert Naive OI dealer gamma polarity.
 
 | Ticker & Lane | ROIC (`5Y` / `TTM`) | SBC `% OCF` | Debt / FCF | OwnFCF vs. 13W T-Bill | `T1 / T2 / T3` ATR Levels | `30d ADDV` (`2%` Ref) | Ex-Div & Yield | Form 4 / 13D / FINRA SI Detail | 13F & Secondary GEX |
 | :--- | :---: | :---: | :---: | :---: | :--- | :---: | :---: | :--- | :--- |
-| **`LRN`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) | `16.5%` *(5Y)* | `4.5%` | Net Cash | `+9.49%` | T1 $82.14 · T2 $79.77 · T3 $77.40 | $62.00M (`$1.24M`) | `NR` | Form4 `+$49.91M` (`7P`) · SCHEDULE 13D (2026-11-10) · SI `19.7%` · DTC `9.2d` *(2-pt NYSE)* | Put `$80.00` / Call `$85.00` (OI `6,473`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`INTU`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/INTU.html) | `14.5%` *(5Y)* | `21.7%` | `0.4Y` | `+4.90%` | T1 $285.06 · T2 $275.26 · T3 $265.46 | $1.11B (`$22.17M`) | Jan 08 (`1.99%`) | Form4 `-$130.10M` (`1P`) · SCHEDULE 13G (2026-04-30) · SI `3.0%` · DTC `2.0d` · Streak `0` | Put `$280.00` / Call `$290.00` (OI `23,176`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`BKNG`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/BKNG.html) | `87.5%` *(5Y)* | `NR` *(unadj. FCF*)* | `0.5Y` | `+3.66%` | T1 $152.95 · T2 $147.75 · T3 $142.55 | $987.84M (`$19.76M`) | Mar 11 (`1.10%`) | Form4 `-$52.11M` · SCHEDULE 13G (2026-04-29) · SI `2.1%` · DTC `2.5d` · Streak `1` | Put `$152.00` / Call `$154.00` (OI `34,979`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`CTSH`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/CTSH.html) | `18.8%` *(5Y)* | `7.2%` | `0.3Y` | `+3.59%` | T1 $60.29 · T2 $58.13 · T3 $55.97 | $327.84M (`$6.56M`) | Feb 16 (`2.20%`) | Form4 `-$4.01M` (`1P`) · SCHEDULE 13G/A (2026-11-10) · SI `6.1%` · DTC `4.8d` · Streak `1` | Put `$60.00` / Call `$62.50` (OI `21,416`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`LII`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/LII.html) | `95.9%` *(5Y)* | `2.4%` | `2.4Y` | `+2.26%` | T1 $353.22 · T2 $342.18 · T3 $331.14 | $269.14M (`$5.38M`) | Dec 31 (`1.55%`) | Form4 `-$1.47M` · SCHEDULE 13G/A (2026-11-16) · SI `6.0%` · DTC `2.8d` *(2-pt NYSE)* | GEX omitted (OI `1,091`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`WSM`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/WSM.html) | `42.1%` *(5Y)* | `8.1%` | `0.4Y` | `+1.22%` | T1 $178.29 · T2 $171.94 · T3 $165.59 | $330.53M (`$6.61M`) | Jan 15 (`1.73%`) | Form4 `NR` · SCHEDULE 13G (2026-08-07) · SI `5.5%` · DTC `4.9d` *(2-pt NYSE)* | GEX omitted (OI `5,692`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`NXT`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/NXT.html) | `59.2%` *(5Y)* | `NR` *(5Y med)* | Net Cash | `-0.46%` | T1 $75.66 · T2 $72.22 · T3 $68.78 | $194.28M (`$3.89M`) | `NR` | Form4 `-$48.54M` · SCHEDULE 13G/A (2026-11-05) · SI `7.3%` · DTC `3.2d` · Streak `5` | Put `$70.00` / Call `$90.00` (OI `19,436`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`M`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/M.html) | `10.6%` *(5Y)* | `3.6%` | `3.1Y` | `+23.98%` | T1 $18.25 · T2 $17.56 · T3 $16.87 | $179.16M (`$3.58M`) | Mar 15 (`4.28%`) | Form4 `-$4.34M` · SCHEDULE 13G/A (2026-07-31) · SI `11.9%` · DTC `5.0d` *(2-pt NYSE)* | Put `$18.00` / Call `$20.00` (OI `116,128`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`STRT`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/STRT.html) | `7.5%` *(5Y)* | `7.1%` | Net Cash | `+10.99%` | T1 $57.05 · T2 $55.24 · T3 $53.43 | $3.11M (`$62K`) | `NR` | Form4 `+$286K` (`3P`) · SCHEDULE 13G/A (2026-12-04) · SI `7.4%` · DTC `5.5d` · Streak `1` | GEX omitted (OI `0`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`SIG`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) | `29.0%` *(5Y)* | `4.0%` | `1.7Y` | `+9.30%` | T1 $97.44 · T2 $93.13 · T3 $88.82 | $109.98M (`$2.20M`) | Jan 22 (`1.42%`) | Form4 `-$863K` · SCHEDULE 13G/A (2026-11-16) · SI `10.2%` · DTC `5.0d` *(2-pt NYSE)* | Put `$95.00` / Call `$110.00` (OI `15,426`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`LEA`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/LEA.html) | `11.2%` *(5Y)* | `NR` *(5Y med)* | `3.7Y` | `+8.53%` | T1 $101.69 · T2 $98.92 · T3 $96.15 | $62.24M (`$1.24M`) | Mar 09 (`3.10%`) | Form4 `-$15.53M` · SCHEDULE 13G (2026-04-30) · SI `7.8%` · DTC `6.5d` *(2-pt NYSE)* | GEX omitted (OI `436`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`UEIC`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/UEIC.html) | `-3.4%` *(5Y)* | `18.6%` | Net Cash | `+6.95%` | T1 $4.55 · T2 $4.28 · T3 $4.01 | $601K (`$12K`) | `NR` | Form4 `-$5.48M` · SCHEDULE 13D/A (2026-11-18) · SI `1.4%` · DTC `1.3d` · Streak `0` | GEX omitted (OI `4`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`PYPL`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/PYPL.html) | `20.9%` *(5Y)* | `13.8%` | `0.6Y` | `+6.73%` | T1 $57.26 · T2 $55.73 · T3 $54.20 | $537.89M (`$10.76M`) | Mar 04 (`1.01%`) | Form4 `-$6.39M` (`1P`) · SCHEDULE 13G/A (2026-07-29) · SI `3.5%` · DTC `2.9d` · Streak `0` | Put `$55.00` / Call `$60.00` (OI `174,565`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`ADBE`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) | `58.2%` *(5Y)* | `19.2%` | `0.1Y` | `+6.00%` | T1 $209.23 · T2 $201.27 · T3 $193.31 | $1.12B (`$22.47M`) | `NR` | Form4 `-$48.78M` (`1P`) · SCHEDULE 13G (2026-08-07) · SI `4.6%` · DTC `4.4d` · Streak `0` | Put `$200.00` / Call `$210.00` (OI `56,601`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`DECK`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) | `84.0%` *(5Y)* | `4.1%` | Net Cash | `+5.53%` | T1 $75.50 · T2 $72.95 · T3 $70.40 | $338.48M (`$6.77M`) | `NR` | Form4 `-$1.05M` · SCHEDULE 13G (2026-11-13) · SI `8.1%` · DTC `2.7d` *(2-pt NYSE)* | Put `$75.00` / Call `$80.00` (OI `18,664`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`DFIN`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/DFIN.html) | `19.9%` *(5Y)* | `15.1%` | `0.6Y` | `+5.49%` | T1 $59.69 · T2 $57.64 · T3 $55.59 | $19.07M (`$381K`) | `NR` | Form4 `-$12.96M` (`3P`) · SCHEDULE 13G (2026-10-30) · SI `3.0%` · DTC `2.4d` *(2-pt NYSE)* | GEX omitted (OI `23`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`CRUS`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/CRUS.html) | `19.7%` *(5Y)* | `14.2%` | Net Cash | `+3.75%` | T1 $109.22 · T2 $105.84 · T3 $102.46 | $78.99M (`$1.58M`) | `NR` | Form4 `-$12.70M` · SCHEDULE 13G (2026-04-29) · SI `7.0%` · DTC `4.8d` · Streak `0` | GEX omitted (OI `671`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`EGAN`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/EGAN.html) | `34.3%` *(5Y)* | `24.8%` | Net Cash | `+3.06%` | T1 $4.73 · T2 $4.42 · T3 $4.11 | $1.05M (`$21K`) | `NR` | Form4 `-$240K` · SCHEDULE 13G/A (2026-03-26) · SI `5.0%` · DTC `6.6d` · Streak `1` | GEX omitted (OI `20`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`CODA`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/CODA.html) | `10.3%` *(5Y)* | `1.5%` | Net Cash | `+0.84%` | T1 $9.22 · T2 $8.88 · T3 $8.54 | $629K (`$13K`) | `NR` | Form4 `-$1.32M` · SCHEDULE 13G/A (2026-08-28) · SI `2.3%` · DTC `2.3d` · Streak `1` | GEX omitted (OI `0`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`WSO`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/WSO.html) | `26.9%` *(5Y)* | `4.9%` | `0.0Y` | `+1.44%` | T1 $277.89 · T2 $267.43 · T3 $256.97 | $197.28M (`$3.95M`) | Jan 19 (`4.78%`) | Form4 `-$2.97M` · SCHEDULE 13G/A (2026-05-14) · SI `NR` | GEX omitted (OI `438`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`FIX`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/FIX.html) | `19.2%` *(5Y)* | `1.2%` | Net Cash | `+1.25%` | T1 $1,203.30 · T2 $1,153.42 · T3 $1,103.54 | $575.64M (`$11.51M`) | Feb 12 (`0.34%`) | Form4 `-$43K` · SCHEDULE 13G/A (2026-05-06) · SI `3.9%` · DTC `1.8d` *(2-pt NYSE)* | GEX omitted (OI `3,468`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`CMI`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/CMI.html) | `19.2%` *(5Y)* | `NR` *(5Y med)* | `1.3Y` | `+1.04%` | T1 $454.66 · T2 $442.50 · T3 $430.34 | $663.82M (`$13.28M`) | Feb 22 (`1.98%`) | Form4 `-$27.65M` (`1P`) · SCHEDULE 13G (2026-11-10) · SI `2.9%` · DTC `2.1d` *(2-pt NYSE)* | GEX omitted (OI `2,649`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`ON`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/ON.html) | `17.8%` *(5Y)* | `8.4%` | `0.2Y` | `+0.95%` | T1 $69.70 · T2 $66.05 · T3 $62.40 | $627.43M (`$12.55M`) | `NR` | Form4 `-$19.28M` · SCHEDULE 13G/A (2026-10-07) · SI `7.5%` · DTC `2.9d` · Streak `2` | Put `$65.00` / Call `$75.00` (OI `55,533`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`VRT`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/VRT.html) | `17.3%` *(5Y)* | `1.6%` | Net Cash | `-0.16%` | T1 $186.69 · T2 $175.34 · T3 $163.99 | $1.12B (`$22.49M`) | Feb 24 (`0.22%`) | Form4 `-$130.29M` · SCHEDULE 13G/A (2026-10-27) · SI `3.7%` · DTC `1.9d` *(2-pt NYSE)* | Put `$180.00` / Call `$230.00` (OI `104,020`) · V2.1 DERA bulk 13F NEW/EXITS queued |
-| **`RAVE`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/RAVE.html) | `50.0%` *(5Y)* | `7.2%` | Net Cash | `+6.31%` | T1 $2.43 · T2 $2.31 · T3 $2.19 | $120K (`$2K`) | `NR` | Form4 `NR` · SCHEDULE 13D/A (2026-05-15) · SI `0.5%` · DTC `2.3d` · Streak `4` | GEX omitted (OI `451`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`LRN`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/LRN.html) | `16.5%` *(5Y)* | `4.5%` | Net Cash | `+9.46%` | T1 $82.31 · T2 $80.01 · T3 $77.71 | $60.69M (`$1.21M`) | `NR` | Form4 `+$49.91M` (`7P`) · SCHEDULE 13D (2026-11-10) · SI `19.7%` · DTC `9.2d` *(2-pt NYSE)* | Put `$80.00` / Call `$85.00` (OI `6,474`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`SIG`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/SIG.html) | `29.0%` *(5Y)* | `4.0%` | `1.7Y` | `+9.40%` | T1 $96.73 · T2 $92.33 · T3 $87.93 | $109.28M (`$2.19M`) | Jan 22 (`1.45%`) | Form4 `-$863K` · SCHEDULE 13G/A (2026-11-16) · SI `10.2%` · DTC `5.0d` *(2-pt NYSE)* | Put `$95.00` / Call `$110.00` (OI `15,821`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`PYPL`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/PYPL.html) | `20.9%` *(5Y)* | `13.8%` | `0.6Y` | `+6.75%` | T1 $57.17 · T2 $55.68 · T3 $54.19 | $531.94M (`$10.64M`) | Mar 04 (`0.98%`) | Form4 `-$6.39M` (`1P`) · SCHEDULE 13G/A (2026-07-29) · SI `3.5%` · DTC `2.9d` · Streak `0` | Put `$55.00` / Call `$60.00` (OI `186,649`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`ADBE`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/ADBE.html) | `58.2%` *(5Y)* | `19.2%` | `0.1Y` | `+6.00%` | T1 $209.30 · T2 $201.58 · T3 $193.86 | $1.11B (`$22.13M`) | `NR` | Form4 `-$48.78M` (`1P`) · SCHEDULE 13G (2026-08-07) · SI `4.6%` · DTC `4.4d` · Streak `0` | Put `$200.00` / Call `$210.00` (OI `51,845`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`INTU`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/INTU.html) | `14.5%` *(5Y)* | `21.7%` | `0.4Y` | `+4.92%` | T1 $284.41 · T2 $275.40 · T3 $266.39 | $1.09B (`$21.81M`) | Jan 08 (`1.94%`) | Form4 `-$130.10M` (`1P`) · SCHEDULE 13G (2026-04-30) · SI `3.0%` · DTC `2.0d` · Streak `0` | Put `$280.00` / Call `$290.00` (OI `21,839`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`BKNG`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/BKNG.html) | `87.5%` *(5Y)* | `NR` *(unadj. FCF*)* | `0.5Y` | `+3.66%` | T1 $153.00 · T2 $147.99 · T3 $142.98 | $970.36M (`$19.41M`) | Mar 11 (`1.10%`) | Form4 `-$52.11M` · SCHEDULE 13G (2026-04-29) · SI `2.1%` · DTC `2.5d` · Streak `1` | Put `$140.00` / Call `$154.00` (OI `34,637`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`CTSH`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/CTSH.html) | `18.8%` *(5Y)* | `7.2%` | `0.3Y` | `+3.55%` | T1 $60.64 · T2 $58.63 · T3 $56.62 | $323.59M (`$6.47M`) | Feb 16 (`2.18%`) | Form4 `-$3.41M` (`1P`) · SCHEDULE 13G/A (2026-11-10) · SI `6.1%` · DTC `4.8d` · Streak `1` | Put `$60.00` / Call `$62.50` (OI `21,953`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`LII`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/LII.html) | `95.9%` *(5Y)* | `2.4%` | `2.4Y` | `+2.20%` | T1 $356.58 · T2 $346.26 · T3 $335.94 | $268.47M (`$5.37M`) | Dec 31 (`1.53%`) | Form4 `-$1.47M` · SCHEDULE 13G/A (2026-11-16) · SI `6.0%` · DTC `2.8d` *(2-pt NYSE)* | GEX omitted (OI `1,043`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`WSM`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/WSM.html) | `42.1%` *(5Y)* | `8.1%` | `0.4Y` | `+1.25%` | T1 $177.08 · T2 $170.86 · T3 $164.64 | $326.65M (`$6.53M`) | Jan 15 (`1.72%`) | Form4 `-$53.35M` · SCHEDULE 13G (2026-08-07) · SI `5.5%` · DTC `4.9d` *(2-pt NYSE)* | GEX omitted (OI `5,268`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`NXT`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/NXT.html) | `59.2%` *(5Y)* | `NR` *(5Y med)* | Net Cash | `-0.42%` | T1 $74.97 · T2 $71.68 · T3 $68.39 | $189.73M (`$3.79M`) | `NR` | Form4 `-$48.54M` · SCHEDULE 13G/A (2026-11-05) · SI `7.3%` · DTC `3.2d` · Streak `5` | Put `$70.00` / Call `$90.00` (OI `18,594`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`M`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/M.html) | `10.6%` *(5Y)* | `3.6%` | `3.1Y` | `+24.36%` | T1 $18.01 · T2 $17.32 · T3 $16.63 | $177.81M (`$3.56M`) | Mar 15 (`4.25%`) | Form4 `-$4.34M` · SCHEDULE 13G/A (2026-07-31) · SI `11.9%` · DTC `5.0d` *(2-pt NYSE)* | Put `$18.00` / Call `$23.00` (OI `115,590`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`STRT`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/STRT.html) | `7.5%` *(5Y)* | `7.1%` | Net Cash | `+10.88%` | T1 $57.45 · T2 $55.63 · T3 $53.83 | $3.06M (`$61K`) | `NR` | Form4 `+$286K` (`3P`) · SCHEDULE 13G/A (2026-12-04) · SI `7.4%` · DTC `5.5d` · Streak `1` | GEX omitted (OI `0`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`UEIC`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/UEIC.html) | `-3.4%` *(5Y)* | `18.6%` | Net Cash | `+6.73%` | T1 $4.64 · T2 $4.35 · T3 $4.06 | $591K (`$12K`) | `NR` | Form4 `-$5.48M` · SCHEDULE 13D/A (2026-11-18) · SI `1.4%` · DTC `1.3d` · Streak `0` | GEX omitted (OI `4`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`DFIN`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/DFIN.html) | `19.9%` *(5Y)* | `15.1%` | `0.6Y` | `+5.52%` | T1 $59.49 · T2 $57.55 · T3 $55.61 | $18.66M (`$373K`) | `NR` | Form4 `-$12.96M` (`3P`) · SCHEDULE 13G (2026-10-30) · SI `3.0%` · DTC `2.4d` *(2-pt NYSE)* | GEX omitted (OI `34`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`DECK`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/DECK.html) | `84.0%` *(5Y)* | `4.1%` | Net Cash | `+5.41%` | T1 $76.37 · T2 $73.86 · T3 $71.35 | $336.08M (`$6.72M`) | `NR` | Form4 `-$1.05M` · SCHEDULE 13G (2026-11-13) · SI `8.1%` · DTC `2.7d` *(2-pt NYSE)* | Put `$75.00` / Call `$80.00` (OI `17,131`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`CRUS`** (Lane A · 3A) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/CRUS.html) | `19.7%` *(5Y)* | `14.2%` | Net Cash | `+3.74%` | T1 $109.31 · T2 $106.13 · T3 $102.95 | $76.43M (`$1.53M`) | `NR` | Form4 `-$12.70M` · SCHEDULE 13G (2026-04-29) · SI `7.0%` · DTC `4.8d` · Streak `0` | GEX omitted (OI `727`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`EGAN`** (Lane A · 3B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/EGAN.html) | `34.3%` *(5Y)* | `24.8%` | Net Cash | `+3.17%` | T1 $4.66 · T2 $4.36 · T3 $4.06 | $1.04M (`$21K`) | `NR` | Form4 `-$240K` · SCHEDULE 13G/A (2026-03-26) · SI `5.0%` · DTC `6.6d` · Streak `1` | GEX omitted (OI `20`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`WSO`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/WSO.html) | `26.9%` *(5Y)* | `4.9%` | `0.0Y` | `+1.36%` | T1 $281.39 · T2 $271.57 · T3 $261.75 | $191.90M (`$3.84M`) | Jan 19 (`4.69%`) | Form4 `-$2.97M` · SCHEDULE 13G/A (2026-05-14) · SI `NR` | GEX omitted (OI `428`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`FIX`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/FIX.html) | `19.2%` *(5Y)* | `1.2%` | Net Cash | `+1.31%` | T1 $1,191.33 · T2 $1,146.54 · T3 $1,101.75 | $555.15M (`$11.10M`) | Feb 12 (`0.34%`) | Form4 `-$43K` · SCHEDULE 13G/A (2026-05-06) · SI `3.9%` · DTC `1.8d` *(2-pt NYSE)* | GEX omitted (OI `3,446`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`CMI`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/CMI.html) | `19.2%` *(5Y)* | `NR` *(5Y med)* | `1.3Y` | `+1.01%` | T1 $456.52 · T2 $444.80 · T3 $433.08 | $642.72M (`$12.85M`) | Feb 22 (`1.93%`) | Form4 `-$27.65M` (`1P`) · SCHEDULE 13G (2026-11-10) · SI `2.9%` · DTC `2.1d` *(2-pt NYSE)* | GEX omitted (OI `2,673`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`ON`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/ON.html) | `17.8%` *(5Y)* | `8.4%` | `0.2Y` | `+1.00%` | T1 $68.99 · T2 $65.58 · T3 $62.17 | $612.63M (`$12.25M`) | `NR` | Form4 `-$19.28M` · SCHEDULE 13G/A (2026-10-07) · SI `7.5%` · DTC `2.9d` · Streak `2` | Put `$65.00` / Call `$75.00` (OI `44,568`) · V2.1 DERA bulk 13F NEW/EXITS queued |
+| **`VRT`** (Lane B) · [SSR](https://bobmahalo.github.io/Single-Stock-Scan/VRT.html) | `17.3%` *(5Y)* | `1.6%` | Net Cash | `-0.14%` | T1 $185.55 · T2 $175.46 · T3 $165.37 | $1.08B (`$21.69M`) | Feb 24 (`0.22%`) | Form4 `-$130.29M` · SCHEDULE 13G/A (2026-10-27) · SI `3.7%` · DTC `1.9d` *(2-pt NYSE)* | Put `$180.00` / Call `$230.00` (OI `100,008`) · V2.1 DERA bulk 13F NEW/EXITS queued |
 
 </details>
 
@@ -379,53 +374,50 @@ $$\text{Owner FCF} = \text{FCF}_{\text{TTM}} - \text{SBC}_{\text{TTM}}, \qquad \
 
 ## Section 3: Data Integrity, Miracles & Quarantine Log
 
-> **🛡️ Integrity Stamp:** `6` Feeds Verified · **`175` Auto-Quarantined** · **`2` Miracle Checks** · Generated `2026-12-24 04:46 HST · 09:46 EST · 14:46 UTC`
+> **🛡️ Integrity Stamp:** `6` Feeds Verified · **`171` Auto-Quarantined** · **`2` Miracle Checks** · Generated `2026-12-28 04:44 HST · 09:44 EST · 14:44 UTC`
 
 <details markdown="1">
-<summary>🔬 <b>Open Full Data Integrity, Auto-Quarantine (175), Miracle Audit (2) & Source Provenance Log (Click to Expand)</b></summary>
+<summary>🔬 <b>Open Full Data Integrity, Auto-Quarantine (171), Miracle Audit (2) & Source Provenance Log (Click to Expand)</b></summary>
 
 ### 🚫 `VER-1` Split & Market-Cap Auto-Quarantines (`25` largest of `153` shown)
 
 | Ticker | Company | Gate / Rule | Exact Exclusion Reason |
 | :--- | :--- | :--- | :--- |
-| **`WMB`** | WILLIAMS COMPANIES, INC. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.08x (51.8% > 15% tolerance; SEC $90.31B vs. Nasdaq $187.51B; probable post-filing forward split / share lag) |
-| **`SNDK`** | Sandisk Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 9.00x (88.9% > 15% tolerance; SEC $12.42B vs. Nasdaq $111.82B; probable post-filing forward split / share lag) |
-| **`CVNA`** | CARVANA CO. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.49x (32.9% > 15% tolerance; SEC $60.30B vs. Nasdaq $89.90B; probable post-filing forward split / share lag) |
-| **`KMB`** | KIMBERLY CLARK CORP | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.85x (45.8% > 15% tolerance; SEC $33.77B vs. Nasdaq $62.30B; probable post-filing forward split / share lag) |
-| **`ONC`** | BeOne Medicines Ltd. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 13.00x (1200.0% > 15% tolerance; SEC $668.43B vs. Nasdaq $51.42B; probable reverse split / share overhang) |
-| **`SYY`** | SYSCO CORP | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.19x (15.7% > 15% tolerance; SEC $38.54B vs. Nasdaq $45.70B; probable post-filing forward split / share lag) |
-| **`SKYD`** | Skydance Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 4.48x (77.7% > 15% tolerance; SEC $9.54B vs. Nasdaq $42.78B; probable post-filing forward split / share lag) |
-| **`TKO`** | TKO Group Holdings, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.54x (60.7% > 15% tolerance; SEC $16.60B vs. Nasdaq $42.22B; probable post-filing forward split / share lag) |
-| **`FOXA`** | Fox Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.32x (24.4% > 15% tolerance; SEC $31.15B vs. Nasdaq $41.22B; probable post-filing forward split / share lag) |
-| **`SYM`** | Symbotic Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 5.05x (80.2% > 15% tolerance; SEC $4.43B vs. Nasdaq $22.36B; probable post-filing forward split / share lag) |
-| **`QNT`** | Quantinuum Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 7.22x (86.2% > 15% tolerance; SEC $2.30B vs. Nasdaq $16.64B; probable post-filing forward split / share lag) |
-| **`SITM`** | SITIME Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 3.00x (66.7% > 15% tolerance; SEC $4.88B vs. Nasdaq $14.64B; probable post-filing forward split / share lag) |
-| **`VNOM`** | Viper Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.86x (46.2% > 15% tolerance; SEC $7.59B vs. Nasdaq $14.11B; probable post-filing forward split / share lag) |
-| **`RIG`** | Transocean Ltd. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.95x (48.6% > 15% tolerance; SEC $5.35B vs. Nasdaq $10.42B; probable post-filing forward split / share lag) |
-| **`KNTK`** | Kinetik Holdings Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.00x (50.1% > 15% tolerance; SEC $4.75B vs. Nasdaq $9.52B; probable post-filing forward split / share lag) |
-| **`SUPN`** | Supernus, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.76x (43.2% > 15% tolerance; SEC $3.96B vs. Nasdaq $6.98B; probable post-filing forward split / share lag) |
-| **`CWEN`** | Clearway Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 5.86x (82.9% > 15% tolerance; SEC $1.13B vs. Nasdaq $6.63B; probable post-filing forward split / share lag) |
-| **`MWH`** | SOLV Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.53x (34.8% > 15% tolerance; SEC $3.87B vs. Nasdaq $5.94B; probable post-filing forward split / share lag) |
-| **`BROS`** | Dutch Bros Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.26x (20.9% > 15% tolerance; SEC $4.51B vs. Nasdaq $5.70B; probable post-filing forward split / share lag) |
-| **`ANDG`** | Andersen Group Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 7.03x (85.8% > 15% tolerance; SEC $0.77B vs. Nasdaq $5.39B; probable post-filing forward split / share lag) |
-| **`RRR`** | Red Rock Resorts, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.82x (45.0% > 15% tolerance; SEC $2.76B vs. Nasdaq $5.02B; probable post-filing forward split / share lag) |
-| **`EE`** | Excelerate Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 3.50x (71.4% > 15% tolerance; SEC $1.34B vs. Nasdaq $4.70B; probable post-filing forward split / share lag) |
-| **`LGN`** | Legence Corp. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.39x (28.3% > 15% tolerance; SEC $3.18B vs. Nasdaq $4.44B; probable post-filing forward split / share lag) |
-| **`WBI`** | WaterBridge Infrastructure LLC | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.23x (55.1% > 15% tolerance; SEC $1.82B vs. Nasdaq $4.05B; probable post-filing forward split / share lag) |
-| **`MBLY`** | Mobileye Global Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 3.37x (70.3% > 15% tolerance; SEC $1.19B vs. Nasdaq $4.01B; probable post-filing forward split / share lag) |
+| **`WMB`** | WILLIAMS COMPANIES, INC. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.08x (51.8% > 15% tolerance; SEC $91.51B vs. Nasdaq $190.00B; probable post-filing forward split / share lag) |
+| **`SNDK`** | Sandisk Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 9.00x (88.9% > 15% tolerance; SEC $12.44B vs. Nasdaq $112.00B; probable post-filing forward split / share lag) |
+| **`CVNA`** | CARVANA CO. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.49x (32.9% > 15% tolerance; SEC $59.67B vs. Nasdaq $88.98B; probable post-filing forward split / share lag) |
+| **`KMB`** | KIMBERLY CLARK CORP | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.85x (45.8% > 15% tolerance; SEC $34.38B vs. Nasdaq $63.42B; probable post-filing forward split / share lag) |
+| **`ONC`** | BeOne Medicines Ltd. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 13.00x (1200.0% > 15% tolerance; SEC $671.98B vs. Nasdaq $51.69B; probable reverse split / share overhang) |
+| **`SYY`** | SYSCO CORP | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.19x (15.7% > 15% tolerance; SEC $38.68B vs. Nasdaq $45.87B; probable post-filing forward split / share lag) |
+| **`SKYD`** | Skydance Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 4.48x (77.7% > 15% tolerance; SEC $9.87B vs. Nasdaq $44.24B; probable post-filing forward split / share lag) |
+| **`TKO`** | TKO Group Holdings, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.54x (60.7% > 15% tolerance; SEC $16.84B vs. Nasdaq $42.82B; probable post-filing forward split / share lag) |
+| **`FOXA`** | Fox Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.32x (24.4% > 15% tolerance; SEC $31.73B vs. Nasdaq $41.98B; probable post-filing forward split / share lag) |
+| **`SYM`** | Symbotic Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 5.05x (80.2% > 15% tolerance; SEC $4.49B vs. Nasdaq $22.66B; probable post-filing forward split / share lag) |
+| **`QNT`** | Quantinuum Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 7.22x (86.2% > 15% tolerance; SEC $2.36B vs. Nasdaq $17.02B; probable post-filing forward split / share lag) |
+| **`SITM`** | SITIME Corp | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 3.00x (66.7% > 15% tolerance; SEC $4.78B vs. Nasdaq $14.35B; probable post-filing forward split / share lag) |
+| **`VNOM`** | Viper Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.86x (46.2% > 15% tolerance; SEC $7.71B vs. Nasdaq $14.32B; probable post-filing forward split / share lag) |
+| **`ASTS`** | AST SpaceMobile, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.33x (25.0% > 15% tolerance; SEC $8.35B vs. Nasdaq $11.13B; probable post-filing forward split / share lag) |
+| **`RIG`** | Transocean Ltd. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.95x (48.6% > 15% tolerance; SEC $5.34B vs. Nasdaq $10.40B; probable post-filing forward split / share lag) |
+| **`KNTK`** | Kinetik Holdings Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.00x (50.1% > 15% tolerance; SEC $4.79B vs. Nasdaq $9.60B; probable post-filing forward split / share lag) |
+| **`SUPN`** | Supernus, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.76x (43.2% > 15% tolerance; SEC $4.01B vs. Nasdaq $7.06B; probable post-filing forward split / share lag) |
+| **`CWEN`** | Clearway Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 5.86x (82.9% > 15% tolerance; SEC $1.17B vs. Nasdaq $6.86B; probable post-filing forward split / share lag) |
+| **`MWH`** | SOLV Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.53x (34.8% > 15% tolerance; SEC $3.89B vs. Nasdaq $5.97B; probable post-filing forward split / share lag) |
+| **`BROS`** | Dutch Bros Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.26x (20.9% > 15% tolerance; SEC $4.50B vs. Nasdaq $5.68B; probable post-filing forward split / share lag) |
+| **`ANDG`** | Andersen Group Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 7.03x (85.8% > 15% tolerance; SEC $0.78B vs. Nasdaq $5.46B; probable post-filing forward split / share lag) |
+| **`RRR`** | Red Rock Resorts, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.82x (45.0% > 15% tolerance; SEC $2.83B vs. Nasdaq $5.14B; probable post-filing forward split / share lag) |
+| **`EE`** | Excelerate Energy, Inc. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 3.50x (71.4% > 15% tolerance; SEC $1.37B vs. Nasdaq $4.79B; probable post-filing forward split / share lag) |
+| **`LGN`** | Legence Corp. | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 1.39x (28.3% > 15% tolerance; SEC $3.15B vs. Nasdaq $4.39B; probable post-filing forward split / share lag) |
+| **`WBI`** | WaterBridge Infrastructure LLC | VER-1 (Split / MCap Quarantine) | VER-1 MCap divergence 2.23x (55.1% > 15% tolerance; SEC $1.85B vs. Nasdaq $4.12B; probable post-filing forward split / share lag) |
 
 *(128 additional smaller-cap `VER-1` split/share-lag rows auto-quarantined across the operating universe.)*
 
-### 🧾 `VER-2` Missing Core GAAP (`= NR`) & `VER-3` Fail-Closed Earnings Locks (`22` of `22` shown)
+### 🧾 `VER-2` Missing Core GAAP (`= NR`) & `VER-3` Fail-Closed Earnings Locks (`18` of `18` shown)
 
 | Ticker | Company | Gate / Rule | Exact Exclusion Reason |
 | :--- | :--- | :--- | :--- |
-| **`KMX`** | CARMAX INC | Gate 1 (Solvency) | Altman Z = NR without liquid cash shield |
 | **`EMBC`** | Embecta Corp. | Gate 1 (Survival) | Revenue TTM = NR (missing period-locked SEC revenue) |
 | **`GCO`** | GENESCO INC | Gate 1 (Survival) | Revenue TTM = NR (missing period-locked SEC revenue) |
 | **`THC`** | TENET HEALTHCARE CORP | Gate 2 (Quality) | Piotroski F-Score = NR |
-| **`OSK`** | OSHKOSH CORP | Gate 2 (Quality) | Piotroski F-Score = NR |
-| **`FLOC`** | Flowco Holdings Inc. | Gate 2 (Quality) | Piotroski F-Score = NR |
 | **`INVA`** | Innoviva, Inc. | Gate 2 (Quality) | Piotroski F-Score = NR |
 | **`MPC`** | Marathon Petroleum Corp | Gate 1 (Survival) | Revenue TTM = NR (missing period-locked SEC revenue) |
 | **`ENS`** | EnerSys | Gate 1 (Survival) | Revenue TTM = NR (missing period-locked SEC revenue) |
@@ -436,12 +428,11 @@ $$\text{Owner FCF} = \text{FCF}_{\text{TTM}} - \text{SBC}_{\text{TTM}}, \qquad \
 | **`IMMR`** | IMMERSION CORP | 3B (Revenue) | Revenue TTM = NR |
 | **`SCTX`** | Scribe Therapeutics, Inc. | 3B (Revenue) | Revenue TTM = NR |
 | **`AOUT`** | American Outdoor Brands, Inc. | 3B (Revenue) | Revenue TTM = NR |
-| **`ALDX`** | Aldeyra Therapeutics, Inc. | 3B (Revenue) | Revenue TTM = NR |
 | **`APT`** | ALPHA PRO TECH LTD | 3B (Revenue) | Revenue TTM = NR |
+| **`ALDX`** | Aldeyra Therapeutics, Inc. | 3B (Revenue) | Revenue TTM = NR |
 | **`TENX`** | TENAX THERAPEUTICS, INC. | 3B (Revenue) | Revenue TTM = NR |
 | **`NSYS`** | NORTECH SYSTEMS INC | 3B (Revenue) | Revenue TTM = NR |
 | **`CRWS`** | CROWN CRAFTS INC | 3B (Revenue) | Revenue TTM = NR |
-| **`RAVE`** | RAVE RESTAURANT GROUP, INC. | VER-3 / Fail-Closed Earnings | Earnings date unconfirmed (sec_8k_202_cadence) — short-put eligibility locked |
 
 ### 🔬 Miracle Circuit Breaker Flags (`VER-4` — `2` Manual `10-K`/`8-K` Audits Required)
 
@@ -454,11 +445,11 @@ $$\text{Owner FCF} = \text{FCF}_{\text{TTM}} - \text{SBC}_{\text{TTM}}, \qquad \
 
 | Upstream Source | Endpoint / Origin | Last Refreshed | Status |
 | :--- | :--- | :---: | :---: |
-| **SEC EDGAR XBRL Data Lake** | `https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip` | `2026-12-20 01:24 UTC` | Verified (5,309 rows) |
-| **Nasdaq Public Equity Screener** | `https://api.nasdaq.com/api/screener/stocks` | `2026-12-24T14:46:45` | Verified (7,045 quotes; 4,036 1D flow) |
-| **FRED Macro & Nominal GDP** | `https://fred.stlouisfed.org/graph/fredgraph.csv` | `2026-12-24` | Verified |
-| **U.S. Treasury Daily Curve & FINRA Margin** | `https://home.treasury.gov · https://www.finra.org` | `2026-12-23` | Verified |
-| **Schwab Market Data & OPRA Chains** | `https://api.schwabapi.com/marketdata/v1` | `2026-12-24 14:46 UTC` | Live (23 listed / 25 queried + SPY) |
-| **FINRA / Nasdaq Bi-Monthly Short Interest & Earnings** | `https://api.nasdaq.com/api/quote/{symbol}/short-interest` | `2026-12-24 14:46 UTC` | Verified (24 SI · 25 earnings) |
+| **SEC EDGAR XBRL Data Lake** | `https://www.sec.gov/Archives/edgar/daily-index/xbrl/companyfacts.zip` | `2026-12-26 15:37 UTC` | Verified (5,311 rows) |
+| **Nasdaq Public Equity Screener** | `https://api.nasdaq.com/api/screener/stocks` | `2026-12-28T14:44:30` | Verified (6,937 quotes; 4,032 1D flow) |
+| **FRED Macro & Nominal GDP** | `https://fred.stlouisfed.org/graph/fredgraph.csv` | `2026-12-28` | Verified |
+| **U.S. Treasury Daily Curve & FINRA Margin** | `https://home.treasury.gov · https://www.finra.org` | `2026-12-24` | Verified |
+| **Schwab Market Data & OPRA Chains** | `https://api.schwabapi.com/marketdata/v1` | `2026-12-28 14:44 UTC` | Live (21 listed / 22 queried + SPY) |
+| **FINRA / Nasdaq Bi-Monthly Short Interest & Earnings** | `https://api.nasdaq.com/api/quote/{symbol}/short-interest` | `2026-12-28 14:44 UTC` | Verified (21 SI · 22 earnings) |
 
 </details>
